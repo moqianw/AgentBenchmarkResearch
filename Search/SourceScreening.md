@@ -158,3 +158,20 @@
 |P253|新检索|A Lightweight Multi-Agent Framework for Automated Concrete Barrier Design|[来源](https://arxiv.org/abs/2606.12040)|结构设计自动化与规范|
 
 C045 已核原始论文（[NeurIPS 2025](https://proceedings.neurips.cc/paper_files/paper/2025/hash/b80285c98ad292e378e31ae18d0fcc1b-Abstract-Datasets_and_Benchmarks_Track.html)），主体为驾驶空间场景，依照室内建筑范围暂排除。C049 与 Q-Spatial Bench 的版本关系尚待核对，不直接转入。搜索主题：剩余候选题名、具身安全与危险干预、规程视频与超长第一视角理解、BIM查询与构造设计、结构规范多Agent验证。仍发现新研究，故未达到停止标准。
+
+
+## 余项精确题名核查
+
+|ID|候选ID|研究|来源|用途|
+|---|---|---|---|---|
+|P254|C062|Where did I leave my keys? — Episodic-Memory-Based Question Answering on Egocentric Videos|[来源](https://ieeexplore.ieee.org/document/9857465/)|情景记忆与第一视角问答|
+|P255|C068|SD-VLM: Spatial Measuring and Understanding with Depth-Encoded Vision-Language Models (MSMU-Bench)|[来源](https://proceedings.nips.cc/paper_files/paper/2025/hash/30bc3a3a44c9d2e3f32e6dd1cd18f552-Abstract-Conference.html)|深度编码空间度量|
+|P256|C073|AI2-THOR: An Interactive 3D Environment for Visual AI|[来源](https://arxiv.org/abs/1712.05474)|室内导航、交互和状态转移；与ALFWorld不同|
+|P257|C090|Seal-Tools: Self-Instruct Tool Learning Dataset for Agent Tuning and Detailed Benchmark|[来源](https://arxiv.org/abs/2405.08355)|工具调用及参数评价|
+|P258|C091|AgentBench FC (Function Calling)|[来源](https://github.com/THUDM/AgentBench/blob/main/README.md)|P022 AgentBench衍生版本；不计为独立研究体系|
+|P259|C098|RoboFactory: Exploring Embodied Agent Collaboration with Compositional Constraints|[来源](https://doi.org/10.1109/ICCV51701.2025.00939)|多主体组合约束与协同任务|
+|P260|C117|EgoLife: Towards Egocentric Life Assistant|[来源](https://arxiv.org/abs/2503.03803)|长期第一视角记忆与生活助手|
+|P261|C122|CEQuest: Benchmarking Large Language Models for Construction Estimation|[来源](https://arxiv.org/abs/2508.16081)|施工图解读与工程估算|
+|P262|新检索|Benchmarking Egocentric Multimodal Goal Inference for Assistive Wearable Agents|[来源](https://proceedings.neurips.cc/paper_files/paper/2025/hash/23ab960082db936f874b171822e0d097-Abstract-Datasets_and_Benchmarks_Track.html)|多模态目标推断与可穿戴助手|
+
+剩余未核：C044 WhatIsWhere；C049 Q-Spatial++；C079 NavRAG-CE；C121 Jiang and Dong: agentic AI for buildings / building-energy benchmark protocol。精确题名、版本或原始论文尚未可靠确认；保留线索，不强行纳入。AgentBench FC 明确为版本扩展；AI2-THOR 改用独立预印本来源。检索范围仍不饱和。
