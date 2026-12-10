@@ -2,7 +2,7 @@
 
 面向建筑空间、BIM、SpatialMP4ToBIM 与人机协同的 Agent Benchmark 文献调研。
 
-更新：2026-12-10。**当前执行阶段：原始来源及全文资格筛选。** 已完成全库初筛、优先级分配和57条P1资格状态记录；尚未完成全部全文审查。保留原始文献库及P编号，筛选结果另存，不删除记录。
+更新：2026-12-10。**当前执行阶段：原始来源及全文资格筛选。** 已完成全库初筛、优先级分配和重点文献资格状态记录；尚未完成全部全文审查。保留原始文献库及P编号，筛选结果另存，不删除记录。
 
 ## 当前状态
 
@@ -21,9 +21,7 @@
 
 ## 原始来源及全文资格核查（当前）
 
-57条P1全部已建立资格记录：7条FULL_ELIGIBLE（已核关键正文，进入证据提取）、29条ABSTRACT_PASS（原始摘要相关，待全文）、11条SOURCE_PASS（官方项目、数据或协议相关，待完整文档）、10条PENDING（入口、证据深度或版本关系待解决）。本次没有新增排除；未核全文不视为正式通过。P2及其他候选尚未开展本阶段的逐项核查。
-
-[EligibilityP1.md](Screening/EligibilityP1.md) · [EligibilityP1.csv](Screening/EligibilityP1.csv)。P036与P038取得大学开放全文，P1109与P052找到替代原始来源；P023按2026-12-07的v3修正为三类评测任务。原有证据矩阵暂不变更，详细证据提取时处理版本差异。
+156条重点候选统一记录于 [Eligibility.md](Screening/Eligibility.md) 与 [Eligibility.csv](Screening/Eligibility.csv)。P1 57条已记录，P2 99条中44条已实际尝试核查，55条尚未访问。累计26条正文资格通过、52条摘要通过、9条官方资源通过、14条待解决、55条尚未核查。未完成全文精读、证据提取或最终整体纳入。
 
 ## 筛选成果（当前阅读入口）
 
@@ -36,7 +34,9 @@
 |[Screening/PriorityReading.csv](Screening/PriorityReading.csv)|可筛选的P1/P2清单|
 |[Screening/AbstractChecks.md](Screening/AbstractChecks.md)|历史18条原始摘要核查记录|
 |[Screening/EligibilityP1.md](Screening/EligibilityP1.md)|57条P1资格判断、来源与关键正文方法|
-|[Screening/EligibilityP1.csv](Screening/EligibilityP1.csv)|57条P1机器可读资格状态|
+|[Screening/EligibilityP1.csv](Screening/EligibilityP1.csv)|57条P1机器可读资格状态（已更新）|
+|[Screening/Eligibility.md](Screening/Eligibility.md)|当前P1/P2正文及摘要核查|
+|[Screening/Eligibility.csv](Screening/Eligibility.csv)|156条统一资格状态|
 
 ## 原有研究与检索文件
 
