@@ -1,6 +1,6 @@
 # 101 项调研问题：初步归纳回答
 
-2026-12-10。基于 P001–P033 的首轮及扩展调研；来源链接见 [LiteratureIndex.md](LiteratureIndex.md)，证据定位见 [EvidenceMatrix.md](EvidenceMatrix.md)。每条均为初步归纳，不代表全文、源码、数据或实验均已核实；带有“建议”“待核查”的内容不是已发表结论。尤其 RQ10 不作穷尽性断言。
+2026-12-10。基于 P001–P033 的既有文献分析；来源链接见 [LiteratureIndex.md](LiteratureIndex.md)，证据定位见 [EvidenceMatrix.md](EvidenceMatrix.md)。每条均为初步归纳，不代表全文、源码、数据或实验均已核实；带有“建议”“待核查”的内容不是已发表结论。尤其 RQ10 不作穷尽性断言。
 
 ## 1. 研究现状与目标
 
@@ -628,7 +628,7 @@ LIVIN 与 SciHorizon-eLab 已覆盖部分感知—规划—交互或规程—执
 
 来源/参考：P001/P013/P015/P024/P028；综合。
 
-## 第三轮补充及结论修订（P034–P044）
+## 建筑领域专项证据与结论修订（P034–P044）
 
 - RQ01.03、10.01、10.06：MAESTRO、MRAO、现场 BIM 机器人巡检、施工安全智能助手均存在相关研究。不能将真实建筑+XR+LLM+BIM 的组合直接作为创新。
 - RQ03.04、05.04、10.03、10.04：OBRNIT 已明确表示建筑与机器人能力、导航约束、巡检目标及 BIM 与现场不一致的类型；应与 CapNav 对照。
@@ -637,4 +637,4 @@ LIVIN 与 SciHorizon-eLab 已覆盖部分感知—规划—交互或规程—执
 - RQ05.10、08.09：P043 提供时间及站点变化下的施工安全泛化评价线索。
 - RQ10.09：P041 综述已报告空间推理精度、物理具身及数据治理挑战；后续须核查其引文。
 
-详见 [Round03-Construction.md](Round03-Construction.md) 和 [ResearchGap.md](ResearchGap.md)。这些补充主要是候选证据，并不代表完成全部 101 问题的正式结论。
+详见 [LiteratureAnalysis.md](LiteratureAnalysis.md) 和 [ResearchGap.md](ResearchGap.md)。这些补充主要是候选证据，并不代表完成全部 101 问题的正式结论。
