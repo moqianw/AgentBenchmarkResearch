@@ -74,3 +74,24 @@
 |D08|BIM IFC agent benchmark construction LLM evaluation dataset 2025 2026; BIM large language model construction benchmark Revit modeling Alwashah CEQuest BIM query construction scheduling LLM; benchmarking large language models construction scheduling Prieto BIM natural language Du multi agent code generation BIM|
 
 检索中重复出现的 EmbodiedBench、PARTNR、CapNav、IFC-Bench、BIM-Edit、生产 BIM 工作流及 BIMgent 保留旧编号，未重复计数。排行榜、营销网站及无明确论文记录的聚合页只作为发现入口。部分同名、期刊/会议版本和共享数据的研究仍需全文核验。未提供检索命中数或正式 PRISMA 流程图，不声称检索饱和。
+
+## 专项续检及新增来源
+
+实际检索主题：Text2BIM Generating Building Models large language model based multiagent framework Du Borrmann；construction scheduling using ChatGPT Prieto construction scheduling large language models；LLM agent benchmark building facility management HVAC digital twin construction BIM benchmark；HRIBench HomeSafeBench EARBench interactive safety embodied agent benchmark；Habitat 3.0 co habitat humans avatars robots benchmark official；DialNav Multi-turn Dialog Navigation with a Remote Guide ICCV 2025；EgoTaskQA Understanding Human Tasks in Egocentric Videos NeurIPS；HomeSafeBench embodied vision language models free exploration home safety inspection；IS-Bench interactive safety VLM driven embodied agents daily household tasks。另打开 EmbSpatial-Bench 与 OmniSpatial 原始 arXiv 页面。沿 P029 参考文献发现 Text2BIM 与 Prieto 施工计划研究。
+
+|ID|方向|研究|来源|用途|
+|---|---|---|---|---|
+|P098|D08,D05|Text2BIM: Generating Building Models Using a Large Language Model-Based Multiagent Framework|[来源](https://doi.org/10.1061/JCCEE5.CPENG-6386)|自然语言生成建筑模型、规则检查反馈|
+|P099|D08,D04|Investigating the Use of ChatGPT for the Scheduling of Construction Projects|[来源](https://www.mdpi.com/2075-5309/13/4/857)|工程任务分解、资源与进度计划|
+|P100|D06,D01|Habitat 3.0: A Co-Habitat for Humans, Avatars, and Robots|[来源](https://proceedings.iclr.cc/paper_files/paper/2024/hash/430894999584d0bd358611e2ecf00b15-Abstract-Conference.html)|真人与机器人协作仿真|
+|P101|D08|A review of LLMs and their applications in the architecture, engineering and construction industry|[来源](https://link.springer.com/article/10.1007/s10462-025-11241-7)|AEC领域任务与参考文献追踪|
+|P102|D08,D04|Evaluating AI-Generated Durations in Construction Scheduling Using Language Models: Insights from Industry Survey on Adoption, Challenges, and Future Prospects|[来源](https://doi.org/10.1061/9780784486962.043)|施工计划工期评价、专业人员调查|
+|P103|D08|Artificial Intelligence in Construction Project Management: A Systematic Literature Review of Cost, Time, and Safety Management|[来源](https://www.mdpi.com/2075-5309/16/5/1061)|成本、时间、安全相关任务发现|
+|P104|D02|EmbSpatial-Bench: Benchmarking Spatial Understanding for Embodied Tasks with Large Vision-Language Models|[来源](https://arxiv.org/abs/2406.05756)|第一视角六类空间关系|
+|P105|D02|OmniSpatial: Towards Comprehensive Spatial Reasoning Benchmark for Vision Language Models|[来源](https://arxiv.org/abs/2506.03135)|动态推理、复杂空间逻辑、交互与视角转换|
+|P106|D01,D05,D08|HomeSafeBench: A Benchmark for Embodied Vision-Language Models in Free-Exploration Home Safety Inspection|[来源](https://arxiv.org/abs/2509.23690)|主动探索及室内安全巡检|
+|P107|D01,D04,D05|IS-Bench: Evaluating Interactive Safety of VLM-Driven Embodied Agents in Daily Household Tasks|[来源](https://arxiv.org/abs/2506.16402)|交互作业的安全与成功联合评价|
+|P108|D03,D06|DialNav: Multi-turn Dialog Navigation with a Remote Guide|[来源](https://arxiv.org/abs/2509.12894)|导航人员与远程指导者的多轮对话|
+|P109|D02,D07|EgoTaskQA: Understanding Human Tasks in Egocentric Videos|[来源](https://arxiv.org/abs/2210.03929)|第一视角复杂目标导向作业理解|
+
+本轮合计新增 65 项 P045–P109。依然仅为来源核查及初筛，不增加已精读或已验证证据数。
