@@ -85,13 +85,13 @@
 |C059|OST-Bench|在线时空场景理解|S1/S2|已纳入 P154|
 |C060|EOC-Bench|第一视角物体识别、记忆及预测|S1/S2|已纳入 P212|
 |C061|EgoThink|第一人称视觉推理|S1/S2|已纳入 P155|
-|C062|Where Did I Leave My Keys?|第一视角情景记忆|S1/S2|待核原始来源|
+|C062|Where Did I Leave My Keys?|第一视角情景记忆|S1/S2|已纳入 P254|
 |C063|Surprise3D|复杂 3D 场景空间推理|S1/S2|已纳入 P156|
 |C064|NoisyEQA|不完美用户问题下的空间问答|S1/S2|已纳入 P157|
 |C065|MMSI-Video|视频空间推理|S1/S2|已纳入 P213|
 |C066|SPAR-Bench|空间指代推理|S1/S2|已纳入 P158|
 |C067|ViewSpatial|视点相关空间理解|S1/S2|已纳入 P214|
-|C068|MSMU-Bench|单图空间度量|S1/S2|待核原始来源|
+|C068|MSMU-Bench|单图空间度量|S1/S2|已纳入 P255|
 
 ## D03 导航与交互环境
 
@@ -101,7 +101,7 @@
 |C070|On Evaluation of Embodied Navigation Agents|导航指标与公平性|S1/S3/S4|已纳入 P160|
 |C071|Stay on the Path: Instruction Fidelity in Vision-and-Language Navigation|路线指令一致性|S1/S3/S4|已纳入 P161|
 |C072|Interactive Gibson Benchmark (iGibson 0.5)|障碍环境交互导航|S1/S3/S4|已纳入 P162|
-|C073|AI2-THOR|交互式室内环境|S1/S3/S4|待核原始来源|
+|C073|AI2-THOR|交互式室内环境|S1/S3/S4|已纳入 P256|
 |C074|Habitat 2.0|室内重排/导航环境|S1/S3/S4|已纳入 P215|
 |C075|iGibson 2.0|物体状态与交互环境|S1/S3/S4|已纳入 P163|
 |C076|VirtualHome|家庭活动程序与环境|S1/S3/S4|已纳入 P216|
@@ -123,8 +123,8 @@
 |---|---|---|---|---|
 |C088|ToolBench|真实 API 调用与评价|S5|已纳入 P225|
 |C089|ToolAlpaca|工具调用训练与评估|S5|已纳入 P166|
-|C090|Seal-Tools|工具能力评测|S5|待核原始来源|
-|C091|AgentBench-FC|函数调用接口，和 P022 的版本关系待查|S5|待核原始来源|
+|C090|Seal-Tools|工具能力评测|S5|已纳入 P257|
+|C091|AgentBench-FC|函数调用接口，和 P022 的版本关系待查|S5|已纳入 P258|
 |C092|WebArena|有状态网站任务|S5|已纳入 P167|
 |C093|WebArena-Verified|校验版，和 WebArena 的版本关系待查|S5|已纳入 P226|
 |C094|WorkArena|企业软件工具执行|S5|已纳入 P168|
@@ -136,7 +136,7 @@
 |候选ID|题名或项目检索词|筛选理由|发现入口|状态|
 |---|---|---|---|---|
 |C097|Watch-and-Help|协作意图理解与帮助|S1/S6/S7|已纳入 P170|
-|C098|RoboFactory|组合约束下的协作|S1/S6/S7|待核原始来源|
+|C098|RoboFactory|组合约束下的协作|S1/S6/S7|已纳入 P259|
 |C099|DIALFRED|对话驱动任务执行|S1/S6/S7|已纳入 P171|
 |C100|PersONAL|个性化具身 Agent|S1/S6/S7|已纳入 P228|
 |C101|HSRI Dataset|人机社会推理|S1/S6/S7|已纳入 P229|
@@ -155,7 +155,7 @@
 |C114|COIN|规程动作分段|S1/S6/S7|已纳入 P239|
 |C115|HowTo100M|长视频规程数据|S1/S6/S7|已纳入 P240|
 |C116|EgoSchema|长视频理解|S1/S6/S7|已纳入 P175|
-|C117|EgoLife|第一视角持续理解|S1/S6/S7|待核原始来源|
+|C117|EgoLife|第一视角持续理解|S1/S6/S7|已纳入 P260|
 |C118|VidEgoThink|第一视角具身理解|S1/S6/S7|已纳入 P176|
 |C119|X-LEBench|超长第一视角视频理解|S1/S6/S7|已纳入 P241|
 
@@ -165,11 +165,11 @@
 |---|---|---|---|---|
 |C120|Zheng and Fischer: prompt-based virtual assistant for natural-language BIM information search|作者与方法线索；须核查正式题名及 DOI|S8|已纳入 P242|
 |C121|Jiang and Dong: agentic AI for buildings / building-energy benchmark protocol|作者与方向线索；须核查正式题名及 DOI|S8|待核原始来源|
-|C122|CEQuest|施工估算和图纸教育问答，需核查独立学术论文|S8|待核原始来源|
+|C122|CEQuest|施工估算和图纸教育问答，需核查独立学术论文|S8|已纳入 P261|
 |C123|Multi-agent large language model framework for code-compliant automated design of reinforced concrete structures|工程约束及设计评价|S8|已纳入 P243|
 |C124|EPlus-LLM|建筑能耗建模方法与评估|S8|已纳入 P244|
 |C125|NADIA: Natural-language-based architectural detailing through interaction with AI|墙体构造详图任务|S8|已纳入 P245|
 
 ## 纳入处理
 
-逐项检索准确题名→核查论文或项目原始页面→核对 DOI/arXiv 与 P 表→检查是否回答 RQ→纳入 P 表或记录排除原因。不要直接把训练数据或算法方法计为完整 Agent Benchmark。候选历史记录：125；已转入主索引 112 条；已排除 1 条；仍待逐条核实 12 条。此数量不是唯一论文的严格去重数。
+逐项检索准确题名→核查论文或项目原始页面→核对 DOI/arXiv 与 P 表→检查是否回答 RQ→纳入 P 表或记录排除原因。不要直接把训练数据或算法方法计为完整 Agent Benchmark。候选历史记录：125；已转入主索引 120 条；已排除 1 条；仍待逐条核实 4 条。此数量不是唯一论文的严格去重数。
