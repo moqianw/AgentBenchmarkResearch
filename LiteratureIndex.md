@@ -72,3 +72,21 @@ P024、P030 为人员实验参考，P025–P027 为数据与感知评价参考�
 |P033|SciHorizon-eLab|2026 预印本|实验室规程编译、仿真认证及人机作业|[论文](https://arxiv.org/abs/2609.30971) · [项目](https://github.com/SciHorizon-elab/SciHorizon-elab)|
 
 检索关联：P032 使用 P027 Matterport3D；P028 正文 Introduction 引用 P031 的 2025 workshop 版本；P029 Related Work 讨论 P009 BIM-Edit 及其他 BIM 评价。P033 通过可重复实验与 Agent 评价检索发现。仅完成上述局部关联，未完成所有论文的前向/后向引用追踪。
+
+## 第三轮研究空白专项检索（P034–P044）
+
+|ID|研究|年份与类型|方向|原始来源|
+|---|---|---|---|---|
+|P034|OBRNIT: Ontology for BIM-Based Robotic Navigation and Inspection Tasks|2024 Buildings|BIM 导航与巡检本体|[原始来源](https://www.mdpi.com/2075-5309/14/8/2274)|
+|P035|Mixed Reality Assembly Orchestration for cross-laminated timber construction driven by zero-shot vision and LLM-based reasoning|2026 Automation in Construction|BIM+视觉+LLM+MR+执行|[原始来源](https://www.sciencedirect.com/science/article/pii/S0926580526003468)|
+|P036|Automating on-site object inspection with a quadruped robot and BIM|2025/2026 期刊条目（卷期待核实）|现场自动巡检|[原始来源](https://www.sciencedirect.com/science/article/pii/S0926580525006119)|
+|P037|MAESTRO: Fine-Tuned Multiagent Large Action Model-Based GenAI Assistant Integrating IoT Sensing, Smart Control, and Extended Reality for Human-Building Interaction|2026 ASCE|XR 建筑交互 Agent|[原始来源](https://doi.org/10.1061/JCCEE5.CPENG-7915)|
+|P038|AI-Powered Conversational Assistance in Augmented Reality for Multi-Step Tasks|2026 IEEE VR|真实人员多步骤 AR 助手|[原始来源](https://ieeexplore.ieee.org/abstract/document/11457520)|
+|P039|UndergrBench: Multimodal large language model benchmark for intelligent construction in underground engineering|2026 Automation in Construction|地下工程 MLLM 能力评测|[原始来源](https://www.sciencedirect.com/science/article/pii/S0926580526002384)|
+|P040|ConstrucSim: A Reproducible Platform for Dexterous Humanoid Robot Perception, Planning, and Contact in Construction|2026 ASCE|施工机器人感知、规划及接触|[原始来源](https://doi.org/10.1061/9780784486979.005)|
+|P041|Enabling spatial intelligence in the AEC lifecycle: a framework and review of large language models|2026 Artificial Intelligence Review|AEC 空间智能综述|[原始来源](https://doi.org/10.1007/s10462-026-11737-w)|
+|P042|Vision-language model-based intelligent assistant for onsite construction safety inspection|2026 Automation in Construction（DOI 年 2025）|现场安全巡检助手|[原始来源](https://doi.org/10.1016/j.autcon.2025.106728)|
+|P043|SafeBuild-Bench: A Temporal-Robust Construction Safety Benchmark with Graph-Enhanced Data Mining|2026 KDD|施工安全时序/站点泛化|[原始来源](https://doi.org/10.1145/3770855.3817581)|
+|P044|AI Agent Framework Research for Dynamic BIM Query via Retrieval-Augmented Code Generation for IFC|2026 Buildings|BIM 查询工具与纠错|[原始来源](https://www.mdpi.com/2075-5309/16/14/2786)|
+
+本轮为研究空白验证与候选扩展。P034 核查正文，P041 核查出版商摘要，其余主要来自出版商摘要/检索结果，不计为全文精读；部分出版商全文访问失败。实际检索主题：real world construction site embodied agent BIM AR navigation inspection；construction robot BIM navigation inspection；underground construction MLLM benchmark；AR AI task guidance worker。详见 Round03-Construction.md。
