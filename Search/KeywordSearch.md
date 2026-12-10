@@ -134,3 +134,8 @@ P024、P030 为人员实验参考，P025–P027 为数据与感知评价参考�
 ## 候选专项核查补充
 
 2026-12-10：按未核候选题名继续检索，覆盖空间推理、导航、社会交互、工具、安全约束、规程视频和建筑设计。另检索 SENTINEL/EARBench/AGENTSAFE/SafeMind/HASARD、ASIMOV、COIN/HowTo100M/X-LeBench、Zheng/Fischer BIM-GPT、EPlus-LLM、NADIA、code-compliant structural design。新增来源与筛选依据见 SourceScreening.md。未满足停止标准。
+
+
+## 剩余候选的精确查询
+
+2026-12-10：检索 AI2-THOR、NavRAG-CE、Seal-Tools、RoboFactory、EgoLife、WhatIsWhere、MSMU-Bench、Q-Spatial++、CEQuest、AgentBench-FC、Where Did I Leave My Keys、Jiang/Dong building energy benchmark。实际结果见 SourceScreening.md，未可靠核对的保留在 CandidateQueue.md。仍有新结果，停止标准未满足。
