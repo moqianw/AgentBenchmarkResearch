@@ -150,3 +150,22 @@ P024、P030 为人员实验参考，P025–P027 为数据与感知评价参考�
 |P095|AgentDyn: A Dynamic Open-Ended Benchmark for Evaluating Prompt Injection Attacks of Real-World Agent Security System|2026|预印本/Benchmark|D05|[原始/项目来源](https://arxiv.org/abs/2602.03117)|
 |P096|A Survey of Spatial Intelligence Benchmarks for MLLMs, VLAs, and World Models|年份待核查|综述索引|D02|[原始/项目来源](https://spatialintelligencesurvey.github.io/)|
 |P097|A Survey on Evaluation of Embodied AI|年份待核查|综述索引|D01|[原始/项目来源](https://github.com/EmbodiedAISurvey/Embodied-AI-Eval-Survey)|
+
+### 第四轮续：AEC 引用及专项核查
+
+|ID|研究|年份|类型|方向|来源|
+|---|---|---|---|---|---|
+|P098|Text2BIM: Generating Building Models Using a Large Language Model-Based Multiagent Framework|2025/2026期刊；2024预印本|方法及实验|D08,D05|[来源](https://doi.org/10.1061/JCCEE5.CPENG-6386)|
+|P099|Investigating the Use of ChatGPT for the Scheduling of Construction Projects|2023|方法及实验|D08,D04|[来源](https://www.mdpi.com/2075-5309/13/4/857)|
+|P100|Habitat 3.0: A Co-Habitat for Humans, Avatars, and Robots|2024 ICLR|环境/Benchmark|D06,D01|[来源](https://proceedings.iclr.cc/paper_files/paper/2024/hash/430894999584d0bd358611e2ecf00b15-Abstract-Conference.html)|
+|P101|A review of LLMs and their applications in the architecture, engineering and construction industry|2025|综述|D08|[来源](https://link.springer.com/article/10.1007/s10462-025-11241-7)|
+|P102|Evaluating AI-Generated Durations in Construction Scheduling Using Language Models: Insights from Industry Survey on Adoption, Challenges, and Future Prospects|2026|人员调查|D08,D04|[来源](https://doi.org/10.1061/9780784486962.043)|
+|P103|Artificial Intelligence in Construction Project Management: A Systematic Literature Review of Cost, Time, and Safety Management|2026|综述|D08|[来源](https://www.mdpi.com/2075-5309/16/5/1061)|
+|P104|EmbSpatial-Bench: Benchmarking Spatial Understanding for Embodied Tasks with Large Vision-Language Models|2024 ACL|Benchmark|D02|[来源](https://arxiv.org/abs/2406.05756)|
+|P105|OmniSpatial: Towards Comprehensive Spatial Reasoning Benchmark for Vision Language Models|2026 ICLR|Benchmark|D02|[来源](https://arxiv.org/abs/2506.03135)|
+|P106|HomeSafeBench: A Benchmark for Embodied Vision-Language Models in Free-Exploration Home Safety Inspection|2025预印本|Benchmark|D01,D05,D08|[来源](https://arxiv.org/abs/2509.23690)|
+|P107|IS-Bench: Evaluating Interactive Safety of VLM-Driven Embodied Agents in Daily Household Tasks|2026 AAAI；2025预印本|Benchmark|D01,D04,D05|[来源](https://arxiv.org/abs/2506.16402)|
+|P108|DialNav: Multi-turn Dialog Navigation with a Remote Guide|2025 ICCV|Benchmark|D03,D06|[来源](https://arxiv.org/abs/2509.12894)|
+|P109|EgoTaskQA: Understanding Human Tasks in Egocentric Videos|2022 NeurIPS|Benchmark|D02,D07|[来源](https://arxiv.org/abs/2210.03929)|
+
+另见 [Search/CandidateQueue.md](Search/CandidateQueue.md)：经综述及索引发现、待逐篇核实的候选条目，不计入 P 文献数量。
