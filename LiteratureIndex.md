@@ -38,3 +38,28 @@ P010 同样具备 Benchmark 设计，纳入工程任务参考，但非现场物�
 
 ## 新仓库复核与补充检索（2026-12-10）
 实际公开检索主题：EAI、EmbodiedBench、PARTNR、OpenEQA、HoloAssist、BIM Agent Benchmark / IFC-Bench / BIM-Edit / AEC-Bench、VSI-Bench、Habitat SPL，以及 `construction augmented reality assembly task human study benchmark task guidance time errors NASA TLX`（纳入 P011/P012）。IFC-Bench v2.0.4 的 QA、模型数和答案变化见 Round01-Analysis.md；无完整检索数量，未进行穷尽式检索。BIM-Edit、AEC-Bench 的 arXiv HTML 全文入口本轮无法打开，使用摘要及官方数据说明。
+
+## 第二轮扩展（2026-12-10）
+
+|ID|研究|年份与类型|方向|原始来源|
+|---|---|---|---|---|
+|P013|CapNav|2026 CVPR|能力条件导航|[原始来源](https://makeabilitylab.github.io/CapNav/)|
+|P014|SafeAgentBench|2024 预印本（发表版本待核对）|安全任务规划|[原始来源](https://safeagentbench.github.io/)|
+|P015|ToolSandbox|2024 预印本|有状态工具交互|[原始来源](https://arxiv.org/abs/2408.04682)|
+|P016|τ-bench|2024 预印本|工具与用户交互|[原始来源](https://arxiv.org/abs/2406.12045)|
+|P017|τ²-bench|2025 预印本|双主体共享状态|[原始来源](https://arxiv.org/abs/2506.07982)|
+|P018|ALFRED|2020 CVPR|长程具身任务|[原始来源](https://askforalfred.com/)|
+|P019|TEACh|2022|对话式具身任务|[原始来源](https://teachingalfred.github.io/)|
+|P020|BEHAVIOR-1K|2023 CoRL 论文集|状态目标与物理仿真|[原始来源](https://proceedings.mlr.press/v205/li23a.html)|
+|P021|OSWorld|2024 NeurIPS|真实软件操作|[原始来源](https://os-world.github.io/)|
+|P022|AgentBench|2024 ICLR|通用智能体|[原始来源](https://arxiv.org/abs/2308.03688)|
+|P023|LIVIN|2026 预印本|真实空间数字孪生|[原始来源](https://arxiv.org/abs/2610.12069)|
+|P024|BIM-ARDM|2022 Buildings|真实建筑巡检人员实验|[原始来源](https://doi.org/10.3390/buildings12020140)|
+|P025|Ego-Exo4D|2024 CVPR / 2025 IJCV|真实作业多视角数据|[原始来源](https://link.springer.com/article/10.1007/s11263-025-02557-6)|
+|P026|ScanNet|2017 CVPR|空间感知数据|[原始来源](https://www.scan-net.org/ScanNet/)|
+|P027|Matterport3D|2017 3DV|建筑级空间数据|[原始来源](https://3dvision.princeton.edu/projects/2017/Matterport3D/)|
+|P028|BIBIMBAP|2026 EC3 / 预印本|IFC CRUD 编程评价|[原始来源](https://ec-3.org/publication/ec32026_271/)|
+|P029|Production BIM Workflows Using Agentic Automation|2026 Buildings|生产 BIM 工作流|[原始来源](https://www.mdpi.com/2075-5309/16/21/4183)|
+|P030|How Human–Robot Interaction Can Influence Task Performance and Perceived Cognitive Load at Different Support Conditions|2025 Information|人机实验统计方法|[原始来源](https://www.mdpi.com/2078-2489/16/5/374)|
+
+P024、P030 为人员实验参考，P025–P027 为数据与感知评价参考；不计作完整 Agent Benchmark。实际检索主题：long horizon embodied benchmark、BIM construction inspection AR user study、multi floor capability conditioned navigation、stateful tool use benchmark、egocentric human activity dataset、BIM editing benchmark、indoor RGB-D dataset。公开搜索未提供完整筛查计数；未穷尽引文链。
