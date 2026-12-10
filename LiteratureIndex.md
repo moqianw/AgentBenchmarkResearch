@@ -1,8 +1,8 @@
 # Agent Benchmark 文献总索引
 
-更新：2026-12-10。**当前仅为广泛发现与收集阶段，不进行相关性筛选、排除、质量评价或全文精读。** 主索引 1309 条记录（P001–P1309），含原有264条和1045条由公开索引直接发现的记录。新增条目的题名、日期、类型和链接来自第三方索引，未独立核实，不等同已确认论文或独立 Benchmark。P 编号稳定，主方向仅为组织用途；同一体系的不同版本可保留。仅按相同论文URL/arXiv/DOI标识避免重复建档，不进行相关性淘汰。历史分析P001–P044保留。检索来源见 [Search/KeywordSearch.md](Search/KeywordSearch.md) 与 [Search/DiscoverySources.md](Search/DiscoverySources.md)。历史核查见 [Search/SourceScreening.md](Search/SourceScreening.md)、[Search/CandidateQueue.md](Search/CandidateQueue.md)。
+更新：2026-12-10。**广泛发现与收集阶段，不进行相关性筛选、排除、质量评价或全文精读。** 主索引 1439 条记录（P001–P1439），含原有264条及新增1175条。新增条目来自公开索引、关键词检索与参考文献，仅为发现记录，不等同已经核实的论文或独立Benchmark。P编号稳定，主方向仅作组织；次方向用标签表示。完全一致的题名或论文标识只建一个记录，版本关系尚待确认。历史分析P001–P044保留。来源见 [Search/KeywordSearch.md](Search/KeywordSearch.md)、[Search/DiscoverySources.md](Search/DiscoverySources.md)。历史核查见 [Search/SourceScreening.md](Search/SourceScreening.md) 与 [Search/CandidateQueue.md](Search/CandidateQueue.md)。
 
-## D01 综合具身智能（91）
+## D01 综合具身智能（100）
 
 |ID|研究|年份/发表状态|类型|方向标签|来源|调研用途|状态|候选来源|
 |---|---|---|---|---|---|---|---|---|
@@ -97,8 +97,17 @@
 |P943|BestMan|2026 / CCF Transactions on Pervasive Computing and Interaction|Real2Sim (household scenes)|D01|[索引所列来源](https://arxiv.org/abs/2606.18646)|具身评测索引发现|待原始来源核查／未筛选|MXI:08-mobile-manipulation-household|
 |P944|DeViGrasp-Bench|2026|Sim|D01|[索引所列来源](https://arxiv.org/abs/2609.22278)|具身评测索引发现|待原始来源核查／未筛选|MXI:08-mobile-manipulation-household|
 |P945|MuSTMM|2026|Sim (spatial audio, 31 scenes)|D01|[索引所列来源](https://arxiv.org/abs/2610.21429)|具身评测索引发现|待原始来源核查／未筛选|MXI:08-mobile-manipulation-household|
+|P1335|Intelligent Automation for Embodied Benchmark Construction: Pipelines, Embodiments, Simulators, and Trends|2026|综述|D01,D04|[检索链接](https://arxiv.org/abs/2606.12207)|关键词检索发现|待核／未筛选|直接检索|
+|P1336|Do World Models Make Better Robots? A Survey of Evaluation Benchmarks for Predictive Embodied Intelligence|2026|综述|D01,D02|[检索链接](https://arxiv.org/abs/2609.29669)|关键词检索发现|待核／未筛选|直接检索|
+|P1340|Embodied Arena: A Comprehensive, Unified, and Evolving Evaluation Platform for Embodied AI|2025预印本|平台|D01,D02,D04|[检索链接](https://arxiv.org/abs/2509.15273)|关键词检索发现|待核／未筛选|综述索引|
+|P1341|RoboVerse|2025预印本|平台|D01,D05|[检索链接](https://arxiv.org/abs/2504.18904)|关键词检索发现|待核／未筛选|综述索引|
+|P1343|MolmoSpaces|2026预印本|平台/Benchmark|D01,D02|[检索链接](https://arxiv.org/abs/2602.11337)|关键词检索发现|待核／未筛选|综述索引|
+|P1345|Ai2 VLA Evaluation Harness (vla-eval)|2026预印本|评价平台|D01,D05|[检索链接](https://arxiv.org/abs/2603.13966)|关键词检索发现|待核／未筛选|综述索引|
+|P1347|Datasets, Benchmarks and Data Engines for VLA models|2026预印本|综述|D01,D05|[检索链接](https://arxiv.org/abs/2604.23001)|关键词检索发现|待核／未筛选|综述索引|
+|P1348|When the World Is the Test Suite: Agentic Intelligence for the Physical World|2026预印本|综述线索|D01,D04|[检索链接](https://arxiv.org/abs/2611.22291)|关键词检索发现|待核／未筛选|综述索引|
+|P1349|How Should World Models Be Evaluated for Embodied Decision-Making?|2026预印本|立场论文|D01,D04|[检索链接](https://arxiv.org/abs/2606.15032)|关键词检索发现|待核／未筛选|综述索引|
 
-## D02 空间理解与空间数据（306）
+## D02 空间理解与空间数据（311）
 
 |ID|研究|年份/发表状态|类型|方向标签|来源|调研用途|状态|候选来源|
 |---|---|---|---|---|---|---|---|---|
@@ -408,8 +417,13 @@
 |P1109|ROAM-Bench|2026|Sim|D02|[索引所列来源](https://arxiv.org/abs/2611.33143)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
 |P1110|SpatialToM|2026|QA (VirtualHome)|D02|[索引所列来源](https://arxiv.org/abs/2611.36849)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
 |P1111|Lost on Campus|2026|Real2Sim (3DGS)|D02|[索引所列来源](https://arxiv.org/abs/2611.33145)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1337|Spatial intelligence in vision-language models: a comprehensive survey|2026|综述|D02|[检索链接](https://link.springer.com/article/10.1007/s10462-026-11671-x)|关键词检索发现|待核／未筛选|直接检索|
+|P1338|Video-MSR: Benchmarking Multi-hop Spatial Reasoning Capabilities of MLLMs|2026|Benchmark|D02,D04|[检索链接](https://arxiv.org/abs/2601.09430)|关键词检索发现|待核／未筛选|直接检索|
+|P1339|OVO-S-Bench: A Hierarchical Benchmark for Streaming Spatial Intelligence in Multimodal LLMs|2026 EMNLP|Benchmark|D02,D07|[检索链接](https://github.com/InternLM/OVO-S-Bench)|关键词检索发现|待核／未筛选|直接检索|
+|P1342|GRUtopia / InternUtopia|2024预印本|平台|D02,D01|[检索链接](https://arxiv.org/abs/2407.10943)|关键词检索发现|待核／未筛选|综述索引|
+|P1346|IR-SIM|2026预印本|环境|D02,D03|[检索链接](https://arxiv.org/abs/2606.08729)|关键词检索发现|待核／未筛选|综述索引|
 
-## D03 空间导航与环境（288）
+## D03 空间导航与环境（289）
 
 |ID|研究|年份/发表状态|类型|方向标签|来源|调研用途|状态|候选来源|
 |---|---|---|---|---|---|---|---|---|
@@ -701,6 +715,7 @@
 |P1029|Marine Race Arena|2026 / Zenodo (CERN European Organization for Nuclear Research)|Sim (HoloOcean)|D03|[索引所列来源](https://doi.org/10.5281/zenodo.22757859)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
 |P1030|AQUAACT|2026|Sim + Real (data)|D03|[索引所列来源](https://arxiv.org/abs/2610.25534)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
 |P1031|LandMarkVLN|2026|Audit (VLN)|D03|[索引所列来源](https://arxiv.org/abs/2611.36423)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1344|ProcTHOR|2022预印本|环境|D03,D01|[检索链接](https://arxiv.org/abs/2206.06994)|关键词检索发现|待核／未筛选|综述索引|
 
 ## D04 任务规划（251）
 
@@ -1271,7 +1286,7 @@
 |P1243|LUDIUS|2026|Sim|D06|[索引所列来源](https://arxiv.org/abs/2611.34328)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
 |P1244|AIRIS|2026|QA (video)|D06|[索引所列来源](https://arxiv.org/abs/2611.34347)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
 
-## D07 AR/VR 与人员作业（19）
+## D07 AR/VR 与人员作业（118）
 
 |ID|研究|年份/发表状态|类型|方向标签|来源|调研用途|状态|候选来源|
 |---|---|---|---|---|---|---|---|---|
@@ -1294,8 +1309,107 @@
 |P254|Where did I leave my keys? — Episodic-Memory-Based Question Answering on Egocentric Videos|2022 CVPR|Benchmark/数据集|D07,D02|[来源](https://ieeexplore.ieee.org/document/9857465/)|情景记忆与第一视角问答|来源初筛|C062|
 |P260|EgoLife: Towards Egocentric Life Assistant|2025 CVPR|数据集/Benchmark/方法|D07,D02|[来源](https://arxiv.org/abs/2503.03803)|长期第一视角记忆与生活助手|来源初筛|C117|
 |P262|Benchmarking Egocentric Multimodal Goal Inference for Assistive Wearable Agents|2025 NeurIPS|Benchmark/数据集|D07,D06|[来源](https://proceedings.neurips.cc/paper_files/paper/2025/hash/23ab960082db936f874b171822e0d097-Abstract-Datasets_and_Benchmarks_Track.html)|多模态目标推断与可穿戴助手|来源初筛|新检索|
+|P1326|A Systematic Literature Review of Augmented Reality’s Development in Construction|2026|综述|D07,D08|[检索链接](https://doi.org/10.3390/electronics15010225)|关键词检索发现|待核／未筛选|直接检索|
+|P1327|Augmented reality-based guidance in product assembly and maintenance/repair perspective: A state of the art review on challenges and opportunities|2023|综述|D07,D06|[检索链接](https://www.sciencedirect.com/science/article/pii/S0957417422020012)|关键词检索发现|待核／未筛选|直接检索|
+|P1328|A systematic review of different adoption strategies for augmented reality in maintenance: bridging theory and practice|2025|综述|D07,D06|[检索链接](https://link.springer.com/article/10.1007/s42452-025-07968-1)|关键词检索发现|待核／未筛选|直接检索|
+|P1329|A Framework to Establish an Assistance System by Using Reality Technology in Maintenance|2021|方法/案例|D07,D06|[检索链接](https://www.sciencedirect.com/science/article/pii/S2212827121010015)|关键词检索发现|待核／未筛选|直接检索|
+|P1330|IndEgo: A Dataset of Industrial Scenarios and Collaborative Work for Egocentric Assistants|2025 NeurIPS|数据集|D07,D06|[检索链接](https://proceedings.neurips.cc/paper_files/paper/2025/hash/8e5dc5969a6174fcaaececd890c7f59b-Abstract-Datasets_and_Benchmarks_Track.html)|关键词检索发现|待核／未筛选|直接检索|
+|P1331|The Effect of Augmented Reality on Performance, Task Loading, and Situational Awareness in Construction Inspection Tasks|2024 SUI|人员实验|D07,D08,D06|[检索链接](https://doi.org/10.1145/3677386.3682082)|关键词检索发现|待核／未筛选|直接检索|
+|P1332|Exploring the Construction Task Performance and Cognitive Workload of Augmented Reality-Assisted Rebar Inspection Tasks|2020|人员实验|D07,D08,D06|[检索链接](https://doi.org/10.1061/9780784482865.048)|关键词检索发现|待核／未筛选|直接检索|
+|P1333|Risk awareness assessment of construction workers wearing AR head-mounted displays using EEG signals|2025|人员实验|D07,D08,D06|[检索链接](https://www.sciencedirect.com/science/article/abs/pii/S0022437525001562)|关键词检索发现|待核／未筛选|直接检索|
+|P1334|Evaluation of Trade-Offs in Augmented Reality Head-Mounted Displays for Construction Assembly: Task Performance and Cognitive and Physical Ergonomics|2025|人员实验|D07,D08,D06|[检索链接](https://doi.org/10.1061/JAEIED.AEENG-2120)|关键词检索发现|待核／未筛选|直接检索|
+|P1350|Design Assessment in Virtual and Mixed Reality Environments: Comparison of Novices and Experts|2019|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献23|
+|P1351|Smart Facility Management System Based on Open BIM and Augmented Reality Technology|2021|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献24|
+|P1352|Potentials of Augmented Reality in a BIM Based Building Submission Process|2021|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献25|
+|P1353|A Research Framework of Mitigating Construction Accidents in High-Rise Building Projects via Integrating Building Information Modeling with Emerging Digital Technologies|2021|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献26|
+|P1354|Barriers to Digital Technology Deployment in Value Management Practice|2022|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献28|
+|P1355|Unmanned Aerial Vehicle (UAV) path planning and control assisted by Augmented Reality (AR): The case of indoor drones|2024|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献29|
+|P1356|Low-cost mobile augmented reality service for building information modeling|2023|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献30|
+|P1357|Proposal for the Deployment of an Augmented Reality Tool for Construction Safety Inspection|2022|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献31|
+|P1358|Use of augmented reality technology to enhance comprehension of construction assemblies|2019|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献32|
+|P1359|BIM Integration in Augmented Reality Model|2019|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献33|
+|P1360|From BIM to metaverse for AEC industry|2024|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献34|
+|P1361|Sensory augmentation for subsea robot teleoperation|2023|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献35|
+|P1362|Feasibility of augmented reality technology for communication in the construction industry|2021|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献36|
+|P1363|Cognitive ergonomics-based Augmented Reality application for construction performance|2023|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献37|
+|P1364|Advancing the Decarbonization of the Construction Sector: Lifecycle Quality and Performance Assurance of Nearly Zero-Energy Buildings|2024|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献68|
+|P1365|Using a hybrid method to assess the consequence of hazards on the project success factors|2025|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献69|
+|P1366|Augmented Reality Framework for Retrieving Information of Moving Objects on Construction Sites|2024|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献70|
+|P1367|Exploring Georeferenced Augmented Reality for Architectural Visualization with Unmanned Aerial Vehicles|2024|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献71|
+|P1368|Scene Understanding for Dimensional Compliance Checks in Mixed-Reality|2024|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献73|
+|P1369|Exploring Disciplinary Technologies for Increased Accessibility in the Civil Engineering and Construction Industry: Starting the Conversation|2021|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献74|
+|P1370|Rethinking Digital Construction: A Collaborative Future of Humans, Machines and Craft|2024|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献75|
+|P1371|Augmenting Blueprints: A Mobile AR Viewer for Architectural Prototypes|2024|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献76|
+|P1372|Hmds for Augmented Reality In Aeco: Fundamental Features for Device Selection|2022|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献77|
+|P1373|The rise of digitalization in constructions: State-of-the-art in the use of sensing technology for advanced building-assistance systems|2024|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献78|
+|P1374|A Reconstruction of the Shrine of the Prophet Nahum: An Analysis of 3D Documentation Methods and Data Transfer Technology for Virtual and Augmented Realities|2025|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献79|
+|P1375|Conceptual model of fault analysis for buildings based in WSN, BIM and mobile augmented reality|2019|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献80|
+|P1376|Implementation of augmented reality in BIM-enabled construction projects: A bibliometric literature review and a case study from China|2024|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献114|
+|P1377|Unlocking the Potential of Digital Twins in Construction: A Systematic and Quantitative Review Using Text Mining|2024|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献115|
+|P1378|Quantifying the Impact of Technology Utilization on Schedule and Cost Performance in Construction Projects|2024|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献116|
+|P1379|Augmented Reality in the Construction Industry: An Industry’s Perspective of Its Users, Phases, and Future Trends|2020|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献117|
+|P1380|Digital Twins in Construction: Architecture, Applications, Trends and Challenges|2024|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献118|
+|P1381|Prospective Directions in the Computer Systems Industry Foundation Classes (IFC) for Shaping Data Exchange in the Sustainability and Resilience of Cities|2024|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献119|
+|P1382|Investigating the influence of ict application in construction jobsites: A systematic review and bibliometric analysis|2024|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献120|
+|P1383|Developing an integrated digital delivery framework for designing and planning construction projects: A review of interoperable digital technologies|2025|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献121|
+|P1384|Extended Reality (XR) Training in the Construction Industry: A Content Review|2024|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献122|
+|P1385|Extended reality (XR)—A magic box of digitalization in driving sustainable development of the construction industry: A critical review|2024|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献123|
+|P1386|Maturity Evaluation Methods for BIM-Based AR/VR in Construction Industry: A Literature Review|2023|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献124|
+|P1387|Augmented reality in US Construction: Trends and future directions|2025|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献125|
+|P1388|The Role of Augmented Reality (AR) in Enhancing Construction Site Visualization and Planning|2025|参考文献线索|D07,D08|[发现来源](https://www.mdpi.com/2079-9292/15/1/225)|参考索引发现|待核／未筛选|AR施工综述参考文献139|
+|P1389|ProAssist|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1390|Ambient synthetic labels|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1391|EgoLongQA|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1392|Ego-CoMist|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1393|QICD|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1394|LiveCook|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1395|MMDuet2|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1396|ESTP-IT|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1397|Ego4D Narration Stream|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1398|GoalStep LiveChat|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1399|Proact-VL|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1400|Ego-EXTRA|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1401|WTaG|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1402|QEVD / FitCoach|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1403|Live-CC-5M|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1404|Live-WhisperX-526K|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1405|JoyAI-VL-Interaction|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1406|StreamingQA-120K|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1407|Streamo-Instruct-465K|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1408|Inf-Streams-Train|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1409|TimeChat-Online-139K|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1410|ROMA proactive|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1411|ThinkStream|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1412|ViSpeak-Instruct|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1413|SOVBench-T|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1414|RealTimeVideo-112K|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1415|SVBench|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1416|CogStream|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1417|EgoExoLearn|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1418|ENIGMA-360|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1419|HT-Step|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1420|HowToCaption|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1421|IMPACT|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1422|EgoPER|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1423|EPIC-Tent|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1424|IndustReal|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1425|EgoOops|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1426|Ego-MC-Bench|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1427|EgoServe|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1428|VIABench|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1429|OmniAssistBench|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1430|Omni-DuplexEval|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1431|HD-EPIC|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1432|InteractSpeech|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1433|Seamless Interaction|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1434|EgoCom|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1435|MMCSG|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1436|CrossTask|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1437|ViTT|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1438|GuideMe|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
+|P1439|Gander|待查|数据集/Benchmark线索|D07,D06|[发现来源](https://hellomuffin.github.io/streaming-assistant-datasets/catalog/)|参考索引发现|待核／未筛选|Streaming Assistant Catalog|
 
-## D08 建筑工程与 BIM（51）
+## D08 建筑工程与 BIM（67）
 
 |ID|研究|年份/发表状态|类型|方向标签|来源|调研用途|状态|候选来源|
 |---|---|---|---|---|---|---|---|---|
@@ -1350,6 +1464,22 @@
 |P253|A Lightweight Multi-Agent Framework for Automated Concrete Barrier Design|2026预印本|方法及实验|D08,D05|[来源](https://arxiv.org/abs/2606.12040)|结构设计自动化与规范|来源初筛|新检索|
 |P261|CEQuest: Benchmarking Large Language Models for Construction Estimation|2025预印本|Benchmark|D08|[来源](https://arxiv.org/abs/2508.16081)|施工图解读与工程估算|来源初筛|C122|
 |P264|An agentic AI-enabled physics-informed machine learning framework for grid-interactive, decarbonized building operations|2026|方法/Benchmark|D08,D05|[论文](https://www.sciencedirect.com/science/article/pii/S2666792426000120)|建筑能耗多Agent、工具选择、参数和运行效率评价；仅摘要可见|来源初筛|新检索|
+|P1310|Dataset and benchmark for as-built BIM reconstruction from real-world point cloud (BIMNet)|2025|Benchmark/数据集|D08,D02|[检索链接](https://doi.org/10.1016/j.autcon.2025.106096)|关键词检索发现|待核／未筛选|直接检索|
+|P1311|From Measured Geometry to Editable BIM: A Representation-Centered Review of Existing-Building Scan-to-BIM Reconstruction|2026|综述|D08,D02|[检索链接](https://www.mdpi.com/2075-5309/16/20/4095)|关键词检索发现|待核／未筛选|直接检索|
+|P1312|Indoor scan-to-BIM automation: From mobile perception to 3D building modelling|2026|综述|D08,D02|[检索链接](https://www.sciencedirect.com/science/article/pii/S092658052500771X)|关键词检索发现|待核／未筛选|直接检索|
+|P1313|Indoor 3D point cloud reconstruction for scan-to-BIM automation|2026|综述/方法线索|D08,D02|[检索链接](https://www.sciencedirect.com/science/article/pii/S0926580526000944)|关键词检索发现|待核／未筛选|直接检索|
+|P1314|Semantic annotation of 3D point clouds via label transfer from BIM models for AEC applications|2026|方法|D08,D02|[检索链接](https://www.sciencedirect.com/science/article/pii/S2590123026018293)|关键词检索发现|待核／未筛选|直接检索|
+|P1315|Bridging the BIM-to-scan gap: Physically grounded virtual scanning and hierarchical unsupervised domain adaptation for point cloud semantic segmentation|2026|方法|D08,D02|[检索链接](https://www.sciencedirect.com/science/article/pii/S0926580526003997)|关键词检索发现|待核／未筛选|直接检索|
+|P1316|OpenConstruction: A Systematic Synthesis of Open Visual Data Sets for Data-Centric Intelligence in Construction Monitoring|2026|综述/数据集索引|D08,D02|[检索链接](https://ascelibrary.org/doi/10.1061/JCCEE5.CPENG-7313)|关键词检索发现|待核／未筛选|直接检索|
+|P1317|Are large pre-trained vision language models effective construction safety inspectors (ConstructionSite 10k)|2026|Benchmark/数据集|D08,D02|[检索链接](https://doi.org/10.1017/dce.2026.10044)|关键词检索发现|待核／未筛选|直接检索|
+|P1318|Leveraging large language models for BIM-based automated compliance checking|2026|方法/实验|D08,D05|[检索链接](https://doi.org/10.1016/j.autcon.2025.106707)|关键词检索发现|待核／未筛选|直接检索|
+|P1319|Automated Compliance Checking for BIM Models via a Large Language Model–Driven BIM-to-Text Paradigm|2026|方法/实验|D08,D05|[检索链接](https://ascelibrary.org/doi/10.1061/JCCEE5.CPENG-7613)|关键词检索发现|待核／未筛选|直接检索|
+|P1320|Enabling large language models for automated compliance checking of BIM models in architectural engineering through semantic modelling and linking|2026|方法/实验|D08,D05|[检索链接](https://doi.org/10.1108/ECAM-09-2025-1438)|关键词检索发现|待核／未筛选|直接检索|
+|P1321|Automating geometry-intensive compliance checking in BIM: Graph-based semantic reasoning framework|2026|Benchmark/方法|D08,D02,D05|[检索链接](https://www.sciencedirect.com/science/article/pii/S0926580526002797)|关键词检索发现|待核／未筛选|直接检索|
+|P1322|BIM-AuditBench: A Granularity-Controlled Benchmark for Evaluating Large Language Models in BIM-based Code Compliance Checking|2026|预印本/Benchmark|D08,D05|[检索链接](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7656177)|关键词检索发现|待核／未筛选|直接检索|
+|P1323|The Hilti SLAM Challenge Dataset|2022|数据集/Benchmark|D08,D03|[检索链接](https://ieeexplore.ieee.org/document/9797800/)|关键词检索发现|待核／未筛选|直接检索|
+|P1324|Hilti SLAM Challenge 2023: Benchmarking Single + Multi-session SLAM across Sensor Constellations in Construction|2024|数据集/Benchmark|D08,D03|[检索链接](https://doi.org/10.1109/lra.2024.3421791)|关键词检索发现|待核／未筛选|直接检索|
+|P1325|A large language model-based building operation and maintenance information query|2025|方法/实验|D08,D05|[检索链接](https://www.sciencedirect.com/science/article/pii/S0378778825002452)|关键词检索发现|待核／未筛选|直接检索|
 
 ## 版本关联及待核问题
 
