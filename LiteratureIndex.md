@@ -1,6 +1,6 @@
 # Agent Benchmark 文献总索引
 
-更新：2026-12-10。主索引 253 条（P001–P253），包含论文、挑战、数据集、项目与综述；不是 253 个独立 Benchmark。P 编号永久稳定。每条只在其主方向出现一次，次方向以标签表示。P001–P044 有初步分析；P005 含部分源码核查；P045–P253 仅来源初筛，未逐项全文精读；未确认的年份、出版状态、版本关系仍需核对。完整检索记录见 [Search/KeywordSearch.md](Search/KeywordSearch.md)、[Search/SourceScreening.md](Search/SourceScreening.md)，未核候选见 [Search/CandidateQueue.md](Search/CandidateQueue.md)。
+更新：2026-12-10。主索引 262 条（P001–P262），包含论文、挑战、数据集、项目与综述；不是 262 个独立 Benchmark。P 编号永久稳定。每条只在其主方向出现一次，次方向以标签表示。P001–P044 有初步分析；P005 含部分源码核查；P045–P262 仅来源初筛，未逐项全文精读；未确认的年份、出版状态、版本关系仍需核对。完整检索记录见 [Search/KeywordSearch.md](Search/KeywordSearch.md)、[Search/SourceScreening.md](Search/SourceScreening.md)，未核候选见 [Search/CandidateQueue.md](Search/CandidateQueue.md)。
 
 ## D01 综合具身智能（17）
 
@@ -24,7 +24,7 @@
 |P133|MineDojo|2022 NeurIPS|Benchmark/环境|D01|[来源](https://proceedings.neurips.cc/paper_files/paper/2022/hash/74a67268c5cc5910f64938cac4526a90-Abstract.html)|开放世界交互任务|来源初筛|C027|
 |P200|PCA-Bench|2024 ACL Findings|Benchmark|D01,D04|[来源](https://aclanthology.org/2024.findings-acl.64/)|感知—认知—动作评价|来源初筛|C012|
 
-## D02 空间理解与空间数据（53）
+## D02 空间理解与空间数据（54）
 
 |ID|研究|年份/发表状态|类型|方向标签|来源|调研用途|状态|候选来源|
 |---|---|---|---|---|---|---|---|---|
@@ -81,8 +81,9 @@
 |P246|ProSpace|2026|项目/Benchmark|D02|[来源](https://github.com/shamanneo/prospace)|空间推理；出版状态待核|来源初筛|新检索|
 |P247|SpatiaLab|2026 ICLR|Benchmark|D02|[来源](https://github.com/SpatiaLab-Reasoning/SpatiaLab)|空间推理|来源初筛|新检索|
 |P248|The Perception Test|2023 NeurIPS|Benchmark|D02,D07|[来源](https://proceedings.neurips.cc/paper_files/paper/2023/hash/8540fba4abdc7f9f7a7b1cc6cd60e409-Abstract.html)|视频感知与推理|来源初筛|新检索|
+|P255|SD-VLM: Spatial Measuring and Understanding with Depth-Encoded Vision-Language Models (MSMU-Bench)|2025 NeurIPS|方法/Benchmark|D02|[来源](https://proceedings.nips.cc/paper_files/paper/2025/hash/30bc3a3a44c9d2e3f32e6dd1cd18f552-Abstract-Conference.html)|深度编码空间度量|来源初筛|C068|
 
-## D03 空间导航与环境（29）
+## D03 空间导航与环境（30）
 
 |ID|研究|年份/发表状态|类型|方向标签|来源|调研用途|状态|候选来源|
 |---|---|---|---|---|---|---|---|---|
@@ -115,6 +116,7 @@
 |P222|Rethinking the Embodied Gap in Vision-and-Language Navigation|2025 ICCV|方法/评测|D03|[来源](https://crystalsixone.github.io/vln_pe.github.io/)|导航仿真与现实差异|来源初筛|C084|
 |P223|REVE-CE|2022|Benchmark|D03|[来源](https://ieeexplore.ieee.org/document/9674225/)|连续环境视觉语言导航|来源初筛|C086|
 |P250|Capability-centric vision-language navigation survey|2026|综述|D03|[来源](https://www.sciencedirect.com/science/article/pii/S2667295226000711)|导航能力分类与检索入口；正式题名待核|来源初筛|新检索|
+|P256|AI2-THOR: An Interactive 3D Environment for Visual AI|2017预印本|环境|D03,D01|[来源](https://arxiv.org/abs/1712.05474)|室内导航、交互和状态转移；与ALFWorld不同|来源初筛|C073|
 
 ## D04 任务规划（26）
 
@@ -147,7 +149,7 @@
 |P199|Task Planning for Visual Room Rearrangement under Partial Observability (RoPOR)|2024 ICLR|方法/Benchmark|D04,D05|[来源](https://proceedings.iclr.cc/paper_files/paper/2024/hash/13b28ea4105bf409ab6b8ac8184af812-Abstract-Conference.html)|部分可观测规划及重排指标|来源初筛|新检索|
 |P201|CookBench|2025预印本|Benchmark|D04|[来源](https://arxiv.org/abs/2508.03232)|多步骤任务与规划|来源初筛|C017|
 
-## D05 任务执行、工具与安全（42）
+## D05 任务执行、工具与安全（44）
 
 |ID|研究|年份/发表状态|类型|方向标签|来源|调研用途|状态|候选来源|
 |---|---|---|---|---|---|---|---|---|
@@ -193,8 +195,10 @@
 |P237|ResponsibleRobotBench|2025|Benchmark|D05,D04|[来源](https://responsible-robot-benchmark.github.io/)|操作任务风险与安全规划|来源初筛|C109|
 |P238|Can AI Perceive Physical Danger and Intervene? (ASIMOV Benchmark v2)|版本日期待核|Benchmark|D05,D02|[来源](https://asimov-benchmark.github.io/v2/)|物理危险感知与干预|来源初筛|C110|
 |P249|SafeVLA-Bench|年份待核对|项目/Benchmark|D05|[来源](https://safevla.org/)|视觉语言动作模型安全|来源初筛|新检索|
+|P257|Seal-Tools: Self-Instruct Tool Learning Dataset for Agent Tuning and Detailed Benchmark|2024预印本|数据集/Benchmark|D05|[来源](https://arxiv.org/abs/2405.08355)|工具调用及参数评价|来源初筛|C090|
+|P258|AgentBench FC (Function Calling)|2025项目版本|Benchmark扩展|D05,D01|[来源](https://github.com/THUDM/AgentBench/blob/main/README.md)|P022 AgentBench衍生版本；不计为独立研究体系|来源初筛|C091|
 
-## D06 人机协同（21）
+## D06 人机协同（22）
 
 |ID|研究|年份/发表状态|类型|方向标签|来源|调研用途|状态|候选来源|
 |---|---|---|---|---|---|---|---|---|
@@ -219,8 +223,9 @@
 |P228|PersONAL|2025预印本|Benchmark/方法|D06|[来源](https://arxiv.org/abs/2509.19843)|个性化交互与任务|来源初筛|C100|
 |P229|HSRI Dataset|2025预印本|数据集/Benchmark|D06|[来源](https://arxiv.org/abs/2504.13898)|人机社会交互|来源初筛|C101|
 |P230|MuMA-ToM|2025 AAAI|Benchmark|D06|[来源](https://arxiv.org/abs/2408.12574)|多主体意图推理|来源初筛|C102|
+|P259|RoboFactory: Exploring Embodied Agent Collaboration with Compositional Constraints|2025 ICCV|Benchmark/方法|D06,D04|[来源](https://doi.org/10.1109/ICCV51701.2025.00939)|多主体组合约束与协同任务|来源初筛|C098|
 
-## D07 AR/VR 与人员作业（16）
+## D07 AR/VR 与人员作业（19）
 
 |ID|研究|年份/发表状态|类型|方向标签|来源|调研用途|状态|候选来源|
 |---|---|---|---|---|---|---|---|---|
@@ -240,8 +245,11 @@
 |P239|COIN: A Large-Scale Dataset for Comprehensive Instructional Video Analysis|2019 CVPR；2020 TPAMI扩展|数据集/Benchmark|D07,D04|[来源](https://coin-dataset.github.io/)|规程、任务、动作分段|来源初筛|C114|
 |P240|HowTo100M: Learning a Text-Video Embedding by Watching Hundred Million Narrated Video Clips|2019 ICCV|数据集/方法|D07,D04|[来源](https://ieeexplore.ieee.org/abstract/document/9009806)|叙述式规程视频；非Agent独立评测|来源初筛|C115|
 |P241|X-LeBench: A Benchmark for Extremely Long Egocentric Video Understanding|2025 EMNLP Findings|Benchmark|D07,D02|[来源](https://aclanthology.org/2025.findings-emnlp.822/)|超长第一视角视频理解|来源初筛|C119|
+|P254|Where did I leave my keys? — Episodic-Memory-Based Question Answering on Egocentric Videos|2022 CVPR|Benchmark/数据集|D07,D02|[来源](https://ieeexplore.ieee.org/document/9857465/)|情景记忆与第一视角问答|来源初筛|C062|
+|P260|EgoLife: Towards Egocentric Life Assistant|2025 CVPR|数据集/Benchmark/方法|D07,D02|[来源](https://arxiv.org/abs/2503.03803)|长期第一视角记忆与生活助手|来源初筛|C117|
+|P262|Benchmarking Egocentric Multimodal Goal Inference for Assistive Wearable Agents|2025 NeurIPS|Benchmark/数据集|D07,D06|[来源](https://proceedings.neurips.cc/paper_files/paper/2025/hash/23ab960082db936f874b171822e0d097-Abstract-Datasets_and_Benchmarks_Track.html)|多模态目标推断与可穿戴助手|来源初筛|新检索|
 
-## D08 建筑工程与 BIM（49）
+## D08 建筑工程与 BIM（50）
 
 |ID|研究|年份/发表状态|类型|方向标签|来源|调研用途|状态|候选来源|
 |---|---|---|---|---|---|---|---|---|
@@ -294,9 +302,12 @@
 |P251|A GPT-Powered Assistant for Real-Time Interaction with Building Information Models|2024 Buildings|方法及实验|D08,D05|[来源](https://www.mdpi.com/2075-5309/14/8/2499)|实时BIM交互|来源初筛|新检索|
 |P252|Verification-driven closed-loop multi-agent large language model framework for code-compliant structural design|2026预印本|方法及实验|D08,D05|[来源](https://arxiv.org/abs/2608.07978)|闭环结构设计与验证|来源初筛|新检索|
 |P253|A Lightweight Multi-Agent Framework for Automated Concrete Barrier Design|2026预印本|方法及实验|D08,D05|[来源](https://arxiv.org/abs/2606.12040)|结构设计自动化与规范|来源初筛|新检索|
+|P261|CEQuest: Benchmarking Large Language Models for Construction Estimation|2025预印本|Benchmark|D08|[来源](https://arxiv.org/abs/2508.16081)|施工图解读与工程估算|来源初筛|C122|
 
 ## 版本关联及待核问题
 
 - P008：IFC-Bench v1 [2025 原始研究](https://ec-3.org/publication/EC32025_265/) 与 [adaptive exploration 预印本](https://arxiv.org/abs/2605.01698) 为同系列版本，保留主编号；版本统计与答案修订见 LiteratureAnalysis.md。
 - P066/P067 等衍生数据和框架版本不等同独立研究方向；准确版本关系以原文为准。LIBERO/Plus、RoboCasa/365、ALFRED/DialFRED 等分别标记扩展来源。
 - 编号唯一性不等于 DOI 严格去重；后续须核对全部 DOI、arXiv 与正式版本，且不得以本索引宣称文献饱和。
+
+- P258 AgentBench FC 为 P022 的函数调用扩展；P256 AI2-THOR 是独立环境，与 P061 ALFWorld 有环境依赖关系，不能因项目出版物页面相同而合并。
