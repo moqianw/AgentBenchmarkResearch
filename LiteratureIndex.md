@@ -90,3 +90,63 @@ P024、P030 为人员实验参考，P025–P027 为数据与感知评价参考�
 |P044|AI Agent Framework Research for Dynamic BIM Query via Retrieval-Augmented Code Generation for IFC|2026 Buildings|BIM 查询工具与纠错|[原始来源](https://www.mdpi.com/2075-5309/16/14/2786)|
 
 本轮为研究空白验证与候选扩展。P034 核查正文，P041 核查出版商摘要，其余主要来自出版商摘要/检索结果，不计为全文精读；部分出版商全文访问失败。实际检索主题：real world construction site embodied agent BIM AR navigation inspection；construction robot BIM navigation inspection；underground construction MLLM benchmark；AR AI task guidance worker。详见 Round03-Construction.md。
+
+## 第四轮关键词扩展（2026-12-10）
+
+新增 53 项来源可追溯的候选/初步纳入研究。此次仅做题名、摘要、项目或出版记录筛选，未完成全文质量审查。年份不明确或版本重合者已标注；不同版本独立记录但不等同不同 Benchmark。完整分类、用途和检索式见 [Search/Round04.md](Search/Round04.md)。
+
+|ID|研究|年份|类型|方向|来源|
+|---|---|---|---|---|---|
+|P045|AsgardBench: Evaluating Visually Grounded Interactive Planning Under Minimal Feedback|2026|Benchmark|D01,D04|[原始/项目来源](https://www.microsoft.com/en-us/research/blog/asgardbench-a-benchmark-for-visually-grounded-interactive-planning/)|
+|P046|When Robots Do the Chores: A Benchmark and Agent for Long-Horizon Household Task Execution|2026|预印本/Benchmark|D01,D04,D05|[原始/项目来源](https://arxiv.org/abs/2605.14504)|
+|P047|HRIBench: Benchmarking Interaction-Centric Human-Robot Collaboration|2026|预印本/Benchmark|D06|[原始/项目来源](https://arxiv.org/abs/2607.13056)|
+|P048|Embodied Playground: A Long-Horizon Agentic Robotics Benchmark for Physical, Strategic, and Spatial Reasoning|2026|预印本/Benchmark|D01,D04,D05|[原始/项目来源](https://arxiv.org/abs/2610.27039)|
+|P049|Long-horizon embodied manipulation: a survey of methods, trends, and challenges|2026|综述|D01,D04|[原始/项目来源](https://link.springer.com/article/10.1007/s44336-026-00048-x)|
+|P050|Human–Robot Teaming: A Comprehensive Survey on Collaboration, Communication, and Cognition|2026|综述|D06|[原始/项目来源](https://doi.org/10.1145/3776548)|
+|P051|Comprehensive benchmark of large language models for construction engineering and management (CemEval)|2026|Benchmark|D08|[原始/项目来源](https://www.sciencedirect.com/science/article/pii/S0926580526003420)|
+|P052|Pro2Assist: Continuous Step-aware Proactive Assistance with Multi-modal Egocentric Perception for Long-horizon Procedural Tasks|2026|方法及实验|D06,D07|[原始/项目来源](https://doi.org/10.1145/3832022)|
+|P053|Multi-agent framework for schema-guided reasoning and tool-augmented interaction with IFC models|2026|方法及实验|D05,D08|[原始/项目来源](https://www.sciencedirect.com/science/article/pii/S0926580526001299)|
+|P054|Reliable LLM-driven BIM automation through capability-based multi-dimensional evaluation|2026|Benchmark/方法|D05,D08|[原始/项目来源](https://www.sciencedirect.com/science/article/abs/pii/S0926580526001512)|
+|P055|Error Taxonomy and Failure Analysis of Large Language Models for BIM Scripting|2026|方法及实验|D05,D08|[原始/项目来源](https://doi.org/10.1061/9780784486979.036)|
+|P056|Keep It in Mind: User Centric Continual Spatial Intelligence Reasoning in Egocentric Video Streams (UCS-Bench)|2026 ICML|Benchmark|D02,D07|[原始/项目来源](https://proceedings.mlr.press/v306/wang26je.html)|
+|P057|API-Bank: A Comprehensive Benchmark for Tool-Augmented LLMs|2023|Benchmark|D05|[原始/项目来源](https://arxiv.org/abs/2304.08244)|
+|P058|SQA3D: Situated Question Answering in 3D Scenes|2023|Benchmark|D02|[原始/项目来源](https://arxiv.org/abs/2210.07474)|
+|P059|ScanQA: 3D Question Answering for Spatial Scene Understanding|2022 CVPR|Benchmark|D02|[原始/项目来源](https://arxiv.org/abs/2112.10482)|
+|P060|GOAT-Bench: A Benchmark for Multi-Modal Lifelong Navigation|2024 CVPR|Benchmark|D03|[原始/项目来源](https://mukulkhanna.github.io/goat-bench/)|
+|P061|ALFWorld: Aligning Text and Embodied Environments for Interactive Learning|2021 ICLR|Benchmark/环境|D01,D04,D05|[原始/项目来源](https://ai2thor.allenai.org/publications/)|
+|P062|Constrained natural language action planning for resilient embodied systems|2026|方法及实验|D04,D05|[原始/项目来源](https://www.nature.com/articles/s44387-026-00117-y)|
+|P063|CaptainCook4D: A Dataset for Understanding Errors in Procedural Activities|2024 NeurIPS|数据集/Benchmark|D06,D07|[原始/项目来源](https://proceedings.nips.cc/paper_files/paper/2024/hash/f4a04396c2ed1342a5d8d05e94cb6101-Abstract-Datasets_and_Benchmarks_Track.html)|
+|P064|Ego4D Goal-Step: Toward Hierarchical Understanding of Procedural Activities|2023 NeurIPS|数据集/Benchmark|D06,D07|[原始/项目来源](https://github.com/facebookresearch/ego4d-goalstep)|
+|P065|EgoProceVQA|2026|Benchmark|D07|[原始/项目来源](https://z1oong.github.io/EgoProceVQA/)|
+|P066|EgoPlan-Bench: Benchmarking Multimodal Large Language Models for Human-Level Planning|2026期刊；早期预印本|Benchmark|D04,D07|[原始/项目来源](https://chenyi99.github.io/ego_plan/)|
+|P067|EgoPlan-Bench2: A Benchmark for Multimodal Large Language Model Planning in Real-World Scenarios|2026期刊；2024预印本|Benchmark|D04,D07|[原始/项目来源](https://link.springer.com/article/10.1007/s11263-026-02826-y)|
+|P068|EmbodiedEval: Evaluate Multimodal LLMs as Embodied Agents|2025预印本；2026 workshop|Benchmark|D01,D05|[原始/项目来源](https://arxiv.org/abs/2501.11858)|
+|P069|LoTa-Bench: Benchmarking Language-oriented Task Planners for Embodied Agents|2024 ICLR|Benchmark|D04|[原始/项目来源](https://proceedings.iclr.cc/paper_files/paper/2024/hash/e91fb65c6324a984ea9ef39a5b84af04-Abstract-Conference.html)|
+|P070|Long-Horizon Planning for Multi-Agent Robots in Partially Observable Environments (MAP-THOR)|2024 NeurIPS|Benchmark/方法|D04,D06|[原始/项目来源](https://proceedings.neurips.cc/paper_files/paper/2024/hash/7d6e85e88495104442af94c98e899659-Abstract-Conference.html)|
+|P071|Assembly101: A Large-Scale Multi-View Video Dataset for Understanding Procedural Activities|2022 CVPR|数据集/Benchmark|D06,D07|[原始/项目来源](https://assembly-101.github.io/)|
+|P072|The Berkeley Function Calling Leaderboard (BFCL): From Tool Use to Agentic Evaluation of Large Language Models|2025 ICML|Benchmark|D05|[原始/项目来源](https://proceedings.mlr.press/v267/patil25a.html)|
+|P073|Multi3DRefer: Grounding Text Description to Multiple 3D Objects|2023 ICCV|Benchmark|D02|[原始/项目来源](https://3dlg-hcvc.github.io/multi3drefer/)|
+|P074|MuEP: A Multimodal Benchmark for Embodied Planning with Foundation Models|2024 IJCAI|Benchmark|D04|[原始/项目来源](https://ijcai.org/proceedings/2024/15)|
+|P075|HM3D-OVON: A Dataset and Benchmark for Open-Vocabulary Object Goal Navigation|2024 IROS|Benchmark|D03|[原始/项目来源](https://arxiv.org/abs/2409.14296)|
+|P076|AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents|2024 NeurIPS|Benchmark|D05|[原始/项目来源](https://papers.nips.cc/paper_files/paper/2024/hash/97091a5177d8dc64b1da8bf3e1f6fb54-Abstract-Datasets_and_Benchmarks_Track.html)|
+|P077|SOON: Scenario Oriented Object Navigation With Graph-Based Exploration|2021 CVPR|Benchmark|D03|[原始/项目来源](https://openaccess.thecvf.com/content/CVPR2021/html/Zhu_SOON_Scenario_Oriented_Object_Navigation_With_Graph-Based_Exploration_CVPR_2021_paper.html)|
+|P078|ScanRefer: 3D Object Localization in RGB-D Scans Using Natural Language|2020 ECCV|Benchmark|D02|[原始/项目来源](https://daveredrum.github.io/ScanRefer/)|
+|P079|StableToolBench: Towards Stable Large-Scale Benchmarking on Tool Learning of Large Language Models|2024 ACL Findings|Benchmark|D05|[原始/项目来源](https://aclanthology.org/2024.findings-acl.664/)|
+|P080|Plan, Watch, Recover: A Benchmark and Architectures for Proactive Procedural Assistance (EgoProactive / Pro2Bench)|2026|预印本/Benchmark|D06,D07|[原始/项目来源](https://huggingface.co/papers/2606.04970)|
+|P081|REVERIE: Remote Embodied Visual Referring Expression in Real Indoor Environments|2020 CVPR|Benchmark|D03|[原始/项目来源](https://doi.org/10.1109/CVPR42600.2020.01000)|
+|P082|MMSI-Bench: A Benchmark for Multi-Image Spatial Intelligence|2026 ICLR|Benchmark|D02|[原始/项目来源](https://proceedings.iclr.cc/paper_files/paper/2026/hash/fe5d4bd3e2af823701b5d8f70a3c7602-Abstract-Conference.html)|
+|P083|3DSRBench: A Comprehensive 3D Spatial Reasoning Benchmark|2024预印本|Benchmark|D02|[原始/项目来源](https://3dsrbench.github.io/)|
+|P084|Vision-and-Language Navigation in Continuous Environments (VLN-CE)|2020|Benchmark/环境|D03|[原始/项目来源](https://github.com/jacobkrantz/VLN-CE)|
+|P085|Room-Across-Room (RxR): Multilingual Vision-and-Language Navigation with Dense Spatiotemporal Grounding|2020|Benchmark|D03|[原始/项目来源](https://ai.google.com/research/rxr/)|
+|P086|Ego4D: Around the World in 3,000 Hours of Egocentric Video|2022 CVPR|数据集/Benchmark|D07|[原始/项目来源](https://ego4d-data.org/docs/)|
+|P087|A Benchmark for Interactive Augmented Reality Instructions for Assembly Tasks|2015|AR 实验基准|D06,D07|[原始/项目来源](https://www.media.mit.edu/publications/a-benchmark-for-interactive-augmented-reality-instructions-for-assembly-tasks/)|
+|P088|Framing the Scene: An Examination of Augmented Reality Head Worn Displays in Construction Assembly Tasks|2020|人员实验|D06,D07,D08|[原始/项目来源](https://ieeexplore.ieee.org/abstract/document/9090631)|
+|P089|Cost-effective and minimal-intervention BIM information retrieval via condensed multi-LLM agent code generation|2025/2026|方法及实验|D05,D08|[原始/项目来源](https://www.sciencedirect.com/science/article/abs/pii/S0926580525006259)|
+|P090|An Agentic AI and LLM-Based Framework for Probabilistic Cost Estimation from Fragmented BIM Data|2026|方法及实验|D05,D08|[原始/项目来源](https://www.mdpi.com/3042-4720/2/3/8)|
+|P091|A comprehensive review of recent advancements in vision-and-language navigation|2026|综述|D03|[原始/项目来源](https://link.springer.com/article/10.1007/s10791-026-09977-z)|
+|P092|Spatial Causal Prediction in Video (SCP-Bench)|2025/2026|Benchmark|D02|[原始/项目来源](https://guangstrip.github.io/SCP-Bench/)|
+|P093|A multi-user multi-robot multi-goal multi-device human-robot interaction manipulation benchmark|2025|Benchmark/人员实验|D06|[原始/项目来源](https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1528754/full)|
+|P094|Evolutionary perspectives on the evaluation of LLM-based AI agents: a comprehensive survey|2026|综述|D05|[原始/项目来源](https://journal.hep.com.cn/fcs/EN/10.1007/s11704-026-51590-2)|
+|P095|AgentDyn: A Dynamic Open-Ended Benchmark for Evaluating Prompt Injection Attacks of Real-World Agent Security System|2026|预印本/Benchmark|D05|[原始/项目来源](https://arxiv.org/abs/2602.03117)|
+|P096|A Survey of Spatial Intelligence Benchmarks for MLLMs, VLAs, and World Models|年份待核查|综述索引|D02|[原始/项目来源](https://spatialintelligencesurvey.github.io/)|
+|P097|A Survey on Evaluation of Embodied AI|年份待核查|综述索引|D01|[原始/项目来源](https://github.com/EmbodiedAISurvey/Embodied-AI-Eval-Survey)|
