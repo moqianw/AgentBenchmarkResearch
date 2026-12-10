@@ -2,50 +2,52 @@
 
 面向建筑空间、BIM、SpatialMP4ToBIM 与人机协同的 Agent Benchmark 文献调研。
 
-更新：2026-12-10。**当前任务仅为广泛文献发现与收集，不做筛选、排除、全文精读或证据评价。**
+更新：2026-12-10。**当前执行阶段：文献筛选。** 已完成全库题名/元数据初筛与重点文献优先级分配；尚未完成所有候选的原始摘要及全文资格审查。保留原始文献库及P编号，筛选结果另存，不删除记录。
 
-## 文献库状态
+## 当前状态
 
-- 主索引：1439 条发现记录（P001–P1439），包含论文、Benchmark、数据集、环境、项目、综述及版本扩展。
-- 原有 264 条记录保留。当前新增 1,175 条：公开具身评测索引导入 1,045 条，关键词、施工 AR 综述参考文献及流式助理数据目录补充 130 条。
-- 第三方索引记录尚未逐条核实；并非 1439 篇唯一且已确认的论文，也非 1439 个独立 Benchmark。可能存在版本、别名、主题交叉及后续需排除的文献；此阶段均保留。
-- 已有 44 项初步分析、55 条证据和 101 项问题的初步回答保持原状，不因文献发现数量增加而提高证据完成率。
-- 原候选库为历史记录，保留两个未确认原始来源的线索，暂不继续以筛选为目的处理。
-
-## 文献分类（主方向）
-
-|方向|记录数|
+|项目|数量|
 |---|---:|
-|D01 综合具身智能|100|
-|D02 空间理解与空间数据|311|
-|D03 空间导航与环境|289|
-|D04 任务规划|251|
-|D05 任务执行、工具与安全|142|
-|D06 人机协同|161|
-|D07 AR/VR 与人员作业|118|
-|D08 建筑工程与 BIM|67|
-|合计|1439|
+|原始发现记录|1439|
+|核心候选 CORE|497|
+|补充候选 SUPPORT|701|
+|待复核 REVIEW|223|
+|暂排除 EXCLUDE|18|
+|重点优先核查候选（CORE子集）|156|
+|P1 第一优先|57|
+|P2 第二优先|99|
 
-主方向仅用于组织，不代表相关性评价。每条保留唯一 P 编号与来源；可包含次方向。
+497条核心候选中，156条构成重点优先队列，其余341条仍保留。701条补充候选用于按问题补充数据、环境、技术和方法；223条待复核不作为排除。18条暂排除仍保留记录和理由。18条重点候选进行原始摘要入口检查，11条确认摘要相关，7条入口不可达。未完成所有论文的摘要与全文筛选，不能把初筛数量当作最终纳入篇数。
 
-## 文件入口
+## 筛选成果（当前阅读入口）
 
 |文件|用途|
 |---|---|
-|[ResearchQuestions.md](ResearchQuestions.md)|原始101项调研问题|
-|[ResearchProtocol.md](ResearchProtocol.md)|调研协议，当前仅执行发现收集|
-|[LiteratureIndex.md](LiteratureIndex.md)|统一文献库，按八个方向管理|
-|[LiteratureAnalysis.md](LiteratureAnalysis.md)|已有44项初步分析|
-|[EvidenceMatrix.md](EvidenceMatrix.md)|已有55条证据|
-|[QuestionCoverage.csv](QuestionCoverage.csv)|已有问题覆盖状态|
-|[QuestionAnswers.md](QuestionAnswers.md)|已有101项初步回答|
-|[ResearchGap.md](ResearchGap.md)|历史研究空白假设，非本阶段任务|
-|[Search/KeywordSearch.md](Search/KeywordSearch.md)|累计关键词检索记录|
-|[Search/DiscoverySources.md](Search/DiscoverySources.md)|新发现来源、导入记录、引用来源及标识映射|
-|[Search/SourceScreening.md](Search/SourceScreening.md)|历史核查记录，当前不执行筛选|
-|[Search/CandidateQueue.md](Search/CandidateQueue.md)|历史候选线索|
+|[Screening/README.md](Screening/README.md)|筛选报告、判定条件、分类统计及限制|
+|[Screening/ScreeningDecisions.csv](Screening/ScreeningDecisions.csv)|1439条逐项状态、原因、证据、来源、疑似重复及潜在RQ|
+|[Screening/CoreCandidates.md](Screening/CoreCandidates.md)|497条核心候选|
+|[Screening/PriorityReading.md](Screening/PriorityReading.md)|156条优先核查候选及其主题|
+|[Screening/PriorityReading.csv](Screening/PriorityReading.csv)|可筛选的P1/P2清单|
+|[Screening/AbstractChecks.md](Screening/AbstractChecks.md)|18条原始摘要核查记录|
+
+## 原有研究与检索文件
+
+|文件|用途|
+|---|---|
+|[ResearchQuestions.md](ResearchQuestions.md)|原始101项问题|
+|[ResearchProtocol.md](ResearchProtocol.md)|当前筛选协议|
+|[LiteratureIndex.md](LiteratureIndex.md)|冻结的1439条发现记录；开头保留收集阶段历史状态|
+|[LiteratureAnalysis.md](LiteratureAnalysis.md)|既有44项初步分析|
+|[EvidenceMatrix.md](EvidenceMatrix.md)|既有55条证据|
+|[QuestionCoverage.csv](QuestionCoverage.csv)|既有问题证据状态|
+|[QuestionAnswers.md](QuestionAnswers.md)|既有101项初步回答|
+|[ResearchGap.md](ResearchGap.md)|既有研究空白假设|
+|[Search/KeywordSearch.md](Search/KeywordSearch.md)|检索历史|
+|[Search/DiscoverySources.md](Search/DiscoverySources.md)|发现来源、目录快照与导入记录|
+|[Search/SourceScreening.md](Search/SourceScreening.md)|历史来源核查|
+|[Search/CandidateQueue.md](Search/CandidateQueue.md)|历史候选|
 |[Implementation/Habitat-SPL.md](Implementation/Habitat-SPL.md)|既有源码分析|
 
-## 当前工作
+## 筛选边界
 
-继续扩大文献发现范围，尤其建筑工程、BIM、现场作业、AR/VR 与人机协同；拓展关键词、数据库、会议目录、相关综述和引用。原始来源不确定的记录保留待核，不以质量或相关性评估排除。只做基本标识防重复，待进入筛选阶段再严格去重、纳排、精读与证据提取。本次已完整读取七个具身评测主题目录的表格，但尚未穷尽所有可用目录、综述引用或学术数据库，不能宣称已经发现所有相关文献。
+按题名、类型、任务描述和潜在RQ进行初筛；1045条新增具身索引记录已关联公开目录中的任务摘要式描述（非论文原始摘要）。核查相同DOI/arXiv标识未发现新增完全重复记录，32条记录标记疑似同名或版本关系，仍需严格核对。未采用年份、引用量、发表层级或开源作为硬性淘汰条件。下阶段进行原始摘要与全文资格判断，确认可用任务、数据、环境、评价指标及实验方法，继续处理待复核和暂排除记录。没有修改已有问题、研究证据或研究空白结论。
