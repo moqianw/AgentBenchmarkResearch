@@ -1,42 +1,52 @@
-# 建筑空间 Agent Benchmark 文献调研
+# Agent Benchmark Research
 
-更新：2026-12-10。阶段：四轮文献检索；本轮重点是关键词扩展与候选发现，不新增全文分析结论；未达到文献饱和或全文/代码验证完成。
+面向室内建筑空间、BIM、SpatialMP4ToBIM 与人机协同的 Agent Benchmark 文献调研。
 
-## 研究边界
-原始问题以 [ResearchQuestions.md](ResearchQuestions.md) 为准，共 101 项，不修改原文。本任务无预设文献库，仅有 SpatialMP4ToBIM 作为潜在空间数据基础。当前不开发 Agent，不预设创新结论。
+更新：2026-12-10。当前处于检索扩展、来源筛查及证据提取阶段。**尚未达到检索饱和，尚未完成系统性全文分析。**
 
 ## 当前进度
-- P001–P109：109 项有原始论文、出版记录或项目来源的初筛文献（含 Benchmark、数据集、方法、人员实验、综述，不等同 109 个 Benchmark）；P045–P109 为第四轮新增，尚待精读。
-- C001–C125：125 条待逐篇核实的候选线索，尚未完成严格 DOI/版本去重，不计入 109 项。
-- E001–E055：55 条累计证据/研究推断记录。
-- 101 个问题均有初步归纳回答：91 项具文献部分证据，9 项具源码部分证据，1 项研究空白仍待验证（RQ10.01）。覆盖不等同完成。
-- 已核查 Habitat 导航指标源码；未运行 Benchmark、未下载全量数据；部分出版商全文入口无法访问，已标记摘要级证据。
 
-## 文件索引
-|文件|说明|
+- 主索引：264 条来源初筛记录（P001–P264），含论文、数据集、项目、挑战、综述及版本扩展，并非 264 个独立 Benchmark。
+- 原始候选：125 条（122 条已纳入或关联主索引，1 条按范围排除，2 条原始来源仍待核）。
+- 已有初步分析：44 项；其余 220 项待逐项全文分析。
+- 证据矩阵：55 条已有证据；原始 101 个问题保留，问题覆盖为初步状态。
+- 不把编号唯一性等同 DOI/版本完全去重；不把来源初筛等同精读或复现。
+
+## 文献分类
+
+|方向|主分类记录数|
+|---|---:|
+|D01 综合具身智能|17|
+|D02 空间理解与空间数据|54|
+|D03 空间导航与环境|31|
+|D04 任务规划|26|
+|D05 任务执行、工具与安全|44|
+|D06 人机协同|22|
+|D07 AR/VR 与人员作业|19|
+|D08 建筑工程与 BIM|51|
+|合计|264|
+
+每条文献只有一个主方向，可含多个次方向标签。P 编号稳定。
+
+## 文件结构与阅读入口
+
+|文件|用途|
 |---|---|
-|[ResearchQuestions.md](ResearchQuestions.md)|原始 101 个问题|
-|[ResearchProtocol.md](ResearchProtocol.md)|检索与筛选协议|
-|[LiteratureIndex.md](LiteratureIndex.md)|109 项文献及来源、检索记录|
-|[Round01-Analysis.md](Round01-Analysis.md)|P001–P012 分析|
-|[Round02-Analysis.md](Round02-Analysis.md)|P013–P033 分析及 BIM 评价深入核查|
-|[Round03-Construction.md](Round03-Construction.md)|P034–P044 建筑现场专项检索与局限|
-|[Search/Round04.md](Search/Round04.md)|八方向关键词、65 项新增初筛文献及用途|
-|[Search/CandidateQueue.md](Search/CandidateQueue.md)|125 条待核实的发现线索、来源和初筛流程|
-|[EvidenceMatrix.md](EvidenceMatrix.md)|累计 55 条记录与 RQ 对应|
-|[QuestionCoverage.csv](QuestionCoverage.csv)|101 个问题逐项证据状态|
-|[QuestionAnswers.md](QuestionAnswers.md)|101 个问题初步归纳及第三轮补充|
-|[ResearchGap.md](ResearchGap.md)|相关先验工作与待验证差异|
-|[Implementation/Habitat-SPL.md](Implementation/Habitat-SPL.md)|导航成功、SPL、碰撞的源码说明|
+|[ResearchQuestions.md](ResearchQuestions.md)|原始101项问题，不修改|
+|[ResearchProtocol.md](ResearchProtocol.md)|检索、纳排与停止标准|
+|[LiteratureIndex.md](LiteratureIndex.md)|统一主索引，按八个研究方向组织|
+|[LiteratureAnalysis.md](LiteratureAnalysis.md)|44项已有分析及专题比较，按主题组织|
+|[EvidenceMatrix.md](EvidenceMatrix.md)|证据与问题映射，含证据状态|
+|[QuestionCoverage.csv](QuestionCoverage.csv)|101项问题的覆盖与后续动作|
+|[QuestionAnswers.md](QuestionAnswers.md)|已有问题回答与待验证说明|
+|[ResearchGap.md](ResearchGap.md)|研究空白假设及边界|
+|[Search/KeywordSearch.md](Search/KeywordSearch.md)|累计关键词与检索记录|
+|[Search/SourceScreening.md](Search/SourceScreening.md)|原始来源核查、版本合并、筛选理由|
+|[Search/CandidateQueue.md](Search/CandidateQueue.md)|候选历史及当前待核线索|
+|[Implementation/Habitat-SPL.md](Implementation/Habitat-SPL.md)|已核实的部分指标源码实现|
 
-## 证据状态
-Reported：论文/项目/数据说明明确报告。Partial：摘要级或仅部分回答。Code-verified：实际源码核实。Data-verified：实际数据文件核实。Reproduced：运行验证。Inferred：调研者推断。本文献库未完成全文系统综述。QuestionCoverage.csv 的部分证据状态不代表整个问题已回答。
+## 停止条件与剩余工作
 
-## 下一步优先顺序
-0. 逐项核查 C001–C125，确认原始来源、题名、DOI、版本关系与纳入/排除；继续对八方向关键词和引用链做补充检索。
-1. P034–P038、P041、P042：建筑巡检、XR Agent、现场人机协同；特别核查与拟议 Benchmark 的重合。
-2. P009、P028、P029、P031：实际 IFC/GUI 任务、评价器、标注及数据版本。
-3. P006、P013、P015、P017：协作、导航约束、里程碑、禁止事件及共享状态实现。
-4. 对各核心研究完整执行前后向引用追踪、记录排除理由、核查全文并补充交叉证据。
-5. 逐项明确数据与评价器版本；可复现条件允许时验证最少一个任务，不把未运行的实现当作已复现。
-6. 研究空白充分验证后再设计自有 Benchmark；此前不锁定创新点和工程误差阈值。
+依照研究协议：完成规定关键词查询和核心文献前后向引用追踪，解决待核候选，并连续两次独立补充检索无新增合格研究，才可称限定范围内检索饱和。当前仍有新增结果，且未完成数据库导出与系统去重。C044 WhatIsWhere 与 C121 Jiang/Dong 建筑Agent线索仍待核原始来源；保留线索而不猜测题名。后续全文分析优先D08、D07、D06、D02与D03，并逐条填入证据矩阵，更新问题覆盖和研究空白。不得以现有索引直接声称不存在建筑空间Agent Benchmark。
+
+文件以研究方向与用途组织，原有分析、检索历史与编号已迁移到对应统一文件；变更历史由Git保存。
