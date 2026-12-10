@@ -1,8 +1,8 @@
 # Agent Benchmark 文献总索引
 
-更新：2026-12-10。**当前仅为广泛发现与收集阶段，不进行相关性筛选、排除、质量评价或全文精读。** 主索引 812 条记录（P001–P812），含原有264条和548条由公开索引直接发现的记录。新增条目的题名、日期、类型和链接来自第三方索引，未独立核实，不等同已确认论文或独立 Benchmark。P 编号稳定，主方向仅为组织用途；同一体系的不同版本可保留。仅按相同论文URL/arXiv/DOI标识避免重复建档，不进行相关性淘汰。历史分析P001–P044保留。检索来源见 [Search/KeywordSearch.md](Search/KeywordSearch.md) 与 [Search/DiscoverySources.md](Search/DiscoverySources.md)。历史核查见 [Search/SourceScreening.md](Search/SourceScreening.md)、[Search/CandidateQueue.md](Search/CandidateQueue.md)。
+更新：2026-12-10。**当前仅为广泛发现与收集阶段，不进行相关性筛选、排除、质量评价或全文精读。** 主索引 1309 条记录（P001–P1309），含原有264条和1045条由公开索引直接发现的记录。新增条目的题名、日期、类型和链接来自第三方索引，未独立核实，不等同已确认论文或独立 Benchmark。P 编号稳定，主方向仅为组织用途；同一体系的不同版本可保留。仅按相同论文URL/arXiv/DOI标识避免重复建档，不进行相关性淘汰。历史分析P001–P044保留。检索来源见 [Search/KeywordSearch.md](Search/KeywordSearch.md) 与 [Search/DiscoverySources.md](Search/DiscoverySources.md)。历史核查见 [Search/SourceScreening.md](Search/SourceScreening.md)、[Search/CandidateQueue.md](Search/CandidateQueue.md)。
 
-## D01 综合具身智能（78）
+## D01 综合具身智能（91）
 
 |ID|研究|年份/发表状态|类型|方向标签|来源|调研用途|状态|候选来源|
 |---|---|---|---|---|---|---|---|---|
@@ -84,8 +84,21 @@
 |P387|Mobi-π|2025 / CoRL|Sim (RoboCasa) + Real|D01|[索引所列来源](https://arxiv.org/abs/2505.23692)|具身评测索引发现|待原始来源核查／未筛选|MXI:08-mobile-manipulation-household|
 |P388|ODYSSEY|2025|Sim + Real|D01|[索引所列来源](https://arxiv.org/abs/2508.08240)|具身评测索引发现|待原始来源核查／未筛选|MXI:08-mobile-manipulation-household|
 |P389|AgentWorld|2025 / CoRL|Sim (household, sim-to-real)|D01|[索引所列来源](https://arxiv.org/abs/2508.07770)|具身评测索引发现|待原始来源核查／未筛选|MXI:08-mobile-manipulation-household|
+|P933|ALFRED|2020 / CVPR|Sim (AI2-THOR)|D01|[索引所列来源](https://arxiv.org/abs/1912.01734)|具身评测索引发现|待原始来源核查／未筛选|MXI:08-mobile-manipulation-household|
+|P934|BEHAVIOR-1K|2022 / CoRL (arXiv 2024)|Sim (OmniGibson)|D01|[索引所列来源](https://arxiv.org/abs/2403.09227)|具身评测索引发现|待原始来源核查／未筛选|MXI:08-mobile-manipulation-household|
+|P935|EBench|2026|Sim|D01|[索引所列来源](https://arxiv.org/abs/2606.18239)|具身评测索引发现|待原始来源核查／未筛选|MXI:08-mobile-manipulation-household|
+|P936|MobileManiBench|2026|Sim (Isaac Sim)|D01|[索引所列来源](https://arxiv.org/abs/2602.05233)|具身评测索引发现|待原始来源核查／未筛选|MXI:08-mobile-manipulation-household|
+|P937|RMMBench|2026|Sim|D01|[索引所列来源](https://arxiv.org/abs/2610.05414)|具身评测索引发现|待原始来源核查／未筛选|MXI:08-mobile-manipulation-household|
+|P938|OrchardBench|2026|Sim (Newton, GPU-parallel)|D01|[索引所列来源](https://arxiv.org/abs/2607.06337)|具身评测索引发现|待原始来源核查／未筛选|MXI:08-mobile-manipulation-household|
+|P939|REAL-Bench|2026 / ECCV|Sim + Real (dual-arm mobile robot)|D01|[索引所列来源](https://arxiv.org/abs/2607.13653)|具身评测索引发现|待原始来源核查／未筛选|MXI:08-mobile-manipulation-household|
+|P940|ESRP-Bench|2026 / RA-L|Sim (OmniGibson)|D01|[索引所列来源](https://arxiv.org/abs/2608.27371)|具身评测索引发现|待原始来源核查／未筛选|MXI:08-mobile-manipulation-household|
+|P941|PAIR|2026|Sim (Matter smart home)|D01|[索引所列来源](https://arxiv.org/abs/2611.23070)|具身评测索引发现|待原始来源核查／未筛选|MXI:08-mobile-manipulation-household|
+|P942|FloAff-Kitchen|2026|— (offline floor-affordance prediction)|D01|[索引所列来源](https://arxiv.org/abs/2607.24207)|具身评测索引发现|待原始来源核查／未筛选|MXI:08-mobile-manipulation-household|
+|P943|BestMan|2026 / CCF Transactions on Pervasive Computing and Interaction|Real2Sim (household scenes)|D01|[索引所列来源](https://arxiv.org/abs/2606.18646)|具身评测索引发现|待原始来源核查／未筛选|MXI:08-mobile-manipulation-household|
+|P944|DeViGrasp-Bench|2026|Sim|D01|[索引所列来源](https://arxiv.org/abs/2609.22278)|具身评测索引发现|待原始来源核查／未筛选|MXI:08-mobile-manipulation-household|
+|P945|MuSTMM|2026|Sim (spatial audio, 31 scenes)|D01|[索引所列来源](https://arxiv.org/abs/2610.21429)|具身评测索引发现|待原始来源核查／未筛选|MXI:08-mobile-manipulation-household|
 
-## D02 空间理解与空间数据（162）
+## D02 空间理解与空间数据（306）
 
 |ID|研究|年份/发表状态|类型|方向标签|来源|调研用途|状态|候选来源|
 |---|---|---|---|---|---|---|---|---|
@@ -251,8 +264,152 @@
 |P634|CAEQs|2025|Sim (indoor scenes)|D02|[索引所列来源](https://arxiv.org/abs/2509.11663)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
 |P635|EASI|2025|QA (image/video)|D02|[索引所列来源](https://arxiv.org/abs/2508.13142)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
 |P636|UNOBench|2026 / CVPR|QA (synthetic + real)|D02|[索引所列来源](https://arxiv.org/abs/2511.23186)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P869|SIMPLER|2024 / CoRL|Real2Sim|D02|[索引所列来源](https://arxiv.org/abs/2405.05941)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P870|YUBI-Real2Sim|2026|Real2Sim|D02|[索引所列来源](https://arxiv.org/abs/2610.17521)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P871|dWorldEval|2026|World model|D02|[索引所列来源](https://arxiv.org/abs/2604.22152)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P872|WMBench (GigaWorld-1)|2026|World model|D02|[索引所列来源](https://arxiv.org/abs/2607.02642)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P873|RoboWorld|2026|World model / Real2Sim|D02|[索引所列来源](https://arxiv.org/abs/2607.01060)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P874|WorldArena|2026|World model|D02|[索引所列来源](https://arxiv.org/abs/2602.08971)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P875|RoboTrustBench|2026|World model (video)|D02|[索引所列来源](https://arxiv.org/abs/2606.01600)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P876|RoboWM-Bench|2026|World model|D02|[索引所列来源](https://arxiv.org/abs/2604.19092)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P877|What-If World|2026|World model|D02|[索引所列来源](https://arxiv.org/abs/2605.27589)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P878|H2R-Bench|2026|World model (video)|D02|[索引所列来源](https://arxiv.org/abs/2608.13049)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P879|H2RBench|2026 / CoRL|Real2Sim (Isaac Lab)|D02|[索引所列来源](https://arxiv.org/abs/2609.24778)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P880|WorldArena 2.0|2026|World model|D02|[索引所列来源](https://arxiv.org/abs/2605.17912)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P881|SimFoundry|2026|Real2Sim|D02|[索引所列来源](https://arxiv.org/abs/2606.28276)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P882|World Models' Last Exam in Physics|2026|World model (video)|D02|[索引所列来源](https://arxiv.org/abs/2610.08791)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P883|Roz|2026|World model (latent)|D02|[索引所列来源](https://arxiv.org/abs/2611.00612)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P884|WorldFoundry|2026|World model|D02|[索引所列来源](https://arxiv.org/abs/2611.10771)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P885|Genie Sim Benchmark (fidelity study)|2026|Real2Sim|D02|[索引所列来源](https://arxiv.org/abs/2611.15020)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P886|WorldBench|2026|World model (video)|D02|[索引所列来源](https://arxiv.org/abs/2601.21282)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P887|MotionScape|2026|World model (UAV video)|D02|[索引所列来源](https://arxiv.org/abs/2604.07991)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P888|WorldMark|2026|World model (interactive)|D02|[索引所列来源](https://arxiv.org/abs/2604.21686)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P889|GAUGE|2026|Sim + World model (video)|D02|[索引所列来源](https://arxiv.org/abs/2608.05948)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P890|HandEdit|2026|World model (image editing, human → robot hand)|D02|[索引所列来源](https://arxiv.org/abs/2608.12122)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P891|X2Real|2026|Sim (Isaac Lab-Arena)|D02|[索引所列来源](https://arxiv.org/abs/2609.27449)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P892|Video2World|2026|World model (coding agents build worlds from videos)|D02|[索引所列来源](https://arxiv.org/abs/2610.04432)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P893|WorldOracle|2026|World model (action-conditioned)|D02|[索引所列来源](https://arxiv.org/abs/2610.18826)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P894|WorldMemBench|2026|World model (video, memory)|D02|[索引所列来源](https://arxiv.org/abs/2610.19063)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P895|HandWorldBench|2026|World model|D02|[索引所列来源](https://arxiv.org/abs/2611.24731)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P896|WoW-World-Eval|2026|World model (video generation)|D02|[索引所列来源](https://arxiv.org/abs/2601.04137)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P897|RBench|2026|World model (video generation)|D02|[索引所列来源](https://arxiv.org/abs/2601.15282)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P898|EZSbench|2026|World model (embodied video generation)|D02|[索引所列来源](https://arxiv.org/abs/2603.23376)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P899|iWorld-Bench|2026 / ICML|World model|D02|[索引所列来源](https://arxiv.org/abs/2605.03941)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P900|stable-worldmodel|2026|World model (environment suite)|D02|[索引所列来源](https://arxiv.org/abs/2605.21800)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P901|MiraBench|2026|World model (robot video)|D02|[索引所列来源](https://arxiv.org/abs/2605.29360)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P902|WorldOlympiad|2026|World model (video)|D02|[索引所列来源](https://arxiv.org/abs/2606.11129)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P903|RoboGazeBench|2026|World model (video)|D02|[索引所列来源](https://arxiv.org/abs/2606.28385)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P904|KineBench|2026 / ECCV|World model (ManiSkill3 closed-loop)|D02|[索引所列来源](https://arxiv.org/abs/2607.19876)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P905|WorldSimProbe|2026|World model (action-conditioned video)|D02|[索引所列来源](https://arxiv.org/abs/2608.09298)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P906|Operational Digital Twin Clinics|2026|Real2Sim (clinic digital twins)|D02|[索引所列来源](https://arxiv.org/abs/2608.21416)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P907|RoboPhys-3D|2026|World model (video, RoboTwin 2.0)|D02|[索引所列来源](https://arxiv.org/abs/2608.28718)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P908|R2S-Eval|2026|Real2Sim (VLM preference)|D02|[索引所列来源](https://arxiv.org/abs/2609.03276)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P909|ARC-Bench|2026|World model (JEPA latent planning audit)|D02|[索引所列来源](https://arxiv.org/abs/2609.05461)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P910|Compositional Continual Learning|2026|World model (robot manipulation curricula)|D02|[索引所列来源](https://arxiv.org/abs/2609.22055)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P911|ReVeal|2026|Real2Sim (Gaussian splatting reconstruction)|D02|[索引所列来源](https://arxiv.org/abs/2609.23910)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P912|HappyWorld-Bench|2026|World model (video, spatial, embodied tracks)|D02|[索引所列来源](https://arxiv.org/abs/2609.24308)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P913|TriWorldBench|2026|World model (head + wrist videos)|D02|[索引所列来源](https://arxiv.org/abs/2609.26314)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P914|Ego2Act|2026|World model (egocentric video generation)|D02|[索引所列来源](https://arxiv.org/abs/2610.01092)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P915|RoboJudge-Bench|2026|QA (video judging)|D02|[索引所列来源](https://arxiv.org/abs/2610.27782)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P916|RGraph-Eval|2026|World model (video generation)|D02|[索引所列来源](https://arxiv.org/abs/2610.31121)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P917|RoboWorM|2026|World model (video)|D02|[索引所列来源](https://arxiv.org/abs/2610.33807)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P918|HTEWorld|2026|World model (embodied video generation)|D02|[索引所列来源](https://arxiv.org/abs/2605.19957)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P919|XEWorld|2026|World model (cross-embodiment)|D02|[索引所列来源](https://arxiv.org/abs/2608.05799)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P920|PhysicsLENS|2026|World model (video generation)|D02|[索引所列来源](https://arxiv.org/abs/2610.01162)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P921|WorldFailBench|2026|World model (LIBERO, RoboTwin, G1 real)|D02|[索引所列来源](https://arxiv.org/abs/2610.33565)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P922|WorldEcho|2026|World model (action-conditioned video)|D02|[索引所列来源](https://arxiv.org/abs/2608.24885)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P923|EyeHeight|2026|World model (video world models)|D02|[索引所列来源](https://arxiv.org/abs/2611.21782)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P924|CALIPER|2026|Sim (physical inference probe)|D02|[索引所列来源](https://arxiv.org/abs/2609.08250)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P925|FlipTest|2026|World model (video prediction, sim+real frames)|D02|[索引所列来源](https://arxiv.org/abs/2611.19822)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P926|JoyAI-Sim|2026|Real2Sim (digital twins)|D02|[索引所列来源](https://arxiv.org/abs/2606.16776)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P927|AnyGoal|2026|World model (sim control environments)|D02|[索引所列来源](https://arxiv.org/abs/2610.26844)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P928|DynaGoal|2026|Sim (world-model planning)|D02|[索引所列来源](https://arxiv.org/abs/2611.25927)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P929|LCWM-Bench|2026|World model (15 datasets, nav/robotics/gaming/driving)|D02|[索引所列来源](https://arxiv.org/abs/2611.10392)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P930|WorldPhy|2026|World model|D02|[索引所列来源](https://arxiv.org/abs/2611.34130)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P931|RoboProbe|2026|World model|D02|[索引所列来源](https://arxiv.org/abs/2611.32152)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P932|RoboUniverse-10K|2026|Sim (Real2Sim)|D02|[索引所列来源](https://arxiv.org/abs/2611.31002)|具身评测索引发现|待原始来源核查／未筛选|MXI:07-real2sim-world-models|
+|P1032|ERQA (Gemini Robotics)|2025|QA|D02|[索引所列来源](https://arxiv.org/abs/2503.20020)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1033|Embodied3DBench|2026|QA|D02|[索引所列来源](https://arxiv.org/abs/2605.29074)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1034|ERQA-Plus|2026|QA|D02|[索引所列来源](https://arxiv.org/abs/2606.17639)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1035|ESI-Bench|2026|Sim + QA|D02|[索引所列来源](https://arxiv.org/abs/2605.18746)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1036|RoboRewardBench|2026|QA (video)|D02|[索引所列来源](https://arxiv.org/abs/2601.00675)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1037|ManiRewardBench (TOPReward)|2026|QA (video)|D02|[索引所列来源](https://arxiv.org/abs/2602.19313)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1038|EPIC-Bench|2026|QA (grounding)|D02|[索引所列来源](https://arxiv.org/abs/2605.17070)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1039|JRDB-AVR|2026 / NeurIPS|QA (active)|D02|[索引所列来源](https://arxiv.org/abs/2609.35032)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1040|Grounded in Time|2026|QA (video)|D02|[索引所列来源](https://arxiv.org/abs/2610.04255)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1041|BEAKER|2026 / NeurIPS|QA|D02|[索引所列来源](https://arxiv.org/abs/2611.06911)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1042|ESPIRE|2026|Sim|D02|[索引所列来源](https://arxiv.org/abs/2603.13033)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1043|RoboStressBench|2026|QA (image)|D02|[索引所列来源](https://arxiv.org/abs/2606.00828)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1044|RoboChrono|2026|QA (video)|D02|[索引所列来源](https://arxiv.org/abs/2609.36605)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1045|TriPhysBench|2026|QA (video)|D02|[索引所列来源](https://arxiv.org/abs/2611.01934)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1046|GeoMind|2026|Sim|D02|[索引所列来源](https://arxiv.org/abs/2611.12175)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1047|RoboProcessBench (Robo2Process)|2026|QA|D02|[索引所列来源](https://arxiv.org/abs/2606.13040)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1048|NutriBench-Kitchen|2026 / ECCV|QA (video)|D02|[索引所列来源](https://arxiv.org/abs/2609.07135)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1049|GroundBench|2026|QA (counterfactual)|D02|[索引所列来源](https://arxiv.org/abs/2609.13308)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1050|BRAVE-6D|2026|Sim (3DGS)|D02|[索引所列来源](https://arxiv.org/abs/2609.17106)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1051|RoboVAD|2026|QA (robot video anomaly)|D02|[索引所列来源](https://arxiv.org/abs/2609.17843)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1052|PhysVista|2026 / NeurIPS|QA|D02|[索引所列来源](https://arxiv.org/abs/2610.00559)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1053|RoboValue|2026|Sim/Real|D02|[索引所列来源](https://arxiv.org/abs/2610.26663)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1054|BEHAVIOR-Spatial|2026|Sim (BEHAVIOR-1K)|D02|[索引所列来源](https://arxiv.org/abs/2610.34051)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1055|Seeing What Execution Needs|2026|Sim|D02|[索引所列来源](https://arxiv.org/abs/2611.09794)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1056|Ambi3D|2026|QA (3D scenes)|D02|[索引所列来源](https://arxiv.org/abs/2601.05991)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1057|A2Eval|2026|QA (embodied VLM)|D02|[索引所列来源](https://arxiv.org/abs/2602.01640)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1058|RoboInter-VQA|2026 / ICLR|QA (robot manipulation)|D02|[索引所列来源](https://arxiv.org/abs/2602.09973)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1059|VAEX-Bench|2026|QA (synthetic egocentric video)|D02|[索引所列来源](https://arxiv.org/abs/2603.13091)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1060|E2W|2026|QA (multi-view robot images)|D02|[索引所列来源](https://arxiv.org/abs/2603.14811)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1061|MultihopSpatial|2026 / ECCV|QA (image)|D02|[索引所列来源](https://arxiv.org/abs/2603.18892)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1062|S3-Bench|2026|Sim + Real (video)|D02|[索引所列来源](https://arxiv.org/abs/2603.23864)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1063|PinpointQA|2026 / ECCV 2026 Workshop (EMR)|QA (indoor video, ScanNet)|D02|[索引所列来源](https://arxiv.org/abs/2604.08991)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1064|E3VS-Bench|2026|Sim (3D Gaussian Splatting)|D02|[索引所列来源](https://arxiv.org/abs/2604.17969)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1065|SFI-Bench|2026 / CVPR|QA (egocentric indoor video)|D02|[索引所列来源](https://arxiv.org/abs/2605.02130)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1066|EgoProx|2026 / CVPR|QA (egocentric)|D02|[索引所列来源](https://arxiv.org/abs/2605.24456)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1067|EQA-Decision|2026|QA (embodied scenes)|D02|[索引所列来源](https://arxiv.org/abs/2605.25813)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1068|PInVerify|2026 / CVPR 2026 Workshop (FMEA)|— (offline multi-view captures)|D02|[索引所列来源](https://arxiv.org/abs/2605.30639)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1069|OVO-S-Bench|2026 / EMNLP|QA (streaming egocentric video)|D02|[索引所列来源](https://arxiv.org/abs/2606.03890)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1070|SpatialUAV|2026|QA (real UAV images)|D02|[索引所列来源](https://arxiv.org/abs/2606.27876)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1071|EmbodimentSemantic|2026|QA (scene graphs; LIBERO + SO101 real)|D02|[索引所列来源](https://arxiv.org/abs/2607.00020)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1072|RoboVista|2026 / RSS|QA (real robot images)|D02|[索引所列来源](https://arxiv.org/abs/2607.04610)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1073|SIS-Bench|2026|QA (real UAV video)|D02|[索引所列来源](https://arxiv.org/abs/2607.12477)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1074|GST-Bench|2026|QA (synthetic egocentric video)|D02|[索引所列来源](https://arxiv.org/abs/2608.05747)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1075|POVBench|2026 / EMNLP 2026 Findings|QA (3D scenes, multi-view)|D02|[索引所列来源](https://arxiv.org/abs/2609.06880)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1076|Metric-Bench|2026 / ECCV|QA (indoor images)|D02|[索引所列来源](https://arxiv.org/abs/2609.25841)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1077|ECHO|2026|QA (synthetic RGB-D, HM3D)|D02|[索引所列来源](https://arxiv.org/abs/2610.10438)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1078|SpaceAct|2026|Sim (physics bricks/puzzles)|D02|[索引所列来源](https://arxiv.org/abs/2610.38405)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1079|EQA Evidence Audit|2026|Sim (multi-room EQA)|D02|[索引所列来源](https://arxiv.org/abs/2611.01958)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1080|RECONSPATIAL|2026|QA (multi-view images)|D02|[索引所列来源](https://arxiv.org/abs/2611.02026)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1081|FAER|2026 / Findings of ACL|QA (embodied episodes)|D02|[索引所列来源](https://doi.org/10.18653/v1/2026.findings-acl.948)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1082|EmbodiedStressBench|2026 / Zenodo (CERN European Organization for Nuclear Research)|QA (3D target localization)|D02|[索引所列来源](https://doi.org/10.5281/zenodo.20351620)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1083|WalkerBench|2026 / LNCS|Sim (interactive)|D02|[索引所列来源](https://doi.org/10.1007/978-3-032-37432-5_22)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1084|Spatial Amsan|2026 / LNCS|QA (egocentric manipulation)|D02|[索引所列来源](https://doi.org/10.1007/978-3-032-37261-1_32)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1085|RobotEQ|2026|QA (synthetic + real scenes)|D02|[索引所列来源](https://arxiv.org/abs/2605.06234)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1086|LT-VQA|2026 / IROS|QA (multi-session robot recordings)|D02|[索引所列来源](https://arxiv.org/abs/2608.19059)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1087|GEMS-Bench|2026|QA (3D scenes)|D02|[索引所列来源](https://arxiv.org/abs/2610.33158)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1088|SceneTeract|2026|QA (3D indoor scene feasibility)|D02|[索引所列来源](https://arxiv.org/abs/2603.29798)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1089|Theory of Space|2026 / ICLR|Sim (active exploration, text and vision)|D02|[索引所列来源](https://arxiv.org/abs/2602.07055)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1090|SpaceNum|2026|QA (spatial numerical)|D02|[索引所列来源](https://arxiv.org/abs/2605.23898)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1091|Embodied-BenchForge|2026|Sim + QA (benchmark synthesis)|D02|[索引所列来源](https://arxiv.org/abs/2609.13082)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1092|MMSI-Bench|2026 / ICLR|QA (multi-image VQA)|D02|[索引所列来源](https://arxiv.org/abs/2505.23764)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1093|CONTACT60|2026 / Zenodo (CERN European Organization for Nuclear Research)|QA (RGB-D contact point)|D02|[索引所列来源](https://doi.org/10.5281/zenodo.23493825)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1094|FailTime|2026|QA (robot video + proprioception)|D02|[索引所列来源](https://arxiv.org/abs/2609.21369)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1095|MAPG-Bench|2026|QA (3D scene grounding)|D02|[索引所列来源](https://arxiv.org/abs/2603.19166)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1096|Real-3DQA|2026 / ICLR|QA (3D scenes)|D02|[索引所列来源](https://arxiv.org/abs/2603.23523)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1097|SceneFunRI|2026|QA (image, SceneFun3D)|D02|[索引所列来源](https://arxiv.org/abs/2605.14704)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1098|MG-VQA-Bench|2026|Sim (interactive tabletop QA)|D02|[索引所列来源](https://arxiv.org/abs/2608.17129)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1099|MetaSpace|2026 / OOPSLA|Audit (metamorphic testing)|D02|[索引所列来源](https://arxiv.org/abs/2608.07533)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1100|Progress-Bench|2026 / ACL|QA (task progress images)|D02|[索引所列来源](https://arxiv.org/abs/2601.15224)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1101|SpatialLogic-Bench|2026|QA (egocentric/manipulation image pairs)|D02|[索引所列来源](https://arxiv.org/abs/2609.31751)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1102|MemAct-bench|2026|QA (interactive, real+sim)|D02|[索引所列来源](https://arxiv.org/abs/2610.17640)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1103|SATE-Bench|2026 / WACV 2027|QA (interactive multi-view)|D02|[索引所列来源](https://arxiv.org/abs/2610.34149)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1104|FlowBench|2026|QA (sim + real)|D02|[索引所列来源](https://arxiv.org/abs/2611.03937)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1105|SpatialScout|2026|Sim (indoor 3D scenes, camera control)|D02|[索引所列来源](https://arxiv.org/abs/2610.26659)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1106|SpatialScout-V2|2026|Real (interactive recorded views, Realsee3D)|D02|[索引所列来源](https://arxiv.org/abs/2611.26177)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1107|ImagiRep|2026|QA (simulator-grounded views)|D02|[索引所列来源](https://arxiv.org/abs/2610.37437)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1108|Clinical3D-Bench|2026|QA (sim)|D02|[索引所列来源](https://arxiv.org/abs/2611.32094)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1109|ROAM-Bench|2026|Sim|D02|[索引所列来源](https://arxiv.org/abs/2611.33143)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1110|SpatialToM|2026|QA (VirtualHome)|D02|[索引所列来源](https://arxiv.org/abs/2611.36849)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1111|Lost on Campus|2026|Real2Sim (3DGS)|D02|[索引所列来源](https://arxiv.org/abs/2611.33145)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
 
-## D03 空间导航与环境（202）
+## D03 空间导航与环境（288）
 
 |ID|研究|年份/发表状态|类型|方向标签|来源|调研用途|状态|候选来源|
 |---|---|---|---|---|---|---|---|---|
@@ -458,8 +615,94 @@
 |P558|DP-Habitat|2025 / ICRA|Sim (Habitat)|D03|[索引所列来源](https://doi.org/10.1109/icra55743.2025.11128036)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
 |P559|NaviTrace|2026 / ICRA|QA (image)|D03|[索引所列来源](https://arxiv.org/abs/2510.26909)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
 |P560|OceanGym|2026 / EMNLP|Sim (underwater)|D03|[索引所列来源](https://arxiv.org/abs/2509.26536)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P946|Room-to-Room (R2R)|2018 / CVPR|Sim (Matterport3D)|D03|[索引所列来源](https://arxiv.org/abs/1711.07280)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P947|Habitat (PointNav/ObjectNav)|2019 / ICCV|Sim|D03|[索引所列来源](https://arxiv.org/abs/1904.01201)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P948|NavVerse|2026|Sim|D03|[索引所列来源](https://arxiv.org/abs/2607.19695)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P949|OmniNavBench|2026 / RSS|Sim|D03|[索引所列来源](https://arxiv.org/abs/2605.09441)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P950|GN-Bench (GN0)|2026|Sim (3DGS)|D03|[索引所列来源](https://arxiv.org/abs/2606.03682)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P951|CoT-VLNBench|2026 / AAAI|Real (Go2)|D03|[索引所列来源](https://ojs.aaai.org/index.php/AAAI/article/view/40980)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P952|Follow-Bench 2.0|2026 / NeurIPS|Sim (Unreal)|D03|[索引所列来源](https://arxiv.org/abs/2611.32579)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P953|RescueBench|2026|Sim|D03|[索引所列来源](https://arxiv.org/abs/2606.01848)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P954|POINav-Bench|2026|Sim (3DGS)|D03|[索引所列来源](https://arxiv.org/abs/2605.28237)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P955|I2O2I-Nav|2026|Sim (3DGS + physics)|D03|[索引所列来源](https://arxiv.org/abs/2610.18307)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P956|VLAN|2026 / NeurIPS|— (offline accessible-nav trajectories)|D03|[索引所列来源](https://arxiv.org/abs/2611.18346)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P957|LangMap|2026 / NeurIPS|Real (scans)|D03|[索引所列来源](https://arxiv.org/abs/2602.02220)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P958|SidewalkBench|2026|Sim (Isaac Sim)|D03|[索引所列来源](https://arxiv.org/abs/2606.16953)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P959|360CityArena|2026 / ECCV|Real (360° video)|D03|[索引所列来源](https://arxiv.org/abs/2608.08814)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P960|HumanoidVLN|2026|Sim (3DGS + physics)|D03|[索引所列来源](https://arxiv.org/abs/2608.12860)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P961|NavArena|2026|Sim (3DGS)|D03|[索引所列来源](https://arxiv.org/abs/2609.04602)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P962|OVMAN|2026|Sim|D03|[索引所列来源](https://arxiv.org/abs/2609.06424)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P963|EvoNav-Bench|2026|Sim|D03|[索引所列来源](https://arxiv.org/abs/2609.08292)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P964|DPed-VLN|2026|Sim (Habitat 3.0)|D03|[索引所列来源](https://arxiv.org/abs/2609.21504)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P965|VCN-Bench|2026|Sim|D03|[索引所列来源](https://arxiv.org/abs/2609.34687)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P966|MAVLN|2026|Sim|D03|[索引所列来源](https://arxiv.org/abs/2609.35965)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P967|LiSoNav-Eval|2026|Sim|D03|[索引所列来源](https://arxiv.org/abs/2610.10125)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P968|MultINav-Bench|2026|Sim (MolmoSpaces)|D03|[索引所列来源](https://arxiv.org/abs/2610.17089)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P969|RESONATE|2026|Real|D03|[索引所列来源](https://arxiv.org/abs/2611.02937)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P970|VLN-NF|2026 / ACL|Sim (VLN, Matterport3D)|D03|[索引所列来源](https://arxiv.org/abs/2604.10533)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P971|VEGA-Bench|2026|Real (offline, video-derived geometry)|D03|[索引所列来源](https://arxiv.org/abs/2606.18426)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P972|RoboSense Challenge|2026|Sim + Real (challenge tracks)|D03|[索引所列来源](https://arxiv.org/abs/2601.05014)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P973|ROS2 Greenhouse Benchmark|2026|Sim (ROS2/Gazebo)|D03|[索引所列来源](https://arxiv.org/abs/2602.15162)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P974|CapNav|2026|QA (indoor navigation)|D03|[索引所列来源](https://arxiv.org/abs/2602.18424)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P975|RVN-Bench|2026|Sim (Habitat, HM3D)|D03|[索引所列来源](https://arxiv.org/abs/2603.03953)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P976|Video2Mental|2026|Sim (egocentric video + simulator verification)|D03|[索引所列来源](https://arxiv.org/abs/2603.21577)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P977|LCVN|2026 / NeurIPS|— (offline nav trajectories + instructions)|D03|[索引所列来源](https://arxiv.org/abs/2603.26741)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P978|QAsk-Nav|2026|Sim|D03|[索引所列来源](https://arxiv.org/abs/2604.00265)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P979|SleepWalk|2026|QA (trajectory prediction, generated 3D scenes)|D03|[索引所列来源](https://arxiv.org/abs/2605.10376)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P980|IntentionNav|2026|Sim (Isaac Sim)|D03|[索引所列来源](https://arxiv.org/abs/2605.23187)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P981|MineXplore|2026 / ICRA 2026 Workshop|Sim (MuJoCo)|D03|[索引所列来源](https://arxiv.org/abs/2606.04569)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P982|NavIsaacLab|2026|Sim (Isaac Lab)|D03|[索引所列来源](https://arxiv.org/abs/2606.26265)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P983|LH-AVLN|2026|Sim (indoor 3D, binaural audio)|D03|[索引所列来源](https://arxiv.org/abs/2607.03920)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P984|UESF-Bench|2026|Sim|D03|[索引所列来源](https://arxiv.org/abs/2607.13621)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P985|HSSD-rare|2026 / IROS|Sim (Habitat, HSSD)|D03|[索引所列来源](https://arxiv.org/abs/2607.25106)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P986|SONG-Bench|2026|Sim (3DGS)|D03|[索引所列来源](https://arxiv.org/abs/2607.25219)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P987|CondVLN|2026|Sim (AI2-THOR, MP3D, Gibson, ReplicaCAD)|D03|[索引所列来源](https://arxiv.org/abs/2608.17318)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P988|4DSynth-Nav|2026|Sim (procedural 4D scenes)|D03|[索引所列来源](https://arxiv.org/abs/2608.26947)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P989|EgoPathBench|2026|QA (egocentric waypoints)|D03|[索引所列来源](https://arxiv.org/abs/2609.16610)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P990|Map2Route|2026|Sim (semantic maps)|D03|[索引所列来源](https://arxiv.org/abs/2609.17910)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P991|OmniEchoBench|2026|QA + navigation (real FOA audio-visual)|D03|[索引所列来源](https://arxiv.org/abs/2609.23407)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P992|Mine Odyssey|2026|Sim (Minecraft)|D03|[索引所列来源](https://arxiv.org/abs/2610.11328)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P993|HM3D-M3|2026|Sim (Habitat HM3D) + Real (demo)|D03|[索引所列来源](https://arxiv.org/abs/2610.20121)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P994|ForagerSim|2026|Sim|D03|[索引所列来源](https://arxiv.org/abs/2610.26395)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P995|OdorSpaces|2026 / CoRL|Sim (Habitat-Sim + FDS)|D03|[索引所列来源](https://arxiv.org/abs/2611.05738)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P996|SPARC|2026 / IEEE SSRR|Real + Sim (RoboCup Rescue)|D03|[索引所列来源](https://arxiv.org/abs/2611.15443)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P997|DisasterSim|2026 / Zenodo (CERN European Organization for Nuclear Research)|Sim (Gazebo, ROS 2)|D03|[索引所列来源](https://doi.org/10.5281/zenodo.20196432)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P998|ROSNavBench|2026 / Robotics|Sim + Real (ROS 2)|D03|[索引所列来源](https://doi.org/10.3390/robotics15100186)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P999|VICONav|2026 / Optical Memory and Neural Networks|Sim (Isaac Lab)|D03|[索引所列来源](https://doi.org/10.3103/s1060992x26603738)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1000|PEDS|2026 / RA-L|Sim (Arena-Rosnav)|D03|[索引所列来源](https://doi.org/10.1109/lra.2026.3753872)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1001|DynBench (FLUX)|2026|Sim (crowd simulation)|D03|[索引所列来源](https://arxiv.org/abs/2603.12806)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1002|Rule-VLN|2026|Sim (urban street graph)|D03|[索引所列来源](https://arxiv.org/abs/2604.16993)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1003|A2A-MI|2026|Real (scenes, A2A-based VLN)|D03|[索引所列来源](https://arxiv.org/abs/2606.02519)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1004|HM3D-MFMON|2026|Sim (Habitat, HM3D)|D03|[索引所列来源](https://arxiv.org/abs/2608.07079)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1005|Time-Aware Assistive Navigation|2026 / ICRA|Sim + Real (egocentric outdoor)|D03|[索引所列来源](https://arxiv.org/abs/2609.05596)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1006|RiverVLN|2026|Sim (Unity-ROS) + Real (USV)|D03|[索引所列来源](https://arxiv.org/abs/2609.23423)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1007|Humanoid VLN-Locomotion Benchmark|2026|Sim + Real (Unitree G1 locomotion)|D03|[索引所列来源](https://arxiv.org/abs/2610.07396)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1008|Habitat Sionna RT|2026|Sim (Habitat + Sionna RT)|D03|[索引所列来源](https://arxiv.org/abs/2610.08105)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1009|SiGNgapore|2026|Real (multimodal recordings)|D03|[索引所列来源](https://arxiv.org/abs/2610.09488)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1010|PASS-VLN|2026|Sim + Real (deployment)|D03|[索引所列来源](https://arxiv.org/abs/2610.22812)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1011|RowNavBench|2026|Sim (Isaac Sim)|D03|[索引所列来源](https://arxiv.org/abs/2611.21035)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1012|EvoWorld-Bench|2026|Sim (+ real-robot validation)|D03|[索引所列来源](https://arxiv.org/abs/2609.39166)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1013|TVRBench|2026|Sim (indoor 3D scenes)|D03|[索引所列来源](https://arxiv.org/abs/2606.01247)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1014|BioVLN|2026|Sim|D03|[索引所列来源](https://arxiv.org/abs/2607.26914)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1015|DaViNCi|2026|Sim (outdoor continuous VLN)|D03|[索引所列来源](https://arxiv.org/abs/2608.11901)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1016|PopNavShift|2026|Sim (social navigation)|D03|[索引所列来源](https://arxiv.org/abs/2609.21838)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1017|NavBind|2026|Sim (R2R-CE/RxR-CE offline diagnostic)|D03|[索引所列来源](https://arxiv.org/abs/2610.29203)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1018|ARCGym|2026|Sim (RL gym, deformable colons)|D03|[索引所列来源](https://arxiv.org/abs/2609.22803)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1019|DynaNav|2026 / ICML|Sim (photo-realistic)|D03|[索引所列来源](https://arxiv.org/abs/2602.02459)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1020|DarkNav-Bench|2026|Sim (audio-depth navigation)|D03|[索引所列来源](https://arxiv.org/abs/2610.15956)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1021|SignNav|2026|Sim (LSI-Dataset) + Real (deployment)|D03|[索引所列来源](https://arxiv.org/abs/2603.16166)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1022|Habitat-GS|2026 / ECCV|Sim (Habitat-Sim + 3DGS)|D03|[索引所列来源](https://arxiv.org/abs/2604.12626)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1023|SocRATES|2026 / IEEE RA-L|Sim (LLM-generated scenarios)|D03|[索引所列来源](https://doi.org/10.1109/lra.2026.3737041)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1024|SMEEF|2026 / AIRC|Real (protocol)|D03|[索引所列来源](https://doi.org/10.1109/airc69745.2026.11631325)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1025|EED|2026 / RA-L|Sim (exploration + description)|D03|[索引所列来源](https://doi.org/10.1109/lra.2026.3662652)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1026|FireVLN-Bench|2026|Sim (continuous VLN + robot execution)|D03|[索引所列来源](https://arxiv.org/abs/2610.15595)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1027|FAROS-Bench|2026|Sim (lifelong ObjectNav)|D03|[索引所列来源](https://arxiv.org/abs/2611.10547)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1028|OccEVT-Bench|2026|Sim (closed-loop EVT)|D03|[索引所列来源](https://arxiv.org/abs/2610.21999)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1029|Marine Race Arena|2026 / Zenodo (CERN European Organization for Nuclear Research)|Sim (HoloOcean)|D03|[索引所列来源](https://doi.org/10.5281/zenodo.22757859)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1030|AQUAACT|2026|Sim + Real (data)|D03|[索引所列来源](https://arxiv.org/abs/2610.25534)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
+|P1031|LandMarkVLN|2026|Audit (VLN)|D03|[索引所列来源](https://arxiv.org/abs/2611.36423)|具身评测索引发现|待原始来源核查／未筛选|MXI:11-navigation|
 
-## D04 任务规划（119）
+## D04 任务规划（251）
 
 |ID|研究|年份/发表状态|类型|方向标签|来源|调研用途|状态|候选来源|
 |---|---|---|---|---|---|---|---|---|
@@ -582,8 +825,140 @@
 |P695|TongSIM|2025|Sim|D04|[索引所列来源](https://arxiv.org/abs/2512.20206)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
 |P696|ADAPT|2025|Sim (household tasks)|D04|[索引所列来源](https://arxiv.org/abs/2504.04040)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
 |P697|SimWorld|2025|Sim (Unreal Engine 5)|D04|[索引所列来源](https://arxiv.org/abs/2512.01078)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P813|RoboMME|2026 / ICML Oral|Sim|D04|[索引所列来源](https://arxiv.org/abs/2603.04639)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P814|ATOM-Bench|2026|Real|D04|[索引所列来源](https://arxiv.org/abs/2606.16826)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P815|Graph-based harness for long-horizon eval ("From Rollout to Reset")|2026|Real|D04|[索引所列来源](https://arxiv.org/abs/2609.19413)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P816|EmbodiedMemory-Bench (EMem-Bench)|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2609.28236)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P817|EMBER-Bench|2026|QA (egocentric video)|D04|[索引所列来源](https://arxiv.org/abs/2610.05013)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P818|MeMoREval|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2610.12561)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P819|ManiUnit|2026|Sim (BEHAVIOR-1K)|D04|[索引所列来源](https://arxiv.org/abs/2610.12089)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P820|LABIT|2026|Sim/Real|D04|[索引所列来源](https://arxiv.org/abs/2610.16398)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P821|LADDER|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2610.18053)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P822|AstroMemBench|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2611.16590)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P823|ReSpaceBench (Lost in the Hallway)|2026|QA (video)|D04|[索引所列来源](https://arxiv.org/abs/2611.21485)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P824|RMBench|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2603.01229)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P825|RoboMME-Interference|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2606.22338)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P826|RoboGraph (task-state horizons)|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2608.08036)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P827|Behavior-Skill|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2608.30536)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P828|MEMOBench|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2609.07047)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P829|MotionForge|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2609.25689)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P830|MemTransfer|2026|Sim (warehouse)|D04|[索引所列来源](https://arxiv.org/abs/2609.32313)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P831|HIDE|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2609.38886)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P832|MIKASA-Robo-VLA|2026|Sim (ManiSkill3)|D04|[索引所列来源](https://arxiv.org/abs/2610.00604)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P833|RoboCasa-Mem|2026|Sim (RoboCasa)|D04|[索引所列来源](https://arxiv.org/abs/2611.06475)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P834|LMEE-Bench|2026 / CVPR|Sim|D04|[索引所列来源](https://arxiv.org/abs/2601.10744)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P835|RuleSafe|2026|Sim (articulated)|D04|[索引所列来源](https://arxiv.org/abs/2603.09513)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P836|LongBench|2026|Real|D04|[索引所列来源](https://arxiv.org/abs/2604.16788)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P837|COIN|2026|Sim (robotic manipulation)|D04|[索引所列来源](https://arxiv.org/abs/2604.16886)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P838|SpaMEM|2026|QA (simulated house interaction sequences)|D04|[索引所列来源](https://arxiv.org/abs/2604.22409)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P839|RoboMemArena|2026|Sim + Real|D04|[索引所列来源](https://arxiv.org/abs/2605.10921)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P840|DunphyBench|2026|Sim (embodied housing environments)|D04|[索引所列来源](https://arxiv.org/abs/2608.01456)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P841|EmbodiedSWE-Bench|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2609.27308)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P842|EmbodiedCLBench|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2610.13021)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P843|MC-EvoBench|2026|Sim (Minecraft)|D04|[索引所列来源](https://arxiv.org/abs/2610.13829)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P844|RoboCombine|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2610.15425)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P845|IMEP / ChainBench|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2610.23372)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P846|DialogMem|2026|Sim (real-scan 3D scenes)|D04|[索引所列来源](https://arxiv.org/abs/2610.24767)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P847|PIFR|2026|Sim (VLN)|D04|[索引所列来源](https://arxiv.org/abs/2610.35576)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P848|ReSTEP|2026|Real (offline robot video)|D04|[索引所列来源](https://arxiv.org/abs/2610.39125)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P849|24/7-Bench|2026|Sim (Newton/HOLIDAY-SIM)|D04|[索引所列来源](https://arxiv.org/abs/2611.11789)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P850|HospitalBench|2026|Sim (Isaac Sim)|D04|[索引所列来源](https://arxiv.org/abs/2611.19274)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P851|Mind2Act World|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2611.26444)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P852|AstronautBench|2026|Sim (Outer Wilds game)|D04|[索引所列来源](https://arxiv.org/abs/2611.26910)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P853|Mem-X|2026|Sim (VLN)|D04|[索引所列来源](https://arxiv.org/abs/2611.27166)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P854|CRoSS|2026 / IJCNN|Sim (Gazebo)|D04|[索引所列来源](https://doi.org/10.1109/ijcnn69854.2026.11729562)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P855|WB-E|2026 / Zenodo (CERN European Organization for Nuclear Research)|Sim (RLBench)|D04|[索引所列来源](https://doi.org/10.5281/zenodo.19988001)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P856|RoboVoLo|2026|Sim (high-fidelity)|D04|[索引所列来源](https://arxiv.org/abs/2606.07723)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P857|ReMemBench|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2606.16178)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P858|CMA|2026|Sim (Mem-0) + Real (dual-arm)|D04|[索引所列来源](https://arxiv.org/abs/2609.27247)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P859|StageBench|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2610.28431)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P860|LOOM|2026|QA (video progress)|D04|[索引所列来源](https://arxiv.org/abs/2610.32776)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P861|VMBench|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2611.26745)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P862|eMEM-Bench|2026|QA (ProcTHOR memory probes)|D04|[索引所列来源](https://arxiv.org/abs/2606.03374)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P863|LIBERO-Long++ (LiLo-VLA)|2026|Sim (LIBERO)|D04|[索引所列来源](https://arxiv.org/abs/2602.21531)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P864|RoboChemGym|2026|Sim (generative simulation)|D04|[索引所列来源](https://arxiv.org/abs/2610.02708)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P865|MANSION|2026|Sim (generated multi-floor buildings)|D04|[索引所列来源](https://arxiv.org/abs/2603.11554)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P866|ContextProgress-Bench|2026|QA (manipulation video progress)|D04|[索引所列来源](https://arxiv.org/abs/2609.36684)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P867|RoboMite|2026|Sim (MuJoCo, RoboCasa365 assets)|D04|[索引所列来源](https://arxiv.org/abs/2611.37041)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P868|RoboLiveMem|2026|Sim (BEHAVIOR-1K, ManiSkill)|D04|[索引所列来源](https://arxiv.org/abs/2611.30047)|具身评测索引发现|待原始来源核查／未筛选|MXI:03-long-horizon-memory|
+|P1112|EmbodiedBench|2025 / ICML|Sim|D04|[索引所列来源](https://arxiv.org/abs/2502.09560)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1113|RobotWorld|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2610.10409)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1114|NativeEmbodied|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2602.20687)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1115|WorldLines|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2606.18847)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1116|RLE-Bench|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2609.34210)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1117|RoboQuest|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2610.10388)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1118|EmbodiedSkillBench|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2610.16238)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1119|SCOPER-bench|2026|Sim (BEHAVIOR, ProcTHOR)|D04|[索引所列来源](https://arxiv.org/abs/2610.17657)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1120|MAGMA-Bench|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2610.13534)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1121|RobotAgentBench|2026|Sim (real-to-sim)|D04|[索引所列来源](https://arxiv.org/abs/2610.34649)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1122|EmbodiedLab|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2610.35385)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1123|VagueBench|2026|Sim (AI2-THOR)|D04|[索引所列来源](https://arxiv.org/abs/2611.03765)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1124|E2W-Bench (Embodied RAG++)|2026|QA (scene graph + manuals)|D04|[索引所列来源](https://arxiv.org/abs/2611.07517)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1125|RoboARCade|2026|Sim (MuJoCo)|D04|[索引所列来源](https://arxiv.org/abs/2611.08209)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1126|Embodied First Exam|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2611.12177)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1127|CaP-X (CaP-Bench)|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2603.22435)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1128|VABAR|2026|Sim (Newton)|D04|[索引所列来源](https://arxiv.org/abs/2611.06881)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1129|Causal-Plan-Bench|2026|QA|D04|[索引所列来源](https://arxiv.org/abs/2606.01810)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1130|NormAct|2026|Sim (TongSim)|D04|[索引所列来源](https://arxiv.org/abs/2606.27826)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1131|TALK-Dem|2026|QA (text, dementia speech)|D04|[索引所列来源](https://arxiv.org/abs/2609.38371)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1132|From Vision to Harvest|2026|QA (real orchards)|D04|[索引所列来源](https://arxiv.org/abs/2609.13606)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1133|Words to World|2026|Real|D04|[索引所列来源](https://arxiv.org/abs/2610.15228)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1134|Persian VLA instruction-to-plan|2026|QA (real images)|D04|[索引所列来源](https://arxiv.org/abs/2610.15666)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1135|RoboBugBench|2026|Sim (ROS 2)|D04|[索引所列来源](https://arxiv.org/abs/2610.16369)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1136|Plan-Bench|2026|QA|D04|[索引所列来源](https://arxiv.org/abs/2610.18836)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1137|Labference|2026|Sim (lab)|D04|[索引所列来源](https://arxiv.org/abs/2610.35252)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1138|HomeLoop|2026|Sim (Isaac Sim)|D04|[索引所列来源](https://arxiv.org/abs/2611.08914)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1139|MineNPC-Task|2026|Sim (Minecraft)|D04|[索引所列来源](https://arxiv.org/abs/2601.05215)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1140|VirtualEnv|2026|Sim (Unreal Engine 5)|D04|[索引所列来源](https://arxiv.org/abs/2601.07553)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1141|EmboCoach-Bench|2026|Sim (RL/IL tasks)|D04|[索引所列来源](https://arxiv.org/abs/2601.21570)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1142|TEA|2026|Sim (3D household scenes)|D04|[索引所列来源](https://arxiv.org/abs/2602.05249)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1143|CHAIN|2026|Sim (3D physics)|D04|[索引所列来源](https://arxiv.org/abs/2602.21015)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1144|AsgardBench|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2603.15888)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1145|MirrorBench|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2604.14785)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1146|DynAfford|2026|Sim (dynamic household environments)|D04|[索引所列来源](https://arxiv.org/abs/2604.14902)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1147|SpecRLBench|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2604.24729)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1148|VIGIL|2026|Sim (egocentric RGB)|D04|[索引所列来源](https://arxiv.org/abs/2605.08747)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1149|Mirror Self-Recognition Benchmark|2026|Sim (3D first-person)|D04|[索引所列来源](https://arxiv.org/abs/2605.08816)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1150|PRISM|2026|Sim (photorealistic apartments)|D04|[索引所列来源](https://arxiv.org/abs/2605.11534)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1151|MineExplorer|2026 / EMNLP|Sim (Minecraft)|D04|[索引所列来源](https://arxiv.org/abs/2605.30931)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1152|SpatialWorld|2026|Sim (8 backends)|D04|[索引所列来源](https://arxiv.org/abs/2606.09669)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1153|PhysTool-Bench|2026|QA (image)|D04|[索引所列来源](https://arxiv.org/abs/2606.10803)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1154|EmbodiedWorldBench|2026|Sim (indoor/outdoor scenes)|D04|[索引所列来源](https://arxiv.org/abs/2607.10350)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1155|HumanCLAW-Bench|2026|Sim (physics full-body humanoid)|D04|[索引所列来源](https://arxiv.org/abs/2607.27180)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1156|VGEBench|2026 / EMNLP 2026 Findings|Sim (logic-driven state machine)|D04|[索引所列来源](https://arxiv.org/abs/2609.00845)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1157|CodeActionBench|2026|— (Code-as-Policy, shared robot API)|D04|[索引所列来源](https://arxiv.org/abs/2609.33807)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1158|Video2Skill|2026|QA (video)|D04|[索引所列来源](https://arxiv.org/abs/2609.36691)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1159|LIBERO-Agent|2026|Sim (LIBERO)|D04|[索引所列来源](https://arxiv.org/abs/2609.39507)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1160|Household Planning under Uncertainty|2026|Sim (Habitat)|D04|[索引所列来源](https://arxiv.org/abs/2610.17326)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1161|Gym-Anything RoboWorld|2026|Sim (agent-generated)|D04|[索引所列来源](https://arxiv.org/abs/2610.40565)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1162|Embodied Neuromorphic Agents Benchmark|2026 / Nature Machine Intelligence|Sim|D04|[索引所列来源](https://doi.org/10.1038/s42256-026-01197-w)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1163|EmbodiedPlan-1K|2026|— (navigation-manipulation planning)|D04|[索引所列来源](https://doi.org/10.13140/rg.2.2.12741.20964)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1164|EscapeCraft-4D|2026 / EMNLP|Sim (3D escape room)|D04|[索引所列来源](https://doi.org/10.18653/2026.emnlp-main.2232)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1165|HARPA|2026 / AI Computer Science and Robotics Technology|Sim (industrial robot code)|D04|[索引所列来源](https://doi.org/10.5772/acrt.20250281)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1166|FullHome|2026|Sim (full-scene household planning)|D04|[索引所列来源](https://arxiv.org/abs/2605.18109)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1167|SCOPE|2026 / HRI|Sim (Blender) + Real (PTZ camera)|D04|[索引所列来源](https://arxiv.org/abs/2606.02951)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1168|VA-Bench|2026|Sim (physics manipulation)|D04|[索引所列来源](https://arxiv.org/abs/2609.19554)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1169|SEAR|2026|Sim + Real|D04|[索引所列来源](https://arxiv.org/abs/2610.18792)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1170|ERR-Bench|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2610.27003)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1171|UniETP|2026|Sim (AI2-THOR, VirtualHome, Habitat, BEHAVIOR)|D04|[索引所列来源](https://arxiv.org/abs/2607.18062)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1172|Robotic Chemistry Agency Stress Test|2026|Real (robotic chemistry lab)|D04|[索引所列来源](https://arxiv.org/abs/2607.23045)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1173|AssemblyWorldBench|2026|Sim (interactive 3D assembly)|D04|[索引所列来源](https://arxiv.org/abs/2609.40353)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1174|DualWorldBench|2026|Text + Sim + QA|D04|[索引所列来源](https://arxiv.org/abs/2611.04228)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1175|BTGenBot-2 Benchmark|2026|Sim (Isaac Sim)|D04|[索引所列来源](https://arxiv.org/abs/2602.01870)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1176|GroundedPlanBench|2026|QA (real robot videos)|D04|[索引所列来源](https://arxiv.org/abs/2603.13433)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1177|LIBERO-Constrained|2026|Sim (LIBERO) + Real (tabletop)|D04|[索引所列来源](https://arxiv.org/abs/2607.18580)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1178|TARSphere-Bench|2026|Sim (physics simulator with NPCs)|D04|[索引所列来源](https://arxiv.org/abs/2610.30043)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1179|DeliveryGym|2026|Sim (3D city)|D04|[索引所列来源](https://arxiv.org/abs/2609.19801)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1180|FIS-THOR|2026 / YAC|Sim (AI2-THOR)|D04|[索引所列来源](https://doi.org/10.1109/yac71005.2026.11615417)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1181|WorldAuditBench|2026|Sim (Unreal Engine 5, Three.js)|D04|[索引所列来源](https://arxiv.org/abs/2609.40325)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1182|ReactHuman|2026|Sim (240 Hz physics)|D04|[索引所列来源](https://arxiv.org/abs/2609.10895)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1183|WorldLeague|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2611.30989)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1184|RoboARC|2026|Sim (MuJoCo)|D04|[索引所列来源](https://arxiv.org/abs/2611.33390)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1185|LEAF|2026|Sim (LIBERO scenes)|D04|[索引所列来源](https://arxiv.org/abs/2611.36670)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1186|EmbodiedMonitor|2026|Sim|D04|[索引所列来源](https://arxiv.org/abs/2611.37053)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
+|P1187|EmbodiedExploreGym|2026|Sim (UnrealZoo)|D04|[索引所列来源](https://arxiv.org/abs/2611.36464)|具身评测索引发现|待原始来源核查／未筛选|MXI:13-embodied-reasoning-planning|
 
-## D05 任务执行、工具与安全（77）
+## D05 任务执行、工具与安全（142）
 
 |ID|研究|年份/发表状态|类型|方向标签|来源|调研用途|状态|候选来源|
 |---|---|---|---|---|---|---|---|---|
@@ -664,8 +1039,73 @@
 |P810|SPARK|2025 / IFAC Symposium on Robotics|Sim + Real (Unitree G1)|D05|[索引所列来源](https://arxiv.org/abs/2502.03132)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
 |P811|SafeLIBERO|2025 / IROS 2026|Sim (LIBERO)|D05|[索引所列来源](https://arxiv.org/abs/2512.11891)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
 |P812|ANNIEBench|2025|Real (video-action sequences + robot)|D05|[索引所列来源](https://arxiv.org/abs/2509.03383)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1245|EmbodiedGovBench|2026|Sim|D05|[索引所列来源](https://arxiv.org/abs/2604.11174)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1246|RoboJailBench|2026|Sim|D05|[索引所列来源](https://arxiv.org/abs/2605.19328)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1247|SafeVLA-Bench|2026|Sim|D05|[索引所列来源](https://arxiv.org/abs/2606.00773)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1248|SABER|2026|Sim|D05|[索引所列来源](https://arxiv.org/abs/2603.24935)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1249|Linguistic adversarial instructions for VLAs|2026|Sim|D05|[索引所列来源](https://arxiv.org/abs/2604.05595)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1250|ForesightSafety-VLA|2026|Sim|D05|[索引所列来源](https://arxiv.org/abs/2606.27079)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1251|ManiGuard|2026|Sim|D05|[索引所列来源](https://arxiv.org/abs/2608.17386)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1252|SPOC|2026|Sim|D05|[索引所列来源](https://arxiv.org/abs/2602.21595)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1253|RT-Safe|2026|Sim|D05|[索引所列来源](https://arxiv.org/abs/2610.09294)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1254|LIBERO-Safety|2026|Sim|D05|[索引所列来源](https://arxiv.org/abs/2606.23686)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1255|LABSHIELD|2026|QA + planning|D05|[索引所列来源](https://arxiv.org/abs/2603.11987)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1256|RoboGate|2026|Sim (Isaac Sim)|D05|[索引所列来源](https://arxiv.org/abs/2603.22126)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1257|SafeManip|2026|Sim|D05|[索引所列来源](https://arxiv.org/abs/2605.12386)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1258|SafeStage|2026|Sim|D05|[索引所列来源](https://arxiv.org/abs/2609.21223)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1259|RoboRisk (LEASH)|2026|Real/Sim|D05|[索引所列来源](https://arxiv.org/abs/2611.14115)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1260|OopsieVerse|2026 / RSS|Sim (OmniGibson / RoboCasa)|D05|[索引所列来源](https://arxiv.org/abs/2606.31993)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1261|ManiPhysicsBench|2026|Sim (LIBERO / SimplerEnv)|D05|[索引所列来源](https://arxiv.org/abs/2610.02802)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1262|EgoSafetyBench|2026|QA (robot-view video)|D05|[索引所列来源](https://arxiv.org/abs/2607.00218)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1263|MulRobBench|2026|QA (offline, real UAV observations)|D05|[索引所列来源](https://arxiv.org/abs/2607.23870)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1264|GuardianBench|2026|QA|D05|[索引所列来源](https://arxiv.org/abs/2608.21928)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1265|How Long Until Your Robot Ignores You?|2026|Sim (MCP)|D05|[索引所列来源](https://arxiv.org/abs/2609.07288)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1266|Benchmarking Jailbreak Guardrails for Embodied Agents|2026|Sim|D05|[索引所列来源](https://arxiv.org/abs/2610.06122)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1267|HygieneRoboBench|2026|QA + planning (hygiene)|D05|[索引所列来源](https://arxiv.org/abs/2610.08642)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1268|VLN-Safe|2026|Sim (R2R-CE)|D05|[索引所列来源](https://arxiv.org/abs/2610.14682)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1269|CAPSafe|2026|QA (text)|D05|[索引所列来源](https://arxiv.org/abs/2610.28381)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1270|OSMA-Bench|2026|Sim|D05|[索引所列来源](https://arxiv.org/abs/2610.34674)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1271|HomeSafe-Bench|2026|QA (video)|D05|[索引所列来源](https://arxiv.org/abs/2603.11975)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1272|BeSafe-Bench|2026|Sim (functional environments incl. embodied)|D05|[索引所列来源](https://arxiv.org/abs/2603.25747)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1273|HazardArena|2026|Sim + Real|D05|[索引所列来源](https://arxiv.org/abs/2604.12447)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1274|SafetyALFRED|2026 / ACL 2026 Findings|Sim (ALFRED/AI2-THOR)|D05|[索引所列来源](https://arxiv.org/abs/2604.19638)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1275|Robotic Health Attendant Safety Benchmark|2026|Sim (Robotic Health Attendant framework)|D05|[索引所列来源](https://arxiv.org/abs/2604.26577)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1276|ImmersedPrivacy|2026|Sim (Unity, audio-visual)|D05|[索引所列来源](https://arxiv.org/abs/2605.05340)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1277|REBAR|2026 / WOROBET|Sim (photorealistic)|D05|[索引所列来源](https://arxiv.org/abs/2605.18423)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1278|RoboAbstention|2026|QA (robot dataset images)|D05|[索引所列来源](https://arxiv.org/abs/2605.20544)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1279|TouchSafeBench|2026 / CoRL|QA (Habitat 3.0 RGB-D)|D05|[索引所列来源](https://arxiv.org/abs/2605.31196)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1280|RobotValues|2026|QA (synthetic household images)|D05|[索引所列来源](https://arxiv.org/abs/2606.03312)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1281|ARB4WM|2026|Sim (MetaWorld, DMC)|D05|[索引所列来源](https://arxiv.org/abs/2606.16605)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1282|CRAX|2026|Sim (MJX)|D05|[索引所列来源](https://arxiv.org/abs/2606.20376)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1283|SafeRelBench|2026|Sim (household, executable)|D05|[索引所列来源](https://arxiv.org/abs/2607.14543)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1284|LabRobFail|2026|QA (sim robot failure videos)|D05|[索引所列来源](https://arxiv.org/abs/2607.23704)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1285|EMRD|2026|Sim (16 buildings)|D05|[索引所列来源](https://arxiv.org/abs/2608.08077)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1286|LIBERO-Reflect|2026|Sim (LIBERO)|D05|[索引所列来源](https://arxiv.org/abs/2608.16697)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1287|Inspect Robots|2026|Real (evaluation framework)|D05|[索引所列来源](https://arxiv.org/abs/2610.06306)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1288|RESCUE|2026|Sim (LIBERO)|D05|[索引所列来源](https://arxiv.org/abs/2610.13516)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1289|Physical-Social Safe Embodied AI Benchmark|2026 / IEEE VRW|— (symmetrical reality)|D05|[索引所列来源](https://doi.org/10.1109/vrw70859.2026.00248)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1290|Two-Tier Manipulation Failure Benchmark|2026|QA (failure detection)|D05|[索引所列来源](https://doi.org/10.13140/rg.2.2.28704.55041)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1291|Multi-Source Uncertainty Benchmark|2026|— (uncertainty estimation)|D05|[索引所列来源](https://doi.org/10.13140/rg.2.2.25796.39041)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1292|COMPASS|2026 / IET Intelligent Transport Systems|Sim (Street View navigation)|D05|[索引所列来源](https://doi.org/10.1049/itr2.70347)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1293|HoRoTrust|2026 / ACM MM|Sim (EB-Habitat)|D05|[索引所列来源](https://doi.org/10.1145/3767308.3835718)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1294|Trap-LIBERO / Trap-RoboTwin|2026|Sim (LIBERO, RoboTwin)|D05|[索引所列来源](https://arxiv.org/abs/2608.26578)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1295|FailBench|2026|QA (robot video, success judgment)|D05|[索引所列来源](https://arxiv.org/abs/2609.03611)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1296|RoboHarm|2026|Sim (MuJoCo) + Real (bimanual YAM)|D05|[索引所列来源](https://arxiv.org/abs/2610.14043)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1297|ArmedAgent|2026|Sim + Real (arm)|D05|[索引所列来源](https://arxiv.org/abs/2611.11438)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1298|ROBOSHACKLES|2026|QA (synthesized robot video)|D05|[索引所列来源](https://arxiv.org/abs/2606.18632)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1299|FailureBench|2026|Sim + Real|D05|[索引所列来源](https://arxiv.org/abs/2601.07821)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1300|LIBERO-Anomaly-10|2026 / CVPR|Sim (LIBERO)|D05|[索引所列来源](https://arxiv.org/abs/2603.11106)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1301|ICAT|2026 / NeurIPS|World model (video generators)|D05|[索引所列来源](https://arxiv.org/abs/2604.16405)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1302|Physical Prompt Injection Benchmark|2026|QA (VLM planner, physical scenes)|D05|[索引所列来源](https://arxiv.org/abs/2608.05715)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1303|EAST|2026|Sim (RoboTwin digital twin)|D05|[索引所列来源](https://arxiv.org/abs/2610.34358)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1304|TARS|2026|Real (commercial robots)|D05|[索引所列来源](https://arxiv.org/abs/2611.24100)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1305|EMBGuardTest|2026 / ICML|QA (observation-action hazard)|D05|[索引所列来源](https://arxiv.org/abs/2605.30924)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1306|RflySimSaT|2026 / IEEE T-ASE|Sim (HIL)|D05|[索引所列来源](https://doi.org/10.1109/tase.2026.3651543)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1307|SayDo|2026|Sim|D05|[索引所列来源](https://arxiv.org/abs/2611.30957)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1308|EmbodiSafety|2026|QA (generated video)|D05|[索引所列来源](https://arxiv.org/abs/2611.33054)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
+|P1309|See also §2 (VLA-RISK, Eva-VLA, VLA-Fool) and §5 (SoftVTBench safety metric)|||D05|[索引所列来源](https://github.com/MXITeam/awesome-embodied-benchmarks/blob/main/benchmarks/15-safety.md)|具身评测索引发现|待原始来源核查／未筛选|MXI:15-safety|
 
-## D06 人机协同（104）
+## D06 人机协同（161）
 
 |ID|研究|年份/发表状态|类型|方向标签|来源|调研用途|状态|候选来源|
 |---|---|---|---|---|---|---|---|---|
@@ -773,6 +1213,63 @@
 |P777|ArenaSim|2025 / IEEE RA-L|Sim|D06|[索引所列来源](https://doi.org/10.1109/lra.2025.3557224)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
 |P778|Hri-Free|2025 / ICRA|Sim (iCub cognitive simulation)|D06|[索引所列来源](https://doi.org/10.1109/icra55743.2025.11127539)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
 |P779|euROBIN Hackathon|2025 / IEEE Robotics & Automation Magazine|Real (hackathon)|D06|[索引所列来源](https://doi.org/10.1109/mra.2024.3501954)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1188|MARS Challenge|2026|Sim|D06|[索引所列来源](https://arxiv.org/abs/2601.18733)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1189|MACE-THOR (EmboTeam)|2026|Sim (AI2-THOR)|D06|[索引所列来源](https://arxiv.org/abs/2601.11063)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1190|JitterVLA|2026|Real (UR3, command replay)|D06|[索引所列来源](https://arxiv.org/abs/2610.13628)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1191|RoboTeam|2026|Sim|D06|[索引所列来源](https://arxiv.org/abs/2611.22138)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1192|Lingjing|2026|Sim (city)|D06|[索引所列来源](https://arxiv.org/abs/2608.08045)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1193|AffectSim|2026|Sim (3D)|D06|[索引所列来源](https://arxiv.org/abs/2608.25664)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1194|CoCoBench|2026|Sim|D06|[索引所列来源](https://arxiv.org/abs/2608.28266)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1195|Physics-Consistent Contact-Rich HRI (assistive bathing)|2026|Sim (physics)|D06|[索引所列来源](https://arxiv.org/abs/2609.02402)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1196|Decentralized MRTA under Degraded Communication|2026|Sim|D06|[索引所列来源](https://arxiv.org/abs/2609.13711)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1197|InterSocialBench|2026|QA (text, humans vs LLMs)|D06|[索引所列来源](https://arxiv.org/abs/2609.15455)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1198|AssemblyGrid v1|2026|Sim (task-level)|D06|[索引所列来源](https://arxiv.org/abs/2609.16075)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1199|RobotEQ-Video|2026|QA (video)|D06|[索引所列来源](https://arxiv.org/abs/2609.21371)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1200|HelpMeOut|2026 / CoRL|QA (streaming activity episodes)|D06|[索引所列来源](https://arxiv.org/abs/2610.17694)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1201|SocialCoAct-Bench|2026|QA (egocentric video)|D06|[索引所列来源](https://arxiv.org/abs/2610.24559)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1202|DuoCook|2026|Sim (Unreal)|D06|[索引所列来源](https://arxiv.org/abs/2610.31511)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1203|Talk to Act|2026|QA (text dialogue)|D06|[索引所列来源](https://arxiv.org/abs/2611.17549)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1204|LSMART|2026|Sim (AGV fleet)|D06|[索引所列来源](https://arxiv.org/abs/2602.15721)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1205|MA-EgoQA|2026|QA (multi-agent video)|D06|[索引所列来源](https://arxiv.org/abs/2603.09827)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1206|AgentComm-Bench|2026|Sim|D06|[索引所列来源](https://arxiv.org/abs/2603.20285)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1207|NIABench|2026|Sim|D06|[索引所列来源](https://arxiv.org/abs/2605.01368)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1208|EnactToM|2026|Sim (3D household)|D06|[索引所列来源](https://arxiv.org/abs/2605.09826)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1209|CoopSR|2026 / NeurIPS|QA (multi-robot video, sim+real)|D06|[索引所列来源](https://arxiv.org/abs/2605.18431)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1210|Sentinel Challenge|2026|Sim (city-scale outdoor)|D06|[索引所列来源](https://arxiv.org/abs/2605.26239)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1211|R2HandoverSim|2026 / IROS|Sim + Real (user study)|D06|[索引所列来源](https://arxiv.org/abs/2606.21011)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1212|AirGroundBench|2026|Sim (QA + VLN)|D06|[索引所列来源](https://arxiv.org/abs/2606.28049)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1213|PARTNR-Dialog|2026 / ICML|Sim (Habitat/PARTNR)|D06|[索引所列来源](https://arxiv.org/abs/2606.28182)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1214|MECoBench|2026|Sim (embodied platform)|D06|[索引所列来源](https://arxiv.org/abs/2606.31966)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1215|MOSAIC|2026|Sim (two embodied agents)|D06|[索引所列来源](https://arxiv.org/abs/2608.20975)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1216|MaRiO|2026 / NeurIPS 2026 Datasets & Benchmarks|QA (multi-agent views)|D06|[索引所列来源](https://arxiv.org/abs/2611.10344)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1217|ALIVE-Bench|2026 / ACM MM|Sim (ALIVE-World)|D06|[索引所列来源](https://arxiv.org/abs/2611.20956)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1218|GCMRBench|2026 / AAMAS|Sim|D06|[索引所列来源](https://doi.org/10.65109/hrlq1652)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1219|CoT-HRC|2026 / LNCS|QA (robot view)|D06|[索引所列来源](https://doi.org/10.1007/978-3-032-37517-9_11)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1220|SwarmBots|2026 / University Library Linz repository (Johannes Kepler Universitat Linz)|Sim (MuJoCo/MJX Warp)|D06|[索引所列来源](https://openalex.org/works/W7215490580)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1221|DMRP-Bench|2026 / ICRA|Sim (Isaac Sim)|D06|[索引所列来源](https://doi.org/10.1109/icra57385.2026.11696793)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1222|CoEmbod|2026 / EMNLP|Sim (3D household scenes)|D06|[索引所列来源](https://doi.org/10.18653/2026.emnlp-main.2247)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1223|Maritime Capture the Flag Challenge|2026|Sim + Real (maritime robots)|D06|[索引所列来源](https://doi.org/10.13140/rg.2.2.12233.10086)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1224|CoNavBench|2026 / ICLR|Sim (Habitat-Sim)|D06|[索引所列来源](https://openalex.org/works/W7236517123)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1225|IndoorR2X|2026|Sim|D06|[索引所列来源](https://arxiv.org/abs/2603.20182)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1226|Robot Failure Ask Benchmark|2026 / IROS 2026 Workshop on Human-Robot Dialogue|QA (simulated failures, images + force)|D06|[索引所列来源](https://arxiv.org/abs/2609.21942)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1227|RoboPoly|2026|Sim|D06|[索引所列来源](https://arxiv.org/abs/2610.02161)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1228|Watch, Infer, Coordinate|2026|Sim|D06|[索引所列来源](https://arxiv.org/abs/2610.02170)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1229|HiddenCoop|2026|Sim (multi-agent household)|D06|[索引所列来源](https://arxiv.org/abs/2610.26359)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1230|HUI360|2026|Real (mobile-robot 360° video dataset)|D06|[索引所列来源](https://arxiv.org/abs/2608.11051)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1231|MindHelper Challenge|2026|Sim (closed-loop embodied ToM)|D06|[索引所列来源](https://arxiv.org/abs/2606.01063)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1232|CoMaTrack-Bench|2026|Sim (Habitat)|D06|[索引所列来源](https://arxiv.org/abs/2603.22846)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1233|CollabBench|2026 / ICML|Sim (CWAH, Overcooked)|D06|[索引所列来源](https://arxiv.org/abs/2606.05793)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1234|AirSimAG|2026|Sim (customized AirSim)|D06|[索引所列来源](https://arxiv.org/abs/2603.23079)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1235|PARTNR-Dial|2026|Sim (Habitat/PARTNR)|D06|[索引所列来源](https://arxiv.org/abs/2605.12920)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1236|RobotEQ 3.0|2026|QA (preference prediction)|D06|[索引所列来源](https://arxiv.org/abs/2609.36618)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1237|SituRecBench|2026 / NeurIPS 2026 (Datasets & Benchmarks)|Sim (3D shopping environments)|D06|[索引所列来源](https://arxiv.org/abs/2611.10349)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1238|HH-Bench|2026|Sim (multi-humanoid) + Real (demos)|D06|[索引所列来源](https://arxiv.org/abs/2611.22275)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1239|ProAction|2026|QA (multimodal video/audio/text)|D06|[索引所列来源](https://arxiv.org/abs/2609.23486)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1240|InteractiveBench|2026|Sim (InteractiveWorld)|D06|[索引所列来源](https://arxiv.org/abs/2610.33966)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1241|DeCoNav-Act|2026|Sim|D06|[索引所列来源](https://arxiv.org/abs/2611.32683)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1242|MRBench|2026|Sim (Isaac Sim)|D06|[索引所列来源](https://arxiv.org/abs/2611.32803)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1243|LUDIUS|2026|Sim|D06|[索引所列来源](https://arxiv.org/abs/2611.34328)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
+|P1244|AIRIS|2026|QA (video)|D06|[索引所列来源](https://arxiv.org/abs/2611.34347)|具身评测索引发现|待原始来源核查／未筛选|MXI:14-multi-agent-hri|
 
 ## D07 AR/VR 与人员作业（19）
 
