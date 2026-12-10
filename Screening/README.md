@@ -64,3 +64,9 @@
 ## 优先级与原始摘要复核
 
 从497条CORE初筛候选中选出156条优先资格核查文献，P1=57，P2=99。参见 [PriorityReading.md](PriorityReading.md) 与 [PriorityReading.csv](PriorityReading.csv)。另外对18条重点文献实际访问原始页面，11条摘要核查支持相关性，7条入口不可达；详见 [AbstractChecks.md](AbstractChecks.md)。这些原始摘要核查不改变全库初筛统计，不等同最终全文纳入。
+
+## P1资格核查（当前）
+
+57条P1全部已建立资格记录：7条FULL_ELIGIBLE（已核关键正文，进入证据提取）、29条ABSTRACT_PASS（原始摘要相关，待全文）、11条SOURCE_PASS（官方项目、数据或协议相关，待完整文档）、10条PENDING（入口、证据深度或版本关系待解决）。本次没有新增排除；未核全文不视为正式通过。P2及其他候选尚未开展本阶段的逐项核查。
+
+[EligibilityP1.md](EligibilityP1.md) · [EligibilityP1.csv](EligibilityP1.csv)。P036与P038取得大学开放全文，P1109与P052找到替代原始来源；P023按2026-12-07的v3修正为三类评测任务。原有证据矩阵暂不变更，详细证据提取时处理版本差异。
