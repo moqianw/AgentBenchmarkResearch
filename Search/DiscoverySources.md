@@ -58,3 +58,28 @@
 ## 未解析行
 
 无。
+
+## 源目录表格格式补收
+
+源表格的部分研究带 🆕、🔥 等前缀，初次提取只匹配无前缀粗体题名，故本次补读全部其他表格行，不作相关性排除。
+
+|目录|补读行|新增|相同标识|
+|---|---:|---:|---:|
+|03-long-horizon-memory|56|56|0|
+|07-real2sim-world-models|64|64|0|
+|08-mobile-manipulation-household|13|13|0|
+|11-navigation|87|86|1|
+|13-embodied-reasoning-planning|160|156|4|
+|14-multi-agent-hri|58|57|1|
+|15-safety|65|65|0|
+
+新增 497，重复标识 6；未解析 0 行。
+
+|既有编号|索引题名|发现目录|论文链接|
+|---|---|---|---|
+|P220|UcON|11-navigation|https://arxiv.org/abs/2602.06459|
+|P023|LIVIN|13-embodied-reasoning-planning|https://arxiv.org/abs/2610.12069|
+|P046|LongAct|13-embodied-reasoning-planning|https://arxiv.org/abs/2605.14504|
+|P048|Embodied Playground|13-embodied-reasoning-planning|https://arxiv.org/abs/2610.27039|
+|P033|SciHorizon-eLab|13-embodied-reasoning-planning|https://arxiv.org/abs/2609.30971|
+|P047|HRIBench|14-multi-agent-hri|https://arxiv.org/abs/2607.13056|
