@@ -60,3 +60,7 @@
 
 - [ScreeningDecisions.csv](ScreeningDecisions.csv)：全1439条逐条状态、依据、来源、疑似重复与潜在RQ。
 - [CoreCandidates.md](CoreCandidates.md)：按主题的核心优先清单。
+
+## 优先级与原始摘要复核
+
+从497条CORE初筛候选中选出156条优先资格核查文献，P1=57，P2=99。参见 [PriorityReading.md](PriorityReading.md) 与 [PriorityReading.csv](PriorityReading.csv)。另外对18条重点文献实际访问原始页面，11条摘要核查支持相关性，7条入口不可达；详见 [AbstractChecks.md](AbstractChecks.md)。这些原始摘要核查不改变全库初筛统计，不等同最终全文纳入。
