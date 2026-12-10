@@ -1,6 +1,6 @@
 # Agent Benchmark 文献总索引
 
-更新：2026-12-10。主索引 262 条（P001–P262），包含论文、挑战、数据集、项目与综述；不是 262 个独立 Benchmark。P 编号永久稳定。每条只在其主方向出现一次，次方向以标签表示。P001–P044 有初步分析；P005 含部分源码核查；P045–P262 仅来源初筛，未逐项全文精读；未确认的年份、出版状态、版本关系仍需核对。完整检索记录见 [Search/KeywordSearch.md](Search/KeywordSearch.md)、[Search/SourceScreening.md](Search/SourceScreening.md)，未核候选见 [Search/CandidateQueue.md](Search/CandidateQueue.md)。
+更新：2026-12-10。主索引 264 条（P001–P264），包含论文、挑战、数据集、项目与综述；不是 264 个独立 Benchmark。P 编号永久稳定。每条只在其主方向出现一次，次方向以标签表示。P001–P044 有初步分析；P005 含部分源码核查；P045–P264 仅来源初筛，未逐项全文精读；未确认的年份、出版状态、版本关系仍需核对。完整检索记录见 [Search/KeywordSearch.md](Search/KeywordSearch.md)、[Search/SourceScreening.md](Search/SourceScreening.md)，未核候选见 [Search/CandidateQueue.md](Search/CandidateQueue.md)。
 
 ## D01 综合具身智能（17）
 
@@ -73,7 +73,7 @@
 |P207|PureSpace: A Benchmark for Abstract Spatial Reasoning in Vision-Language Models|2026|Benchmark|D02|[来源](https://eng.bigai.ai/paper/purespace-a-benchmark-for-abstract-spatial-reasoning-in-vision-language-models/)|抽象空间推理|来源初筛|C046|
 |P208|SAT|2025 COLM|Benchmark|D02|[来源](https://proceedings.colm.cc/paper_files/paper/2025/hash/557127988fc822e55f16aca5976cf0b7-Abstract-Conference.html)|空间能力测试|来源初筛|C047|
 |P209|SpatiaLQA|2026预印本|Benchmark|D02|[来源](https://arxiv.org/abs/2602.20901)|空间问答|来源初筛|C048|
-|P210|Q-Spatial Bench|2024 EMNLP|Benchmark|D02|[来源](https://aclanthology.org/2024.emnlp-main.947/)|定量空间推理；C049 Q-Spatial++版本仍待确认|来源初筛|新检索|
+|P210|Q-Spatial Bench|2024 EMNLP|Benchmark|D02|[来源](https://aclanthology.org/2024.emnlp-main.947/)|定量空间推理；Q-Spatial++为子集；含ScanNet与真实实测数据|来源初筛|C049|
 |P211|Space3D-Bench|2024预印本|Benchmark|D02|[来源](https://arxiv.org/abs/2408.16662)|三维空间理解|来源初筛|C051|
 |P212|EOC-Bench|2025 NeurIPS|Benchmark|D02|[来源](https://papers.neurips.cc/paper_files/paper/2025/hash/c398086709acb9938fb8c4e0868e1643-Abstract-Datasets_and_Benchmarks_Track.html)|具身观察与认知|来源初筛|C060|
 |P213|MMSI-Video-Bench|2025预印本|Benchmark|D02|[来源](https://arxiv.org/abs/2512.10863)|视频空间推理|来源初筛|C065|
@@ -83,7 +83,7 @@
 |P248|The Perception Test|2023 NeurIPS|Benchmark|D02,D07|[来源](https://proceedings.neurips.cc/paper_files/paper/2023/hash/8540fba4abdc7f9f7a7b1cc6cd60e409-Abstract.html)|视频感知与推理|来源初筛|新检索|
 |P255|SD-VLM: Spatial Measuring and Understanding with Depth-Encoded Vision-Language Models (MSMU-Bench)|2025 NeurIPS|方法/Benchmark|D02|[来源](https://proceedings.nips.cc/paper_files/paper/2025/hash/30bc3a3a44c9d2e3f32e6dd1cd18f552-Abstract-Conference.html)|深度编码空间度量|来源初筛|C068|
 
-## D03 空间导航与环境（30）
+## D03 空间导航与环境（31）
 
 |ID|研究|年份/发表状态|类型|方向标签|来源|调研用途|状态|候选来源|
 |---|---|---|---|---|---|---|---|---|
@@ -117,6 +117,7 @@
 |P223|REVE-CE|2022|Benchmark|D03|[来源](https://ieeexplore.ieee.org/document/9674225/)|连续环境视觉语言导航|来源初筛|C086|
 |P250|Capability-centric vision-language navigation survey|2026|综述|D03|[来源](https://www.sciencedirect.com/science/article/pii/S2667295226000711)|导航能力分类与检索入口；正式题名待核|来源初筛|新检索|
 |P256|AI2-THOR: An Interactive 3D Environment for Visual AI|2017预印本|环境|D03,D01|[来源](https://arxiv.org/abs/1712.05474)|室内导航、交互和状态转移；与ALFWorld不同|来源初筛|C073|
+|P263|NavRAG: Generating User Demand Instructions for Embodied Navigation through Retrieval-Augmented LLM|2025 ACL Findings|数据集/Benchmark/方法|D03,D04|[论文](https://aclanthology.org/2025.findings-acl.442/) · [代码](https://github.com/MrZihan/NavRAG)|连续环境导航需求指令生成；NavRAG-CE相关|来源初筛|C079|
 
 ## D04 任务规划（26）
 
@@ -249,7 +250,7 @@
 |P260|EgoLife: Towards Egocentric Life Assistant|2025 CVPR|数据集/Benchmark/方法|D07,D02|[来源](https://arxiv.org/abs/2503.03803)|长期第一视角记忆与生活助手|来源初筛|C117|
 |P262|Benchmarking Egocentric Multimodal Goal Inference for Assistive Wearable Agents|2025 NeurIPS|Benchmark/数据集|D07,D06|[来源](https://proceedings.neurips.cc/paper_files/paper/2025/hash/23ab960082db936f874b171822e0d097-Abstract-Datasets_and_Benchmarks_Track.html)|多模态目标推断与可穿戴助手|来源初筛|新检索|
 
-## D08 建筑工程与 BIM（50）
+## D08 建筑工程与 BIM（51）
 
 |ID|研究|年份/发表状态|类型|方向标签|来源|调研用途|状态|候选来源|
 |---|---|---|---|---|---|---|---|---|
@@ -303,6 +304,7 @@
 |P252|Verification-driven closed-loop multi-agent large language model framework for code-compliant structural design|2026预印本|方法及实验|D08,D05|[来源](https://arxiv.org/abs/2608.07978)|闭环结构设计与验证|来源初筛|新检索|
 |P253|A Lightweight Multi-Agent Framework for Automated Concrete Barrier Design|2026预印本|方法及实验|D08,D05|[来源](https://arxiv.org/abs/2606.12040)|结构设计自动化与规范|来源初筛|新检索|
 |P261|CEQuest: Benchmarking Large Language Models for Construction Estimation|2025预印本|Benchmark|D08|[来源](https://arxiv.org/abs/2508.16081)|施工图解读与工程估算|来源初筛|C122|
+|P264|An agentic AI-enabled physics-informed machine learning framework for grid-interactive, decarbonized building operations|2026|方法/Benchmark|D08,D05|[论文](https://www.sciencedirect.com/science/article/pii/S2666792426000120)|建筑能耗多Agent、工具选择、参数和运行效率评价；仅摘要可见|来源初筛|新检索|
 
 ## 版本关联及待核问题
 
@@ -311,3 +313,5 @@
 - 编号唯一性不等于 DOI 严格去重；后续须核对全部 DOI、arXiv 与正式版本，且不得以本索引宣称文献饱和。
 
 - P258 AgentBench FC 为 P022 的函数调用扩展；P256 AI2-THOR 是独立环境，与 P061 ALFWorld 有环境依赖关系，不能因项目出版物页面相同而合并。
+
+- P210 Q-Spatial Bench 的 Q-Spatial++ 是官方数据划分，不单列 P 编号；[数据集说明](https://huggingface.co/datasets/andrewliao11/Q-Spatial-Bench/blob/main/README.md)。
