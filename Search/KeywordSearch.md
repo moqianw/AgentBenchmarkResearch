@@ -142,3 +142,8 @@ P024、P030 为人员实验参考，P025–P027 为数据与感知评价参考�
 
 
 2026-12-10 补查：WhatIsWhere、Q-Spatial++、NavRAG-CE、Jiang/Dong building energy benchmark，找到 Q-Spatial 官方数据划分、NavRAG 原始论文及新的建筑运行评测论文；仍有两条未核线索。当前搜索结果仍存在新增相关研究，不可宣布停止标准已满足。
+
+
+## 广泛发现与收集（当前执行方式）
+
+2026-12-10：按照 embodied AI benchmark survey、long horizon embodied benchmark、spatial intelligence benchmark survey、construction BIM LLM agent benchmark、AR/VR task assistance、egocentric procedural assistance、building code compliance、construction inspection、SLAM benchmark 等关键词检索；从 CC0 具身基准目录批量收集七个主题表格及从综述、数据集索引与出版记录继续发现。来源、目录 blob SHA、导入数量及相同标识映射详见 [DiscoverySources.md](DiscoverySources.md)。本次新增1175条发现记录，未做相关性筛选和独立来源核查；仍可继续扩展，未达到检索饱和。既有筛选历史仅供后续阶段使用。
