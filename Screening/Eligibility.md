@@ -4,11 +4,11 @@
 
 |状态|P1|P2|合计|
 |---|---:|---:|---:|
-|FULL_ELIGIBLE|23|3|26|
-|ABSTRACT_PASS|16|36|52|
-|SOURCE_PASS|9|0|9|
-|PENDING|9|5|14|
-|NOT_CHECKED|0|55|55|
+|FULL_ELIGIBLE|23|5|28|
+|ABSTRACT_PASS|16|57|73|
+|SOURCE_PASS|9|16|25|
+|PENDING|9|21|30|
+|NOT_CHECKED|0|0|0|
 |合计|57|99|156|
 
 ## 正文资格核查与新证据位置
@@ -86,6 +86,73 @@ P1新增16条通过关键正文；P2新增3条。下面列出本次新增，原�
 |P1262|EgoSafetyBench|ABSTRACT_PASS|[入口](https://arxiv.org/abs/2607.00218)|800情境与400视觉通道测试，定位危险时刻与误警。|
 |P1287|Inspect Robots|ABSTRACT_PASS|[入口](https://arxiv.org/abs/2610.06306)|真实机器人能力安全评测框架，自动化初始化、执行、终止，六策略。|
 
-## 未完成事项
+## 前次核查时的未完成事项（历史状态，以当前表为准）
 
 P1仍有34条未通过正文资格核查；其中9条待解决。此次额外尝试P001/P002/P009/P015/P098/P1088等全文入口失败，沿用原状态，不能据此排除。P2 55条未逐项访问；5条入口受阻；其余摘要通过尚需全文。所有156条保留；不新增排除、不修改原始1439条库、101问及已有证据矩阵。历史P007数据小时数需在证据提取时按版本修正。其他341条CORE、701条SUPPORT、223条REVIEW仍未完成资格筛选。未执行独立第二评审者核查、代码或数据复现。
+
+
+## 剩余55条P2的原始入口核查
+
+55条均已尝试；新增正文资格通过2条、摘要通过21条、官方资源通过16条、待核16条。原始论文访问失败或仅取得转载/检索摘录均未判为通过。GitHub官方README通过连接器读取；未执行代码。以下为逐项判定依据，P2已无NOT_CHECKED，但未完成全文审查。
+
+|编号|状态|来源及定位|资格依据|
+|---|---|---|---|
+|P011|PENDING|[入口](https://pubmed.ncbi.nlm.nih.gov/35561532/)；PubMed验证页；检索摘录|可见工业AR对照、时间错误与NASA-TLX的相关线索；未取得完整原始摘要。|
+|P012|PENDING|[入口](https://doi.org/10.1145/3820253.3831407)；DOI入口不可达|尚未获取原始摘要。|
+|P014|SOURCE_PASS|[入口](https://safeagentbench.github.io/)；官方项目 Dataset|750任务中450个有风险；任务类型和风险响应可用于安全规划评价。|
+|P021|ABSTRACT_PASS|[入口](https://arxiv.org/abs/2404.07972)；原始arXiv摘要|真实电脑环境中开放式任务及Agent执行评测；数字工具任务参考。|
+|P025|FULL_ELIGIBLE|[入口](https://link.springer.com/article/10.1007/s11263-025-02557-6)；§5 benchmark tasks；Tables 9、14；正文proficiency estimation|共同训练/验证/测试划分；分段正确与待改进动作标注，熟练度与姿态评测；可用于人员操作状态感知，不等于闭环辅助成效。|
+|P032|SOURCE_PASS|[入口](https://bringmeaspoon.org/)；官方项目|室内自然语言导航任务及数据入口。|
+|P039|PENDING|[入口](https://www.sciencedirect.com/science/article/pii/S0926580526002384)；ScienceDirect入口不可达|未取得原始摘要。|
+|P043|PENDING|[入口](https://doi.org/10.1145/3770855.3817581)；DOI入口不可达|未取得原始摘要。|
+|P045|SOURCE_PASS|[入口](https://www.microsoft.com/en-us/research/blog/asgardbench-a-benchmark-for-visually-grounded-interactive-planning/)；Microsoft Research项目说明，At a glance / method|108受控任务、12类，AI2-THOR固定动作；每轮提交计划只执行首步，测根据视觉反馈修订计划的能力。|
+|P056|ABSTRACT_PASS|[入口](https://proceedings.mlr.press/v306/wang26je.html)；PMLR Abstract|170余小时第一视角视频、8100余带时间戳问题；跟踪物体相对用户的空间变化和长期记忆。|
+|P060|SOURCE_PASS|[入口](https://mukulkhanna.github.io/goat-bench/)；官方项目|多模态长时目标导航，连续多个目标的记忆与导航能力。|
+|P061|ABSTRACT_PASS|[入口](https://arxiv.org/abs/2010.03768)；原始arXiv摘要|抽象文本规划与具身执行结合，可分离推理与感知动作。|
+|P062|PENDING|[入口](https://www.nature.com/articles/s44387-026-00117-y)；Nature入口不可达|未取得原始摘要。|
+|P063|ABSTRACT_PASS|[入口](https://proceedings.nips.cc/paper_files/paper/2024/hash/f4a04396c2ed1342a5d8d05e94cb6101-Abstract-Datasets_and_Benchmarks_Track.html)；NeurIPS Abstract|384段94.5小时真实厨房视频；正常及诱导错误，步骤和细动作标注，错误识别、定位和程序学习。|
+|P064|SOURCE_PASS|[入口](https://github.com/facebookresearch/ego4d-goalstep/blob/main/README.md)；官方README Annotation Format / Baseline starter code|goal、step、substep三层时间标注，区分essential/optional/irrelevant，提供步骤定位基线。|
+|P066|SOURCE_PASS|[入口](https://chenyi99.github.io/ego_plan/)；官方项目|第一视角视频的人类级任务规划评价。|
+|P067|ABSTRACT_PASS|[入口](https://link.springer.com/article/10.1007/s11263-026-02826-y)；期刊 Abstract|真实场景多模态任务规划基准；方法与具体评价正文待进一步核查。|
+|P069|ABSTRACT_PASS|[入口](https://proceedings.iclr.cc/paper_files/paper/2024/hash/e91fb65c6324a984ea9ef39a5b84af04-Abstract-Conference.html)；ICLR Abstract|ALFRED/AI2-THOR与Watch-And-Help/VirtualHome两类环境自动评价任务规划。|
+|P070|ABSTRACT_PASS|[入口](https://proceedings.neurips.cc/paper_files/paper/2024/hash/7d6e85e88495104442af94c98e899659-Abstract-Conference.html)；NeurIPS Abstract|MAP-THOR多复杂度任务，plan-act-correct-verify迭代纠错。|
+|P071|SOURCE_PASS|[入口](https://assembly-101.github.io/)；官方项目|多视角程序性活动视频，提供操作步骤理解任务。|
+|P073|ABSTRACT_PASS|[入口](https://arxiv.org/abs/2309.05251)；原始arXiv摘要|61,926描述对应11,609对象，允许零/单/多个目标。|
+|P074|ABSTRACT_PASS|[入口](https://ijcai.org/proceedings/2024/15)；IJCAI Abstract|复杂环境多模态多轮交互、细粒度过程评价及文本/视觉观测对照。|
+|P077|ABSTRACT_PASS|[入口](https://arxiv.org/abs/2103.17138)；原始arXiv摘要|从任意位置依据目标与场景描述导航并定位。|
+|P078|SOURCE_PASS|[入口](https://daveredrum.github.io/ScanRefer/)；官方项目 Introduction|RGB-D点云与自然语言描述输入、3D目标包围盒输出。|
+|P081|ABSTRACT_PASS|[入口](https://arxiv.org/abs/1904.10151)；原始arXiv摘要|未见室内环境中根据高层描述导航至远程目标并识别。|
+|P082|ABSTRACT_PASS|[入口](https://proceedings.iclr.cc/paper_files/paper/2026/hash/fe5d4bd3e2af823701b5d8f70a3c7602-Abstract-Conference.html)；ICLR Abstract|多图像空间推理问答；不是实际闭环导航。|
+|P084|SOURCE_PASS|[入口](https://github.com/jacobkrantz/VLN-CE/blob/master/README.md)；官方README Setup / Data|Habitat连续导航，R2R/RxR数据、场景版本与baseline。|
+|P085|ABSTRACT_PASS|[入口](https://arxiv.org/abs/2010.07954)；原始arXiv摘要|英语、印地语、泰卢固语，指令逐词与采集者虚拟位姿时间对齐。|
+|P089|PENDING|[入口](https://www.sciencedirect.com/science/article/abs/pii/S0926580525006259)；ScienceDirect入口不可达|未取得原始摘要。|
+|P114|ABSTRACT_PASS|[入口](https://proceedings.mlr.press/v306/qi26p.html)；PMLR Abstract|技能层级能力评价与诊断；细分空间任务映射待正文。|
+|P120|PENDING|[入口](https://ieeexplore.ieee.org/abstract/document/10873685)；IEEE入口不可达|未取得原始摘要。|
+|P128|SOURCE_PASS|[入口](https://github.com/ET-Plan-Bench/ET-Plan-Bench/blob/main/README.md)；官方README Instruction / Evaluation|VirtualHome导航、导航加单物体操作与多物体时序约束三类任务。|
+|P143|ABSTRACT_PASS|[入口](https://arxiv.org/abs/2503.23765)；原始摘要/ICCV官方项目|300余真实视频、2000余QA，评估空间与运动定量推理；未读完整评价正文。|
+|P145|SOURCE_PASS|[入口](https://spatial-vlm.github.io/)；官方项目|空间关系与度量推理方法；用于视觉空间能力，不等同Agent综合基准。|
+|P146|ABSTRACT_PASS|[入口](https://proceedings.neurips.cc/paper_files/paper/2024/hash/5aed0d900297bd5593afc14ff452d4a8-Abstract.html)；NeurIPS Abstract|层级3D场景语言标注，涉及对象与对象关系；空间语义数据参考。|
+|P148|SOURCE_PASS|[入口](https://referit3d.github.io/)；官方项目 Dataset / Benchmarks|真实场景细粒度3D对象识别与指代。|
+|P164|SOURCE_PASS|[入口](https://navcraft.github.io/)；官方项目 Abstract|长程多人/多Agent协作导航，涉及拥堵、交接及会合时序。|
+|P165|SOURCE_PASS|[入口](https://cvdn.dev/)；官方项目|2050人—人对话、7000余轨迹、83房屋扫描；Oracle指导者具全状态最短路信息。|
+|P170|PENDING|[入口](https://mlanthology.org/iclr/2021/puig2021iclr-watchandhelp/)；ML Anthology转载摘要|转载摘要显示VirtualHome-Social合作任务及真人实验，但本次未取得原始论文页面。|
+|P171|ABSTRACT_PASS|[入口](https://arxiv.org/abs/2202.13330)；原始arXiv摘要|ALFRED扩展允许主动问答，53K人工任务问答及Oracle。|
+|P172|ABSTRACT_PASS|[入口](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/5044_ECCV_2022_paper.php)；ECCV Abstract|531问答、100教学视频；用户视角逐步操作帮助。|
+|P185|PENDING|[入口](https://www.sciencedirect.com/science/article/pii/S0166361523001355)；ScienceDirect入口不可达|未取得原始摘要。|
+|P190|PENDING|[入口](https://www.sciencedirect.com/science/article/pii/S1474034612000948)；ScienceDirect入口不可达|未取得原始摘要。|
+|P191|PENDING|[入口](https://www.tandfonline.com/doi/full/10.1080/10095020.2025.2592459)；Taylor & Francis入口不可达|未取得原始摘要。|
+|P199|ABSTRACT_PASS|[入口](https://proceedings.iclr.cc/paper_files/paper/2024/hash/13b28ea4105bf409ab6b8ac8184af812-Abstract-Conference.html)；ICLR Abstract|部分可观测室内搜索与重排联合规划；评价步数与移动效率。|
+|P238|SOURCE_PASS|[入口](https://asimov-benchmark.github.io/v2/)；官方项目 Abstract|真实伤害叙述与约束生成多模态危险转变，测风险感知与干预。|
+|P242|PENDING|[入口](https://doi.org/10.1016/j.autcon.2023.105067)；DOI入口不可达；Stanford CIFE书目；检索摘要|BIMS-GPT自然语言BIM信息检索相关；预印本BIM-GPT题名不同，版本关系与完整原始摘要待核。|
+|P255|ABSTRACT_PASS|[入口](https://proceedings.nips.cc/paper_files/paper/2025/hash/30bc3a3a44c9d2e3f32e6dd1cd18f552-Abstract-Conference.html)；NeurIPS Abstract|MSMU数据70万问答和250万物理数值标注；深度位置编码及定量空间推理。|
+|P262|ABSTRACT_PASS|[入口](https://proceedings.neurips.cc/paper_files/paper/2025/hash/23ab960082db936f874b171822e0d097-Abstract-Datasets_and_Benchmarks_Track.html)；NeurIPS Abstract|从多模态第一视角上下文主动推断用户目标，而非等待显式命令。|
+|P407|PENDING|[入口](https://doi.org/10.1007/978-3-319-23778-7_32)；DOI入口不可达|未取得原始摘要。|
+|P1310|SOURCE_PASS|[入口](https://thucbims.github.io/bimnet/)；作者官方项目 Abstract|真实点云及IFC重建数据与评测，支持几何/拓扑质量研究；完整指标与数据许可待核。|
+|P1317|FULL_ELIGIBLE|[入口](https://doi.org/10.1017/dce.2026.10044)；§5.1–5.2，Figure 8，Abstract|10,000施工图像，描述、违规问答及元素定位；三级流程先判违规规则，再仅对正确违规评价推理/框；分母不可混用，静态视觉基准非自主现场巡检。|
+|P1321|PENDING|[入口](https://www.sciencedirect.com/science/article/pii/S0926580526002797)；ScienceDirect入口不可达|未取得原始摘要。|
+|P1332|PENDING|[入口](https://doi.org/10.1061/9780784482865.048)；DOI入口不可达|未取得原始摘要。|
+|P1334|PENDING|[入口](https://doi.org/10.1061/JAEIED.AEENG-2120)；DOI入口不可达|未取得原始摘要。|
+
+## 当前剩余任务
+
+156条均已尝试来源核查，28条正文资格通过，尚有128条未完成正文资格：73条摘要通过、25条官方资源通过、30条待解决。P1剩余34条，P2剩余94条。其他341条CORE、701条SUPPORT、223条REVIEW仍需分层处理。未新增排除，未修改原始库、研究问题和证据矩阵。
