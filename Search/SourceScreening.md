@@ -175,3 +175,11 @@ C045 已核原始论文（[NeurIPS 2025](https://proceedings.neurips.cc/paper_fi
 |P262|新检索|Benchmarking Egocentric Multimodal Goal Inference for Assistive Wearable Agents|[来源](https://proceedings.neurips.cc/paper_files/paper/2025/hash/23ab960082db936f874b171822e0d097-Abstract-Datasets_and_Benchmarks_Track.html)|多模态目标推断与可穿戴助手|
 
 剩余未核：C044 WhatIsWhere；C049 Q-Spatial++；C079 NavRAG-CE；C121 Jiang and Dong: agentic AI for buildings / building-energy benchmark protocol。精确题名、版本或原始论文尚未可靠确认；保留线索，不强行纳入。AgentBench FC 明确为版本扩展；AI2-THOR 改用独立预印本来源。检索范围仍不饱和。
+
+
+## 版本与最后未核线索
+
+- C049 → P210：官方数据集说明证实 Q-Spatial++ 属于 Q-Spatial Bench 数据划分，[数据卡](https://huggingface.co/datasets/andrewliao11/Q-Spatial-Bench/blob/main/README.md)，不重复建独立文献编号。
+- C079 → P263：[ACL原始论文](https://aclanthology.org/2025.findings-acl.442/)，记录 NavRAG 与连续环境导航指令。
+- P264：[期刊摘要](https://www.sciencedirect.com/science/article/pii/S2666792426000120)，新的建筑能耗Agent评测来源；正文无法访问，不将其擅自认定为 C121 所指论文。
+- C044 WhatIsWhere：综述或索引可见，未核到可靠原始来源；C121 作者线索不够明确，仍保留待核。未达到检索饱和。
