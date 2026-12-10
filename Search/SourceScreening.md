@@ -96,3 +96,65 @@
 |P199|Task Planning for Visual Room Rearrangement under Partial Observability (RoPOR)|2024 ICLR|方法/Benchmark|D04,D05|[来源](https://proceedings.iclr.cc/paper_files/paper/2024/hash/13b28ea4105bf409ab6b8ac8184af812-Abstract-Conference.html)|部分可观测规划及重排指标|新检索|
 
 实际检索主题：125候选的分组题名组合（Mini-BEHAVIOR、VLABench、CALVIN、空间推理、导航、工具、人机协同、第一视角规程）；BIM agent benchmark IFC LLM evaluation dataset；building information modeling benchmark natural language BIM query editing；construction site benchmark dataset robot navigation inspection；augmented reality task assistance benchmark construction maintenance inspection；BIM indoor navigation path planning dataset multi floor；building facility management agent benchmark building energy HVAC。结果仍有新研究，未达饱和。
+
+
+## 补充题名核查与领域检索
+
+|ID|候选ID|研究|来源|用途|
+|---|---|---|---|---|
+|P200|C012|PCA-Bench|[来源](https://aclanthology.org/2024.findings-acl.64/)|感知—认知—动作评价|
+|P201|C017|CookBench|[来源](https://arxiv.org/abs/2508.03232)|多步骤任务与规划|
+|P202|C024|Eva-VLA|[来源](https://arxiv.org/abs/2509.18953)|视觉语言动作模型评测|
+|P203|C033|InternSpatial|[来源](https://arxiv.org/abs/2506.18385)|空间理解与推理|
+|P204|C034|Spatial457|[来源](https://xingruiwang.github.io/projects/Spatial457/)|空间关系与推理|
+|P205|C035|All-Angles Bench|[来源](https://danielchyeh.github.io/All-Angles-Bench/)|视角变化与空间理解|
+|P206|C038|VLM4D|[来源](https://arxiv.org/abs/2508.02095)|时空理解|
+|P207|C046|PureSpace: A Benchmark for Abstract Spatial Reasoning in Vision-Language Models|[来源](https://eng.bigai.ai/paper/purespace-a-benchmark-for-abstract-spatial-reasoning-in-vision-language-models/)|抽象空间推理|
+|P208|C047|SAT|[来源](https://proceedings.colm.cc/paper_files/paper/2025/hash/557127988fc822e55f16aca5976cf0b7-Abstract-Conference.html)|空间能力测试|
+|P209|C048|SpatiaLQA|[来源](https://arxiv.org/abs/2602.20901)|空间问答|
+|P210|新检索|Q-Spatial Bench|[来源](https://aclanthology.org/2024.emnlp-main.947/)|定量空间推理；C049 Q-Spatial++版本仍待确认|
+|P211|C051|Space3D-Bench|[来源](https://arxiv.org/abs/2408.16662)|三维空间理解|
+|P212|C060|EOC-Bench|[来源](https://papers.neurips.cc/paper_files/paper/2025/hash/c398086709acb9938fb8c4e0868e1643-Abstract-Datasets_and_Benchmarks_Track.html)|具身观察与认知|
+|P213|C065|MMSI-Video-Bench|[来源](https://arxiv.org/abs/2512.10863)|视频空间推理|
+|P214|C067|ViewSpatial-Bench|[来源](https://zjureal.com/ViewSpatial-Page/)|多视角空间理解|
+|P215|C074|Habitat 2.0|[来源](https://proceedings.neurips.cc/paper_files/paper/2021/hash/021bbc7ee20b71134d53e20206bd6feb-Abstract.html)|室内交互与重排|
+|P216|C076|VirtualHome|[来源](https://dspace.mit.edu/entities/publication/28c270f8-d36d-4f8c-81d6-42397a74cab3)|家务程序与交互环境|
+|P217|C077|LHPR-VLN|[来源](https://arxiv.org/abs/2412.09082)|长程视觉语言导航|
+|P218|C080|From Cognition to Precognition: A Future-Aware Framework for Social Navigation|[来源](https://doi.org/10.1109/ICRA55743.2025.11127910)|Social-HM3D / Social-MP3D；社会导航|
+|P219|C081|MoMa-Kitchen|[来源](https://arxiv.org/abs/2503.11081)|移动操作与导航|
+|P220|C082|UcON: User-Centric Object Navigation|[来源](https://arxiv.org/abs/2602.06459)|用户中心对象导航|
+|P221|C083|VLA-3D|[来源](https://arxiv.org/abs/2411.03540)|三维场景与语言定位|
+|P222|C084|Rethinking the Embodied Gap in Vision-and-Language Navigation|[来源](https://crystalsixone.github.io/vln_pe.github.io/)|导航仿真与现实差异|
+|P223|C086|REVE-CE|[来源](https://ieeexplore.ieee.org/document/9674225/)|连续环境视觉语言导航|
+|P224|C087|Help, Anna!|[来源](https://aclanthology.org/D19-1063/)|导航时主动请求协助|
+|P225|C088|ToolBench / ToolLLM|[来源](https://github.com/openbmb/toolbench)|真实API工具使用；与StableToolBench为相关扩展|
+|P226|C093|WebArena-Verified|[来源](https://servicenow.github.io/webarena-verified/)|WebArena验证版；不视为独立研究方向|
+|P227|C096|AgentRobustBench|[来源](https://github.com/WillChow66/AgentRobustBench)|工具与Agent鲁棒性|
+|P228|C100|PersONAL|[来源](https://arxiv.org/abs/2509.19843)|个性化交互与任务|
+|P229|C101|HSRI Dataset|[来源](https://arxiv.org/abs/2504.13898)|人机社会交互|
+|P230|C102|MuMA-ToM|[来源](https://arxiv.org/abs/2408.12574)|多主体意图推理|
+|P231|C103|SafePlan-Bench: A Framework for Benchmarking and Aligning Task-Planning Safety in LLM-Based Embodied Agents|[来源](https://arxiv.org/abs/2504.14650)|安全任务规划与约束|
+|P232|C104|SENTINEL: A Multi-Level Formal Framework for Safety Evaluation of LLM-based Embodied Agents|[来源](https://arxiv.org/abs/2510.12985)|语义、计划、轨迹分层安全验证|
+|P233|C105|EARBench: Towards Evaluating Physical Risk Awareness for Task Planning of Foundation Model-based Embodied AI Agents|[来源](https://arxiv.org/abs/2408.04449)|物理风险感知与规划|
+|P234|C106|AGENTSAFE: Benchmarking the Safety of Embodied Agents on Hazardous Instructions|[来源](https://arxiv.org/abs/2506.14697)|危险指令与安全行为|
+|P235|C107|SafeMind: Benchmarking and Mitigating Safety Risks in Embodied LLM Agents|[来源](https://arxiv.org/abs/2509.25885)|指令与环境风险|
+|P236|C108|HASARD: A Benchmark for Vision-Based Safe Reinforcement Learning in Embodied Agents|[来源](https://proceedings.iclr.cc/paper_files/paper/2025/hash/5ab848771ff8c9c47aac4128e2ef9f4e-Abstract-Conference.html)|安全强化学习视觉评价|
+|P237|C109|ResponsibleRobotBench|[来源](https://responsible-robot-benchmark.github.io/)|操作任务风险与安全规划|
+|P238|C110|Can AI Perceive Physical Danger and Intervene? (ASIMOV Benchmark v2)|[来源](https://asimov-benchmark.github.io/v2/)|物理危险感知与干预|
+|P239|C114|COIN: A Large-Scale Dataset for Comprehensive Instructional Video Analysis|[来源](https://coin-dataset.github.io/)|规程、任务、动作分段|
+|P240|C115|HowTo100M: Learning a Text-Video Embedding by Watching Hundred Million Narrated Video Clips|[来源](https://ieeexplore.ieee.org/abstract/document/9009806)|叙述式规程视频；非Agent独立评测|
+|P241|C119|X-LeBench: A Benchmark for Extremely Long Egocentric Video Understanding|[来源](https://aclanthology.org/2025.findings-emnlp.822/)|超长第一视角视频理解|
+|P242|C120|Dynamic prompt-based virtual assistant framework for BIM information search|[来源](https://doi.org/10.1016/j.autcon.2023.105067)|BIM-GPT/BIMS-GPT自然语言查询；预印本2304.09333|
+|P243|C123|Multi-agent large language model framework for code-compliant automated design of reinforced concrete structures|[来源](https://www.sciencedirect.com/science/article/pii/S0926580525003711)|结构设计、多Agent及规范验证|
+|P244|C124|EPlus-LLM: A large language model-based computing platform for automated building energy modeling|[来源](https://www.sciencedirect.com/science/article/abs/pii/S0306261924008146)|自然语言建筑能耗建模|
+|P245|C125|Automated detailing of exterior walls using NADIA: Natural-language-based architectural detailing through interaction with AI|[来源](https://www.sciencedirect.com/science/article/abs/pii/S1474034624001800)|BIM外墙构造细化与自然语言交互|
+|P246|新检索|ProSpace|[来源](https://github.com/shamanneo/prospace)|空间推理；出版状态待核|
+|P247|新检索|SpatiaLab|[来源](https://github.com/SpatiaLab-Reasoning/SpatiaLab)|空间推理|
+|P248|新检索|The Perception Test|[来源](https://proceedings.neurips.cc/paper_files/paper/2023/hash/8540fba4abdc7f9f7a7b1cc6cd60e409-Abstract.html)|视频感知与推理|
+|P249|新检索|SafeVLA-Bench|[来源](https://safevla.org/)|视觉语言动作模型安全|
+|P250|新检索|Capability-centric vision-language navigation survey|[来源](https://www.sciencedirect.com/science/article/pii/S2667295226000711)|导航能力分类与检索入口；正式题名待核|
+|P251|新检索|A GPT-Powered Assistant for Real-Time Interaction with Building Information Models|[来源](https://www.mdpi.com/2075-5309/14/8/2499)|实时BIM交互|
+|P252|新检索|Verification-driven closed-loop multi-agent large language model framework for code-compliant structural design|[来源](https://arxiv.org/abs/2608.07978)|闭环结构设计与验证|
+|P253|新检索|A Lightweight Multi-Agent Framework for Automated Concrete Barrier Design|[来源](https://arxiv.org/abs/2606.12040)|结构设计自动化与规范|
+
+C045 已核原始论文（[NeurIPS 2025](https://proceedings.neurips.cc/paper_files/paper/2025/hash/b80285c98ad292e378e31ae18d0fcc1b-Abstract-Datasets_and_Benchmarks_Track.html)），主体为驾驶空间场景，依照室内建筑范围暂排除。C049 与 Q-Spatial Bench 的版本关系尚待核对，不直接转入。搜索主题：剩余候选题名、具身安全与危险干预、规程视频与超长第一视角理解、BIM查询与构造设计、结构规范多Agent验证。仍发现新研究，故未达到停止标准。
