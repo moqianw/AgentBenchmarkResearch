@@ -129,3 +129,8 @@ P024、P030 为人员实验参考，P025–P027 为数据与感知评价参考�
 ## 候选逐项来源核查及建筑专项检索
 
 参见 [SourceScreening.md](SourceScreening.md)。实际发现尚有新文献，剩余候选须继续核查。暂定停止规则：所有预设关键词组合完成筛查，核心文献前后向引用追踪至少完成一轮，未核候选归零，且连续两次独立的关键词及引用补查不再发现符合纳入条件的新研究；目前尚未满足。
+
+
+## 候选专项核查补充
+
+2026-12-10：按未核候选题名继续检索，覆盖空间推理、导航、社会交互、工具、安全约束、规程视频和建筑设计。另检索 SENTINEL/EARBench/AGENTSAFE/SafeMind/HASARD、ASIMOV、COIN/HowTo100M/X-LeBench、Zheng/Fischer BIM-GPT、EPlus-LLM、NADIA、code-compliant structural design。新增来源与筛选依据见 SourceScreening.md。未满足停止标准。
