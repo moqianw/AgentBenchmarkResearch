@@ -21,7 +21,7 @@
 
 ## 原始来源及全文资格核查（当前）
 
-156条重点候选统一记录于 [Eligibility.md](Screening/Eligibility.md) 与 [Eligibility.csv](Screening/Eligibility.csv)。P1 57条已记录，P2 99条中44条已实际尝试核查，55条尚未访问。累计26条正文资格通过、52条摘要通过、9条官方资源通过、14条待解决、55条尚未核查。未完成全文精读、证据提取或最终整体纳入。
+156条重点候选均已尝试原始来源核查，统一记录于 [Eligibility.md](Screening/Eligibility.md) 与 [Eligibility.csv](Screening/Eligibility.csv)。累计28条正文资格通过、73条摘要通过、25条官方资源通过、30条待解决、0条未尝试。P1正文通过23/57，P2正文通过5/99。全文资格尚未完成，非最终纳入或复现。
 
 ## 筛选成果（当前阅读入口）
 
