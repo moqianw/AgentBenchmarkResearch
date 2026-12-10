@@ -139,3 +139,6 @@ P024、P030 为人员实验参考，P025–P027 为数据与感知评价参考�
 ## 剩余候选的精确查询
 
 2026-12-10：检索 AI2-THOR、NavRAG-CE、Seal-Tools、RoboFactory、EgoLife、WhatIsWhere、MSMU-Bench、Q-Spatial++、CEQuest、AgentBench-FC、Where Did I Leave My Keys、Jiang/Dong building energy benchmark。实际结果见 SourceScreening.md，未可靠核对的保留在 CandidateQueue.md。仍有新结果，停止标准未满足。
+
+
+2026-12-10 补查：WhatIsWhere、Q-Spatial++、NavRAG-CE、Jiang/Dong building energy benchmark，找到 Q-Spatial 官方数据划分、NavRAG 原始论文及新的建筑运行评测论文；仍有两条未核线索。当前搜索结果仍存在新增相关研究，不可宣布停止标准已满足。
