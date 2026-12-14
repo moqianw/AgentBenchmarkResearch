@@ -23,3 +23,7 @@
 ## 期刊分区二次筛选
 
 当前严格保留清单：[中科院大类一区、二区（16条）](JournalZone2/Included.md)。[筛选规则及完整判定](JournalZone2/README.md)。P1/P2资格表仍保留历史和正文通过状态。
+
+## 多标准质量筛选（当前）
+
+[QualityScreening/](QualityScreening/README.md)：当前保留87条，采用CAS/JCR及CCF标准并集，原JournalZone2为单一中科院口径历史对照。

@@ -43,3 +43,7 @@
 ## 期刊分区二次筛选（当前严格保留清单）
 
 从140条正文资格通过记录中，按2025年中科院大类一区/二区保守纳入16条（一区11、二区5）。[直接查看保留清单](ScreeningResults/JournalZone2/Included.md) · [筛选依据及逐项判定](ScreeningResults/JournalZone2/README.md)。会议与尚未核实期刊版的文献不纳入此次清单，原资格状态不变。
+
+## 多标准质量筛选（当前推荐阅读入口）
+
+在140条正文资格记录上采用CAS一区/二区、JCR Q1/Q2或CCF A/B正式会议并集；当前保留87条（P1 27，P2 60）。[保留清单](ScreeningResults/QualityScreening/Included.md) · [筛选依据及限制](ScreeningResults/QualityScreening/README.md)。原中科院严格清单保留用于对照。
