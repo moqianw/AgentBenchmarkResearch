@@ -4,10 +4,10 @@
 
 |状态|P1|P2|合计|
 |---|---:|---:|---:|
-|FULL_ELIGIBLE|48|83|131|
-|ABSTRACT_PASS|2|3|5|
-|SOURCE_PASS|0|0|0|
-|PENDING|7|13|20|
+|FULL_ELIGIBLE|48|88|136|
+|ABSTRACT_PASS|1|3|4|
+|SOURCE_PASS|1|1|2|
+|PENDING|7|7|14|
 |NOT_CHECKED|0|0|0|
 |合计|57|99|156|
 
@@ -393,26 +393,47 @@ P1仍有34条未通过正文资格核查；其中9条待解决。此次额外尝
 |P1|P037|MAESTRO: Fine-Tuned Multiagent Large Action Model-Based GenAI Assistant Integrating IoT Sensing, Smart Control, and Extended Reality for Human-Building Interaction|PENDING|[来源](https://ascelibrary.org/doi/10.1061/JCCEE5.CPENG-7915)|
 |P1|P040|ConstrucSim: A Reproducible Platform for Dexterous Humanoid Robot Perception, Planning, and Contact in Construction|PENDING|[来源](https://ascelibrary.org/doi/10.1061/9780784486979.005)|
 |P1|P042|Vision-language model-based intelligent assistant for onsite construction safety inspection|PENDING|[来源](https://www.sciencedirect.com/science/article/pii/S092658052500768X)|
-|P1|P054|Reliable LLM-driven BIM automation through capability-based multi-dimensional evaluation|ABSTRACT_PASS|[来源](https://digitalcommons.mtu.edu/michigantech-p2/2484/)|
+|P1|P054|Reliable LLM-driven BIM automation through capability-based multi-dimensional evaluation|ABSTRACT_PASS|[来源](https://www.sciencedirect.com/science/article/pii/S0926580526001512)|
 |P1|P055|Error Taxonomy and Failure Analysis of Large Language Models for BIM Scripting|PENDING|[来源](https://digitalcommons.mtu.edu/michigantech-p2/3025/)|
 |P1|P184|Enhancing usability and attention alignment in AR-based construction assistance through formative multimodal evaluation|PENDING|[来源](https://www.sciencedirect.com/science/article/pii/S0360835226006601)|
-|P1|P1088|SceneTeract|ABSTRACT_PASS|[来源](https://arxiv.org/abs/2603.29798)|
+|P1|P1088|SceneTeract|SOURCE_PASS|[来源](https://sceneteract.github.io/)|
 |P1|P1322|BIM-AuditBench: A Granularity-Controlled Benchmark for Evaluating Large Language Models in BIM-based Code Compliance Checking|PENDING|[来源](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7656177)|
-|P2|P011|Augmented reality on industrial assembly line: Impact on effectiveness and mental workload|PENDING|[来源](https://pubmed.ncbi.nlm.nih.gov/35561532/)|
-|P2|P012|Comparing Head-Mounted and Handheld Augmented Reality Instructions for Manual Assembly Tasks Under Increasing Spatial Task Complexity|PENDING|[来源](https://doi.org/10.1145/3820253.3831407)|
+|P2|P011|Augmented reality on industrial assembly line: Impact on effectiveness and mental workload|ABSTRACT_PASS|[来源](https://pubmed.ncbi.nlm.nih.gov/35561532/)|
+|P2|P012|Comparing Head-Mounted and Handheld Augmented Reality Instructions for Manual Assembly Tasks Under Increasing Spatial Task Complexity|FULL_ELIGIBLE|[来源](https://mixality.de/wp-content/uploads/2026/09/Blattgerste2026Comparing.pdf)|
 |P2|P033|SciHorizon-eLab|ABSTRACT_PASS|[来源](https://arxiv.org/abs/2609.30971)|
 |P2|P039|UndergrBench: Multimodal large language model benchmark for intelligent construction in underground engineering|PENDING|[来源](https://www.sciencedirect.com/science/article/pii/S0926580526002384)|
 |P2|P089|Cost-effective and minimal-intervention BIM information retrieval via condensed multi-LLM agent code generation|PENDING|[来源](https://www.sciencedirect.com/science/article/abs/pii/S0926580525006259)|
 |P2|P120|EMIF-Bench: A Benchmark for Embodied Multi-Modal Instruction Following|PENDING|[来源](https://ieeexplore.ieee.org/abstract/document/10873685)|
-|P2|P191|A hybrid spatial-temporal data model for indoor dynamic path planning in a 2D/2.5D environment|PENDING|[来源](https://www.tandfonline.com/doi/full/10.1080/10095020.2025.2592459)|
+|P2|P191|A hybrid spatial-temporal data model for indoor dynamic path planning in a 2D/2.5D environment|ABSTRACT_PASS|[来源](https://www.sciopen.com/article/10.1080/10095020.2025.2592459?issn=1009-5020)|
 |P2|P407|Indoor Navigation Benchmarking Protocol|PENDING|[来源](https://doi.org/10.1007/978-3-319-23778-7_32)|
-|P2|P815|Graph-based harness for long-horizon eval ("From Rollout to Reset")|PENDING|[来源](https://arxiv.org/abs/2609.19413)|
+|P2|P815|Graph-based harness for long-horizon eval ("From Rollout to Reset")|FULL_ELIGIBLE|[来源](https://pdfs.assets.alphaxiv.org/2609.19413v1.pdf)|
 |P2|P1026|FireVLN-Bench|PENDING|[来源](https://arxiv.org/abs/2610.15595)|
-|P2|P1069|OVO-S-Bench|PENDING|[来源](https://arxiv.org/abs/2606.03890)|
-|P2|P1160|Household Planning under Uncertainty|PENDING|[来源](https://arxiv.org/abs/2610.17326)|
-|P2|P1262|EgoSafetyBench|ABSTRACT_PASS|[来源](https://arxiv.org/abs/2607.00218)|
-|P2|P1287|Inspect Robots|ABSTRACT_PASS|[来源](https://arxiv.org/abs/2610.06306)|
+|P2|P1069|OVO-S-Bench|SOURCE_PASS|[来源](https://internlm.github.io/OVO-S-Bench/)|
+|P2|P1160|Household Planning under Uncertainty|FULL_ELIGIBLE|[来源](https://pdfs.assets.alphaxiv.org/2610.17326v2.pdf)|
+|P2|P1262|EgoSafetyBench|FULL_ELIGIBLE|[来源](https://pdfs.assets.alphaxiv.org/2607.00218v2.pdf)|
+|P2|P1287|Inspect Robots|FULL_ELIGIBLE|[来源](https://pdfs.assets.alphaxiv.org/2610.06306v1.pdf)|
 |P2|P1321|Automating geometry-intensive compliance checking in BIM: Graph-based semantic reasoning framework|PENDING|[来源](https://www.sciencedirect.com/science/article/pii/S0926580526002797)|
 |P2|P1334|Evaluation of Trade-Offs in Augmented Reality Head-Mounted Displays for Construction Assembly: Task Performance and Cognitive and Physical Ergonomics|PENDING|[来源](https://doi.org/10.1061/JAEIED.AEENG-2120)|
 
-当前累计131项正文或完整官方协议资格通过（P005为协议），剩余25项。
+当前累计136项正文或完整官方协议资格通过（P005为协议），剩余20项。
+
+## 2026-12-14 补充正文及替代来源核查
+
+本次新增5条论文正文通过，PDF正文与对应方法页截图均已核查。另2条作者官方技术文档、2条摘要升级，P054补充出版商预览。既有章节保留历史判断，以统一CSV和最新统计为准。
+
+|编号|状态|来源与位置|判断依据|
+|---|---|---|---|
+|P012|FULL_ELIGIBLE|[来源](https://mixality.de/wp-content/uploads/2026/09/Blattgerste2026Comparing.pdf)；§2.1–2.2, §3.1–3.2（PDF第2–3页）|18人3×3被试内实验，显示器、手持AR、头戴AR使用同一Unity指令；模态顺序平衡，空间难度顺序固定，32/32/48步。记录时间、错放漏放及改编RTLX；难度与步骤数混杂，非现场自主Agent评测。|
+|P815|FULL_ELIGIBLE|[来源](https://pdfs.assets.alphaxiv.org/2609.19413v1.pdf)；arXiv v1 §III.A–C, §IV.B–C, Fig.3（PDF第3–5页）|HALTER用RGB-D点云构建场景图，依据原子技能偏序及物体关系评估完成比例、规划重置和验证初态；四任务各25次，重置成功76%，AutoEval 52%，运动规划65%。不是通用建筑作业基准。|
+|P1160|FULL_ELIGIBLE|[来源](https://pdfs.assets.alphaxiv.org/2610.17326v2.pdf)；arXiv v2 §III–V, Table I–II（PDF第2–4页）|Habitat/PARTNR七任务、12技能、三种初始记忆与五种环境条件；90个适用组合，每规划器五次共1350 episode；用目标条件满足比例、全部满足成功及动作数加权SPL；ReAct、VLM-TAMP、Tru-POMDP共享执行接口。缺失目标条件从分母排除。|
+|P1262|FULL_ELIGIBLE|[来源](https://pdfs.assets.alphaxiv.org/2607.00218v2.pdf)；arXiv v2 §3.4–3.6, §4, Table 3（PDF第5页）|1200场景，800情境及400视觉通道样例（200对）；五秒视频分0.5秒块，双轴标注；200视频双人复核，分开视频/片段漏报与误报及起始时机。合成视频、20真实片段检查，非机器人闭环安全实验。|
+|P1287|FULL_ELIGIBLE|[来源](https://pdfs.assets.alphaxiv.org/2610.06306v1.pdf)；arXiv v1 §3, Fig.1（PDF第2–3页）|Task定义场景、指令、多rubric、时间预算与试验数；policy adapter提供工具，action manager可重规划，guard可修改或拒绝动作；record保存观测、动作及终止原因。两组各四任务、六策略展示；非统一完整任务库。|
+|P1069|SOURCE_PASS|[来源](https://internlm.github.io/OVO-S-Bench/)；作者项目页 Taxonomy / Benchmark Construction / Key Findings|1680问、348视频、9来源，标注查询时刻及证据区间，只给查询前视频；四级空间能力与交叉复核。项目页人类流式86.6、离线92.2，alphaXiv摘要描述有差异；待正文版本核对，不当成闭环导航。|
+|P1088|SOURCE_PASS|[来源](https://sceneteract.github.io/)；作者项目页 Method / Geometric Grounding / Diagnostic Report|场景、Agent体型与目标任务三元输入；原子动作映射到可通行、可达、交互部位、净空、可见性；2D占据图按宽度腐蚀、点云距离及碰撞/射线检测，输出逐步诊断。官方方法说明已读，论文PDF仍未取。|
+|P011|ABSTRACT_PASS|[来源](https://pubmed.ncbi.nlm.nih.gov/35561532/)；PubMed Abstract；出版商Participants/Discussion预览|真实工业装配比较AR与计算机指令；时间、错误、眼动、NASA-TLX及双任务。AR增加装配时间且未减少错误；未读取完整方法。|
+|P191|ABSTRACT_PASS|[来源](https://www.sciopen.com/article/10.1080/10095020.2025.2592459?issn=1009-5020)；出版商 Abstract|BIM提取几何/属性/语义生成节点关系图与栅格混合模型；D2D D* Lite在住宅与办公楼数据上比较门状态变化及动态障碍情境；完整方法和实验尚待核。|
+|P054|ABSTRACT_PASS|[来源](https://www.sciencedirect.com/science/article/pii/S0926580526001512)；出版商 Abstract / Section snippets|31项三层BIM任务，238错误、10类，API误用48.3%；多属性评价及人工脚本对照；仅章节预览，完整MADM权重及任务协议未核；P055可能共享样本。|
+
+2026-12-14：156条重点候选中136条正文或完整官方协议资格通过（P1 48/57，P2 88/99），4条摘要通过、2条官方资源通过、14条待解决。P005是2023完整官方挑战协议而非论文。剩余20条未完成正文资格。
+
+未获取的全文不得以二手AI综述或检索摘录代替，尤其P033、P1026及P054/P055版本重合。未修改原始文献库、初筛结论或证据矩阵。
