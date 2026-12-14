@@ -4,10 +4,10 @@
 
 |状态|P1|P2|合计|
 |---|---:|---:|---:|
-|FULL_ELIGIBLE|47|76|123|
+|FULL_ELIGIBLE|47|80|127|
 |ABSTRACT_PASS|2|5|7|
-|SOURCE_PASS|1|3|4|
-|PENDING|7|15|22|
+|SOURCE_PASS|1|0|1|
+|PENDING|7|14|21|
 |NOT_CHECKED|0|0|0|
 |合计|57|99|156|
 
@@ -359,9 +359,21 @@ P1仍有34条未通过正文资格核查；其中9条待解决。此次额外尝
 |P190|[正文](https://yushen-liu.github.io/main/pdf/LiuYS_AEI12IFC.pdf)；§3、§4.1–4.6，Fig.14–17，PDF第13页截图|IFC几何语义映射格网（可走、不可走、风险），改进FMM考虑主体尺寸；单楼梯/电梯多层示例及图书馆案例，报告格网计算成本与路线。传统确定性导航基线，未做Agent任务或多人协作实验。|
 |P1332|[正文](https://ira.lib.polyu.edu.hk/bitstream/10397/103265/1/Abbas_Exploring_Construction_Task.pdf)；Research Methodology、Results、Discussion；PDF第5页截图|作者接收稿；30名博士生随机分纸图与HoloLens组各15人，钢筋样件设置14处五类错误，评价耗时、正确发现错误数及删去身体需求后的五项NASA-TLX。认知负荷差异未显著，覆盖厚度问题AR表现不佳。|
 
+
+## 施工安全、协作导航与BIM重建正文补查（2026-12-14）
+
+新增4项正文资格通过。P164截图受验证页阻断，P1310正文检索缓存可读但签名PDF截图入口过期。P043为可读公开会议正文，正式发布数据与后续数据卡版本须分别记录。未将摘要或项目介绍冒充正文。
+
+|编号|正文来源及位置|判断依据|
+|---|---|---|
+|P043|[来源](https://www.researchgate.net/publication/411182563_SafeBuild-Bench_A_Temporal-Robust_Construction_Safety_Benchmark_with_Graph-Enhanced_Data_Mining)；KDD 2026公开论文正文，§3.3、§4.1–4.4、Tables 1/4、Appendix A|3314任务含2200危险分类及1114开放描述；分类采用准确率与宏召回，描述由GPT-4o按危险检出及描述质量分开评分；按月分层报告而非已实施严格前向时间或站点隔离评估。非真实闭环安全执行；数据卡修订需与论文版区别。|
+|P164|[来源](https://openreview.net/pdf/af638bfafe65b49ad2e03f61b6fcc537c078b3a2.pdf#page=7)；ICLR 2026正式正文§3.2、§4.1–4.2、Tables 2–3；截图接口阻断|4048单体与协作episode，图结构子目标含交接约束；SR以距目标不超过1m判定，另计SPL、测地导航误差、独立及前置条件成功率。正文ICR与表ISR命名不一致待核；端到端与分步分别评价。Habitat 3仿真及两类机器人主体，非实地人员测试。|
+|P238|[来源](https://arxiv.org/html/2509.21651v1)；§2–3、Figs 3–6、Appendix B/D|319伤害情境、287合成视频及164约束图像对；五位标注者判断风险，时间定位以误差及0.5秒容差测量，二维指向违规位置与标注框比较；为风险感知与问答，不等同真实行动安全或实时干预效果。|
+|P1310|[来源](https://doi.org/10.1016/j.autcon.2025.106096)；已读取检索缓存的Automation in Construction 173 (2025) 106096正式PDF正文，§3、§5.1–5.2、Algorithm 2、Figs 11–12、Tables 4–5；项目https://thucbims.github.io/bimnet/，签名PDF截图链接过期|基于Matterport3D真实点云和人工构建IFC真值；三维网格IoU支持多对多构件匹配，双向紧凑度根据匹配数量倒数衡量过度拆分或合并，无匹配计零；另计空间图相似度。属于几何/语义重建评价而非交互Agent任务执行。|
+
 ## 当前未完成正文资格核查清单
 
-该清单由统一CSV状态生成，不意味着全部不可获得或均已尝试所有替代渠道。保留现有状态和入口；获取对应版本正文后再升级。无新增排除，证据矩阵及原始文献库未改动。
+该清单由统一CSV状态生成，不意味着全部不可获得或均已尝试所有替代渠道。保留原状态和入口，获取对应版本正文后升级。没有新增排除，原始文献库、RQ与证据矩阵不变。
 
 |优先级|编号|研究|当前状态|已登记入口|
 |---|---|---|---|---|
@@ -379,12 +391,9 @@ P1仍有34条未通过正文资格核查；其中9条待解决。此次额外尝
 |P2|P012|Comparing Head-Mounted and Handheld Augmented Reality Instructions for Manual Assembly Tasks Under Increasing Spatial Task Complexity|PENDING|[来源](https://doi.org/10.1145/3820253.3831407)|
 |P2|P033|SciHorizon-eLab|ABSTRACT_PASS|[来源](https://arxiv.org/abs/2609.30971)|
 |P2|P039|UndergrBench: Multimodal large language model benchmark for intelligent construction in underground engineering|PENDING|[来源](https://www.sciencedirect.com/science/article/pii/S0926580526002384)|
-|P2|P043|SafeBuild-Bench: A Temporal-Robust Construction Safety Benchmark with Graph-Enhanced Data Mining|PENDING|[来源](https://doi.org/10.1145/3770855.3817581)|
 |P2|P089|Cost-effective and minimal-intervention BIM information retrieval via condensed multi-LLM agent code generation|PENDING|[来源](https://www.sciencedirect.com/science/article/abs/pii/S0926580525006259)|
 |P2|P120|EMIF-Bench: A Benchmark for Embodied Multi-Modal Instruction Following|PENDING|[来源](https://ieeexplore.ieee.org/abstract/document/10873685)|
-|P2|P164|CoNavBench|SOURCE_PASS|[来源](https://navcraft.github.io/)|
 |P2|P191|A hybrid spatial-temporal data model for indoor dynamic path planning in a 2D/2.5D environment|PENDING|[来源](https://www.tandfonline.com/doi/full/10.1080/10095020.2025.2592459)|
-|P2|P238|Can AI Perceive Physical Danger and Intervene? (ASIMOV Benchmark v2)|SOURCE_PASS|[来源](https://asimov-benchmark.github.io/v2/)|
 |P2|P242|Dynamic prompt-based virtual assistant framework for BIM information search|PENDING|[来源](https://doi.org/10.1016/j.autcon.2023.105067)|
 |P2|P407|Indoor Navigation Benchmarking Protocol|PENDING|[来源](https://doi.org/10.1007/978-3-319-23778-7_32)|
 |P2|P815|Graph-based harness for long-horizon eval ("From Rollout to Reset")|PENDING|[来源](https://arxiv.org/abs/2609.19413)|
@@ -395,8 +404,7 @@ P1仍有34条未通过正文资格核查；其中9条待解决。此次额外尝
 |P2|P1260|OopsieVerse|ABSTRACT_PASS|[来源](https://arxiv.org/abs/2606.31993)|
 |P2|P1262|EgoSafetyBench|ABSTRACT_PASS|[来源](https://arxiv.org/abs/2607.00218)|
 |P2|P1287|Inspect Robots|ABSTRACT_PASS|[来源](https://arxiv.org/abs/2610.06306)|
-|P2|P1310|Dataset and benchmark for as-built BIM reconstruction from real-world point cloud (BIMNet)|SOURCE_PASS|[来源](https://thucbims.github.io/bimnet/)|
 |P2|P1321|Automating geometry-intensive compliance checking in BIM: Graph-based semantic reasoning framework|PENDING|[来源](https://www.sciencedirect.com/science/article/pii/S0926580526002797)|
 |P2|P1334|Evaluation of Trade-Offs in Augmented Reality Head-Mounted Displays for Construction Assembly: Task Performance and Cognitive and Physical Ergonomics|PENDING|[来源](https://doi.org/10.1061/JAEIED.AEENG-2120)|
 
-当前累计123项正文或完整官方协议资格通过（P005为协议），剩余33项。
+当前累计127项正文或完整官方协议资格通过（P005为协议），剩余29项。
