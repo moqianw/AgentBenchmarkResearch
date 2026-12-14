@@ -108,4 +108,4 @@ P029的四个生产BIM轨道并非所有模型全覆盖，且每任务只跑一�
 
 ## 当前状态
 
-旧表保留历史判断；以更新后的 [EligibilityP1.csv](EligibilityP1.csv) 和 [统一资格筛选](Eligibility.md) 为准。P1当前：{"FULL_ELIGIBLE":48,"PENDING":7,"ABSTRACT_PASS":1,"SOURCE_PASS":1}。
+旧表保留历史判断；以更新后的 [EligibilityP1.csv](EligibilityP1.csv) 和 [统一资格筛选](Eligibility.md) 为准。P1当前：{"FULL_ELIGIBLE":49,"ABSTRACT_PASS":6,"PENDING":2}。

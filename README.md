@@ -10,11 +10,11 @@
 
 |清单|数量|入口|
 |---|---:|---|
-|P1 正文/完整协议资格通过|48/57|[P1](ScreeningResults/P1.md) · [CSV](ScreeningResults/P1.csv)|
-|P2 正文/完整协议资格通过|88/99|[P2](ScreeningResults/P2.md) · [CSV](ScreeningResults/P2.csv)|
-|尚未完成正文资格|20|[待核清单](ScreeningResults/Pending.md) · [CSV](ScreeningResults/Pending.csv)|
+|P1 正文/完整协议资格通过|49/57|[P1](ScreeningResults/P1.md) · [CSV](ScreeningResults/P1.csv)|
+|P2 正文/完整协议资格通过|91/99|[P2](ScreeningResults/P2.md) · [CSV](ScreeningResults/P2.csv)|
+|尚未完成正文资格|16|[待核清单](ScreeningResults/Pending.md) · [CSV](ScreeningResults/Pending.csv)|
 
-共136/156条（87.18%）资格通过，含P005官方挑战协议；另4条摘要通过、2条官方资料通过、14条待解决。资格通过不等同最终纳入或精读。
+共140/156条（89.74%）资格通过，含P005官方挑战协议；另9条摘要通过、3条官方资料通过、4条待解决。资格通过不等同最终纳入或精读。
 
 ## 目录
 
