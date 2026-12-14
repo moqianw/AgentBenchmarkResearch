@@ -39,3 +39,7 @@
 |重点候选（CORE子集）|156|
 
 剩余341条CORE不在当前重点队列中，其他初筛记录亦全部保留。权威状态源：[Eligibility.csv](Screening/Eligibility.csv)，后续更新须同步维护独立结果快照。
+
+## 期刊分区二次筛选（当前严格保留清单）
+
+从140条正文资格通过记录中，按2025年中科院大类一区/二区保守纳入16条（一区11、二区5）。[直接查看保留清单](ScreeningResults/JournalZone2/Included.md) · [筛选依据及逐项判定](ScreeningResults/JournalZone2/README.md)。会议与尚未核实期刊版的文献不纳入此次清单，原资格状态不变。

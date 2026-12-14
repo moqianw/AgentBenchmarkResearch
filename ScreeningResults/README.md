@@ -19,3 +19,7 @@
 140条包括P005完整官方挑战协议（非论文）。FULL_ELIGIBLE仅表示可进入证据提取，不等于最终纳入或复现。待核16条不混入通过清单，不因访问失败而排除。
 
 权威状态源为 [Eligibility.csv](../Screening/Eligibility.csv)，优先级来自 [PriorityReading.csv](../Screening/PriorityReading.csv)。本目录为派生快照，后续状态更新须同步生成三组Markdown与CSV，确保互斥且合计156条。全库初筛、CORE候选及核查历史保留在 [Screening](../Screening/README.md)，原始文献库见 [Literature](../Literature/README.md)。
+
+## 期刊分区二次筛选
+
+当前严格保留清单：[中科院大类一区、二区（16条）](JournalZone2/Included.md)。[筛选规则及完整判定](JournalZone2/README.md)。P1/P2资格表仍保留历史和正文通过状态。
