@@ -22,8 +22,8 @@ P010 同样具备 Benchmark 设计，纳入工程任务参考，但非现场物�
 P024、P030 为人员实验参考，P025–P027 为数据与感知评价参考；不计作完整 Agent Benchmark。实际检索主题：long horizon embodied benchmark、BIM construction inspection AR user study、multi floor capability conditioned navigation、stateful tool use benchmark、egocentric human activity dataset、BIM editing benchmark、indoor RGB-D dataset。公开搜索未提供完整筛查计数；未穷尽引文链。
 检索关联：P032 使用 P027 Matterport3D；P028 正文 Introduction 引用 P031 的 2025 workshop 版本；P029 Related Work 讨论 P009 BIM-Edit 及其他 BIM 评价。P033 通过可重复实验与 Agent 评价检索发现。仅完成上述局部关联，未完成所有论文的前向/后向引用追踪。
 当次检索为研究空白验证与候选扩展。P034 核查正文，P041 核查出版商摘要，其余主要来自出版商摘要/检索结果，不计为全文精读；部分出版商全文访问失败。实际检索主题：real world construction site embodied agent BIM AR navigation inspection；construction robot BIM navigation inspection；underground construction MLLM benchmark；AR AI task guidance worker。详见 LiteratureAnalysis.md。
-新增 53 项来源可追溯的候选/初步纳入研究。此次仅做题名、摘要、项目或出版记录筛选，未完成全文质量审查。年份不明确或版本重合者已标注；不同版本独立记录但不等同不同 Benchmark。完整分类、用途和检索式见 [Search/KeywordSearch.md](Search/KeywordSearch.md)。
-另见 [Search/CandidateQueue.md](Search/CandidateQueue.md)：经综述及索引发现、待逐篇核实的候选条目，不计入 P 文献数量。
+新增 53 项来源可追溯的候选/初步纳入研究。此次仅做题名、摘要、项目或出版记录筛选，未完成全文质量审查。年份不明确或版本重合者已标注；不同版本独立记录但不等同不同 Benchmark。完整分类、用途和检索式见 [Search/KeywordSearch.md](KeywordSearch.md)。
+另见 [Search/CandidateQueue.md](CandidateQueue.md)：经综述及索引发现、待逐篇核实的候选条目，不计入 P 文献数量。
 
 ## 分方向检索关键词、初筛用途与补充查询
 

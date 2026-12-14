@@ -1,6 +1,6 @@
 # 101 项调研问题：初步归纳回答
 
-2026-12-10。基于 P001–P033 的既有文献分析；来源链接见 [LiteratureIndex.md](LiteratureIndex.md)，证据定位见 [EvidenceMatrix.md](EvidenceMatrix.md)。每条均为初步归纳，不代表全文、源码、数据或实验均已核实；带有“建议”“待核查”的内容不是已发表结论。尤其 RQ10 不作穷尽性断言。
+2026-12-10。基于 P001–P033 的既有文献分析；来源链接见 [LiteratureIndex.md](../Literature/LiteratureIndex.md)，证据定位见 [EvidenceMatrix.md](EvidenceMatrix.md)。每条均为初步归纳，不代表全文、源码、数据或实验均已核实；带有“建议”“待核查”的内容不是已发表结论。尤其 RQ10 不作穷尽性断言。
 
 ## 1. 研究现状与目标
 

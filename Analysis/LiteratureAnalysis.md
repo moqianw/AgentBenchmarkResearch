@@ -1,6 +1,6 @@
 # 文献内容分析
 
-更新：2026-12-10。按主研究方向归档 P001–P044 的既有分析，保留原始来源、事实、迁移建议和未验证边界。主索引其余记录仍处于来源初筛，不将摘要筛选当作全文精读。编号参照 [LiteratureIndex.md](LiteratureIndex.md)，评价器实现参照 [Implementation/Habitat-SPL.md](Implementation/Habitat-SPL.md)。
+更新：2026-12-10。按主研究方向归档 P001–P044 的既有分析，保留原始来源、事实、迁移建议和未验证边界。主索引其余记录仍处于来源初筛，不将摘要筛选当作全文精读。编号参照 [LiteratureIndex.md](../Literature/LiteratureIndex.md)，评价器实现参照 [Implementation/Habitat-SPL.md](../Implementation/Habitat-SPL.md)。
 
 ## D01 综合具身智能
 
