@@ -21,7 +21,7 @@
 
 ## 原始来源及全文资格核查（当前）
 
-2026-12-14：156条重点候选中91条正文资格通过（P1 39/57，P2 52/99），23条摘要通过、13条官方资源通过、29条待解决。剩余65条未完成正文资格。见 [Eligibility.md](Screening/Eligibility.md)、[Eligibility.csv](Screening/Eligibility.csv)。不等同完整精读或最终纳入。
+2026-12-14：156条重点候选中99条正文资格通过（P1 39/57，P2 60/99），19条摘要通过、10条官方资源通过、28条待解决。剩余57条未完成正文资格。见 [Eligibility.md](Screening/Eligibility.md)、[Eligibility.csv](Screening/Eligibility.csv)。不等同完整精读或最终纳入。
 
 ## 筛选成果（当前阅读入口）
 
