@@ -47,3 +47,7 @@
 ## 多标准质量筛选（当前推荐阅读入口）
 
 在140条正文资格记录上采用CAS一区/二区、JCR Q1/Q2或CCF A/B正式会议并集；当前保留87条（P1 27，P2 60）。[保留清单](ScreeningResults/QualityScreening/Included.md) · [筛选依据及限制](ScreeningResults/QualityScreening/README.md)。原中科院严格清单保留用于对照。
+
+## 研究价值筛选（当前阅读入口）
+
+从87条多标准质量通过记录中按项目研究价值筛选：核心必读30篇、按需选读30篇、暂缓27篇。[阅读筛选及第一批顺序](ScreeningResults/ReadingSelection/README.md) · [必读清单](ScreeningResults/ReadingSelection/MustRead.md)。原质量筛选和资格结果保留。

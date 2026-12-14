@@ -27,3 +27,7 @@
 ## 多标准质量筛选（当前）
 
 [QualityScreening/](QualityScreening/README.md)：当前保留87条，采用CAS/JCR及CCF标准并集，原JournalZone2为单一中科院口径历史对照。
+
+## 研究价值与阅读优先级（当前）
+
+[ReadingSelection](ReadingSelection/README.md)：87篇逐条阅读判定，必读30、选读30、暂缓27，含阅读理由、关键正文位置和第一批阅读顺序。
