@@ -4,10 +4,10 @@
 
 |状态|P1|P2|合计|
 |---|---:|---:|---:|
-|FULL_ELIGIBLE|39|52|91|
-|ABSTRACT_PASS|5|18|23|
-|SOURCE_PASS|4|9|13|
-|PENDING|9|20|29|
+|FULL_ELIGIBLE|39|60|99|
+|ABSTRACT_PASS|5|14|19|
+|SOURCE_PASS|4|6|10|
+|PENDING|9|19|28|
 |NOT_CHECKED|0|0|0|
 |合计|57|99|156|
 
@@ -285,3 +285,20 @@ P1仍有34条未通过正文资格核查；其中9条待解决。此次额外尝
 |P172|[正文](https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136960478.pdf)；§6.1–6.2，Table 2，PDF第10页截图|视频80/20划分、425/106 QA，步骤候选检索R@1/3、MR、MRR；部分未见设备类型，离线问答不等于真人干预实验。|
 
 当前累计91项正文资格通过，剩余65项。无新增排除。
+
+## ECCV、ICCV、ICLR及RA-L会议期刊正文补查（2026-12-14）
+
+新增8项正文资格通过。P073取得正式论文文本，但截图接口失败，后续应核对原PDF表格。P003官方PDF及CVPR PDF、P059 HTML及CVPR PDF、P013 arXiv v1/v2仍未取得足够正文。
+
+|编号|正文来源及位置|判断依据|
+|---|---|---|
+|P061|[正文](https://openreview.net/references/pdf?id=G23_TnrVBI)；§2, §4.1–4.3, Tables 1–3，PDF第6页截图|TextWorld与ALFRED共享PDDL状态；六类任务、3553训练/140已见/134未见，文字训练与实体仿真执行分测；Oracle检测与导航用于隔离低层误差。|
+|P073|[正文](https://openaccess.thecvf.com/content/ICCV2023/papers/Zhang_Multi3DRefer_Grounding_Text_Description_to_Multiple_3D_Objects_ICCV_2023_paper.pdf#page=7)；Evaluation metrics；Tables 9–12（正文已读，截图接口失败）|零/单/多目标及同类干扰项五种情形，按3D IoU .25/.5计算F1及总体微平均；GT框与预测框分测；不是自主导航。|
+|P078|[正文](https://daveredrum.github.io/ScanRefer/davezchen_eccv2020_scanrefer.pdf)；§6, Table 4, PDF第10页截图|语言指代单目标3D框，Acc@IoU .25/.5；区分同类唯一与多个实例，GT框与检测候选上限分别比较；五个采样种子平均。|
+|P081|[正文](https://openaccess.thecvf.com/content_CVPR_2020/papers/Qi_REVERIE_Remote_Embodied_Visual_Referring_Expression_in_Real_Indoor_Environments_CVPR_2020_paper.pdf#page=3)；§3.1–3.4，PDF第4页截图|从起点不可见目标导航至观察位置，单次提交目标框；正确候选或IoU≥.5且在3m内记RGS，另评导航SR、OSR、SPL及路程。|
+|P084|[正文](https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123730103.pdf)；§5, Tables 2–3, PDF第10页截图|连续空间以低层动作取代离散全景节点；评TL、NE、OS、SR、SPL和nDTW；已见/未见，随机、手工及视觉/深度/指令消融。|
+|P148|[正文](https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123460409.pdf)；§5, Tables 2–3, PDF第11页截图|在ScanNet官方划分上逐语句判断目标实例是否正确，报告总体、难度及视点依赖准确率；人工指代与模板数据分开，非主动探索。|
+|P170|[正文](https://3dvar.com/Puig2020Watch.pdf)；§5.1–6, Figs 5–8, PDF第7页截图|观察单次示范推断目标，再与人类或仿真人在未见场景协作；目标谓词全满足或250步停止，评SR、相对单人效率与累计奖励，另有真人虚拟协作30项任务。|
+|P171|[正文](https://xfgao.github.io/paper/RAL2022_DialFRED.pdf)；§V-A–C, Tables I–III, PDF第6页截图|ALFRED扩展53K人工问答，任务全目标满足得SR，专家动作长度加权PWSR，并统计询问数；比较无问答、开始询问、中途询问及Oracle扰动。|
+
+当前累计99项正文资格通过，剩余57项。无新增排除。
