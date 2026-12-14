@@ -4,10 +4,10 @@
 
 |状态|P1|P2|合计|
 |---|---:|---:|---:|
-|FULL_ELIGIBLE|40|65|105|
-|ABSTRACT_PASS|5|11|16|
-|SOURCE_PASS|3|4|7|
-|PENDING|9|19|28|
+|FULL_ELIGIBLE|43|69|112|
+|ABSTRACT_PASS|3|8|11|
+|SOURCE_PASS|2|4|6|
+|PENDING|9|18|27|
 |NOT_CHECKED|0|0|0|
 |合计|57|99|156|
 
@@ -317,3 +317,70 @@ P1仍有34条未通过正文资格核查；其中9条待解决。此次额外尝
 |P199|[正文](https://proceedings.iclr.cc/paper_files/paper/2024/file/13b28ea4105bf409ab6b8ac8184af812-Paper-Conference.pdf)；§3.2–3.6、Table 1；PDF第8页截图|120房间及最多20对象重排，含遮挡、封闭容器及交换情形。SNS为成功指示×对象数/步数，ENR为初始不可见对象数/搜索尝试数，ATC为成功任务行走距离；未定义指标单列NC，依赖理想运动和操作模块。|
 
 当前累计105项正文资格通过，剩余51项。无新增排除。
+
+## 作者仓储及正式论文缓存补查（2026-12-14）
+
+新增7项正文资格通过。P262取得原始OpenReview稿正文但截图验证页阻断；P210采用v1且与正式版数量区分。P054与P055机构库仍仅摘要，P128、P033、P1069、P1109、P1088、P114、P1310、P191另尝试入口未取得足够正文。P005是挑战协议记录而非单一论文，后续应按指定赛道/年份确认官方完整评价文档，不能以相关论文替代。
+
+|编号|正文来源及位置|判断依据|
+|---|---|---|
+|P003|[正文](https://openaccess.thecvf.com/content/CVPR2024/papers/Majumdar_OpenEQA_Embodied_Question_Answering_in_the_Era_of_Foundation_Models_CVPR_2024_paper.pdf#page=5)；§2.4–2.5、§3，Eq.1–2；PDF第5页截图|EM-EQA使用历史观测，A-EQA由Agent主动获取观测；LLM-Match将1–5评分归一，效率按参考步数与实际步数比加权；参考探索路径只保证信息足够而非最短路径，公式与正文关于上限的陈述不一致，保留待核。对照无视觉、描述、场景图和多帧输入。|
+|P059|[正文](https://openaccess.thecvf.com/content/CVPR2022/papers/Azuma_ScanQA_3D_Question_Answering_for_Spatial_Scene_Understanding_CVPR_2022_paper.pdf#page=1)；§3.3、§5.1–5.3、Tables 3–5；PDF第6页截图|以点云和问题输出自由文本及相关3D框，区分有/无对象标注测试集；精确匹配与BLEU、ROUGE-L、METEOR、CIDEr、SPICE联合评价，定位另评IoU。随机视图与Oracle视图比较；非实时闭环导航。|
+|P087|[正文](https://hcistudio.org/publication/funk2015gatm/funk2015gatm.pdf#page=2)；General Assembly Task Model、A Uniform Experiment Design、Evaluation；PDF第3页截图|12人纸质指导基线，积木及螺母垫片装配任务，4/8/16/32步。分别计找零件、拾取、找装配位置、装配耗时及错误、NASA-TLX，按步骤归一；建议平衡拉丁方。不是AR相对纸质的实证比较结果。|
+|P210|[正文](https://arxiv.org/html/2409.09788v1)；§3.2–3.3、Tables 2–3、Appendix B|以数值估计和真值最大比值设1.25、2两阈值；包含ScanNet及实际测量的101张新图。v1共271问而EMNLP版本241问，未混用；该阈值不等于工程尺寸容差。|
+|P262|[正文](https://openreview.net/pdf/99d7c944a084f06872e2481bee27500b9e67db20.pdf#page=6)；§3.1–3.2、§4.1–4.3；正文可读，截图受验证页阻断|观察到目标推断以近似/差异干扰项四选一，以及开放目标生成的三级相关性裁判分别评价；人类标注子集有严格一致性及模态限制，不与完整数据无条件直接比较；OpenReview稿数据量与正式会议摘要不同，按版本记录。|
+|P1213|[正文](https://www.merl.com/publications/docs/TR2026-081.pdf#page=3)；§4.1–4.7、Tables 1–5；PDF第6页截图|LLawCo论文中PARTNR-Dialog在PARTNR上增加Talk和事件缓冲；2000训练/1000验证episode，评价条件完成比例、整体成功、仿真步数、重规划轮数及对话轮次，比较无通信与多类通信基线；P1235是另一工作，不合并。|
+|P1331|[正文](https://hci.cs.umanitoba.ca/assets/publication_files/rea_2024_augmentedreality.pdf#page=5)；§3.1–3.5、§4.7、Tables 1–4；PDF第6页截图|18人被试内、拉丁方平衡纸图/AR叠加/AR并排；检验缺失、多余、替换缺陷，记录漏检误报、查准查全、耗时、NASA-TLX、SART和外部信号监测。实验受控，参与者为学生；情境意识未显著差异不能证明安全等效。|
+
+## 当前未完成正文资格核查清单
+
+该清单由统一CSV状态生成，不意味着全部不可获得或均已尝试所有替代渠道。保留现有状态和入口；获取对应版本正文后再升级。无新增排除，证据矩阵及原始文献库未改动。
+
+|优先级|编号|研究|当前状态|已登记入口|
+|---|---|---|---|---|
+|P1|P005|Habitat Navigation Challenge 2023|SOURCE_PASS|[来源](https://github.com/facebookresearch/habitat-challenge)|
+|P1|P035|Mixed Reality Assembly Orchestration for cross-laminated timber construction driven by zero-shot vision and LLM-based reasoning|PENDING|[来源](https://www.sciencedirect.com/science/article/pii/S0926580526003468)|
+|P1|P037|MAESTRO: Fine-Tuned Multiagent Large Action Model-Based GenAI Assistant Integrating IoT Sensing, Smart Control, and Extended Reality for Human-Building Interaction|PENDING|[来源](https://ascelibrary.org/doi/10.1061/JCCEE5.CPENG-7915)|
+|P1|P040|ConstrucSim: A Reproducible Platform for Dexterous Humanoid Robot Perception, Planning, and Contact in Construction|PENDING|[来源](https://ascelibrary.org/doi/10.1061/9780784486979.005)|
+|P1|P042|Vision-language model-based intelligent assistant for onsite construction safety inspection|PENDING|[来源](https://www.sciencedirect.com/science/article/pii/S092658052500768X)|
+|P1|P054|Reliable LLM-driven BIM automation through capability-based multi-dimensional evaluation|ABSTRACT_PASS|[来源](https://digitalcommons.mtu.edu/michigantech-p2/2484/)|
+|P1|P055|Error Taxonomy and Failure Analysis of Large Language Models for BIM Scripting|PENDING|[来源](https://digitalcommons.mtu.edu/michigantech-p2/3025/)|
+|P1|P088|Framing the Scene: An Examination of Augmented Reality Head Worn Displays in Construction Assembly Tasks|PENDING|[来源](https://ieeexplore.ieee.org/abstract/document/9090631)|
+|P1|P183|IFC-QA: A Benchmark for Evaluating LLM Reliability over Industrial Building Information Models|PENDING|[来源](https://openreview.net/forum?id=H6vTDjJMZ9)|
+|P1|P184|Enhancing usability and attention alignment in AR-based construction assistance through formative multimodal evaluation|PENDING|[来源](https://www.sciencedirect.com/science/article/pii/S0360835226006601)|
+|P1|P189|Indoor navigation and information sharing for collaborative fire emergency response with BIM and multi-user networking|ABSTRACT_PASS|[来源](https://pure.uos.ac.kr/en/publications/indoor-navigation-and-information-sharing-for-collaborative-fire-/)|
+|P1|P1088|SceneTeract|ABSTRACT_PASS|[来源](https://arxiv.org/abs/2603.29798)|
+|P1|P1109|ROAM-Bench|SOURCE_PASS|[来源](https://rxjfighting.github.io/ROAM-Bench/)|
+|P1|P1322|BIM-AuditBench: A Granularity-Controlled Benchmark for Evaluating Large Language Models in BIM-based Code Compliance Checking|PENDING|[来源](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7656177)|
+|P2|P011|Augmented reality on industrial assembly line: Impact on effectiveness and mental workload|PENDING|[来源](https://pubmed.ncbi.nlm.nih.gov/35561532/)|
+|P2|P012|Comparing Head-Mounted and Handheld Augmented Reality Instructions for Manual Assembly Tasks Under Increasing Spatial Task Complexity|PENDING|[来源](https://doi.org/10.1145/3820253.3831407)|
+|P2|P033|SciHorizon-eLab|ABSTRACT_PASS|[来源](https://arxiv.org/abs/2609.30971)|
+|P2|P039|UndergrBench: Multimodal large language model benchmark for intelligent construction in underground engineering|PENDING|[来源](https://www.sciencedirect.com/science/article/pii/S0926580526002384)|
+|P2|P043|SafeBuild-Bench: A Temporal-Robust Construction Safety Benchmark with Graph-Enhanced Data Mining|PENDING|[来源](https://doi.org/10.1145/3770855.3817581)|
+|P2|P056|Keep It in Mind: User Centric Continual Spatial Intelligence Reasoning in Egocentric Video Streams (UCS-Bench)|ABSTRACT_PASS|[来源](https://proceedings.mlr.press/v306/wang26je.html)|
+|P2|P089|Cost-effective and minimal-intervention BIM information retrieval via condensed multi-LLM agent code generation|PENDING|[来源](https://www.sciencedirect.com/science/article/abs/pii/S0926580525006259)|
+|P2|P114|BEAR: Dissecting Embodied Abilities in Multimodal Language Models through Skill-level Evaluation and Diagnosis|ABSTRACT_PASS|[来源](https://proceedings.mlr.press/v306/qi26p.html)|
+|P2|P120|EMIF-Bench: A Benchmark for Embodied Multi-Modal Instruction Following|PENDING|[来源](https://ieeexplore.ieee.org/abstract/document/10873685)|
+|P2|P128|ET-Plan-Bench|SOURCE_PASS|[来源](https://github.com/ET-Plan-Bench/ET-Plan-Bench/blob/main/README.md)|
+|P2|P164|CoNavBench|SOURCE_PASS|[来源](https://navcraft.github.io/)|
+|P2|P185|Augmented reality for industrial quality inspection: An experiment assessing task performance and human factors|PENDING|[来源](https://www.sciencedirect.com/science/article/pii/S0166361523001355)|
+|P2|P190|The IFC-based path planning for 3D indoor spaces|PENDING|[来源](https://www.sciencedirect.com/science/article/pii/S1474034612000948)|
+|P2|P191|A hybrid spatial-temporal data model for indoor dynamic path planning in a 2D/2.5D environment|PENDING|[来源](https://www.tandfonline.com/doi/full/10.1080/10095020.2025.2592459)|
+|P2|P238|Can AI Perceive Physical Danger and Intervene? (ASIMOV Benchmark v2)|SOURCE_PASS|[来源](https://asimov-benchmark.github.io/v2/)|
+|P2|P242|Dynamic prompt-based virtual assistant framework for BIM information search|PENDING|[来源](https://doi.org/10.1016/j.autcon.2023.105067)|
+|P2|P255|SD-VLM: Spatial Measuring and Understanding with Depth-Encoded Vision-Language Models (MSMU-Bench)|ABSTRACT_PASS|[来源](https://proceedings.nips.cc/paper_files/paper/2025/hash/30bc3a3a44c9d2e3f32e6dd1cd18f552-Abstract-Conference.html)|
+|P2|P407|Indoor Navigation Benchmarking Protocol|PENDING|[来源](https://doi.org/10.1007/978-3-319-23778-7_32)|
+|P2|P815|Graph-based harness for long-horizon eval ("From Rollout to Reset")|PENDING|[来源](https://arxiv.org/abs/2609.19413)|
+|P2|P1026|FireVLN-Bench|PENDING|[来源](https://arxiv.org/abs/2610.15595)|
+|P2|P1054|BEHAVIOR-Spatial|ABSTRACT_PASS|[来源](https://arxiv.org/abs/2610.34051)|
+|P2|P1069|OVO-S-Bench|PENDING|[来源](https://arxiv.org/abs/2606.03890)|
+|P2|P1160|Household Planning under Uncertainty|PENDING|[来源](https://arxiv.org/abs/2610.17326)|
+|P2|P1260|OopsieVerse|ABSTRACT_PASS|[来源](https://arxiv.org/abs/2606.31993)|
+|P2|P1262|EgoSafetyBench|ABSTRACT_PASS|[来源](https://arxiv.org/abs/2607.00218)|
+|P2|P1287|Inspect Robots|ABSTRACT_PASS|[来源](https://arxiv.org/abs/2610.06306)|
+|P2|P1310|Dataset and benchmark for as-built BIM reconstruction from real-world point cloud (BIMNet)|SOURCE_PASS|[来源](https://thucbims.github.io/bimnet/)|
+|P2|P1321|Automating geometry-intensive compliance checking in BIM: Graph-based semantic reasoning framework|PENDING|[来源](https://www.sciencedirect.com/science/article/pii/S0926580526002797)|
+|P2|P1332|Exploring the Construction Task Performance and Cognitive Workload of Augmented Reality-Assisted Rebar Inspection Tasks|PENDING|[来源](https://doi.org/10.1061/9780784482865.048)|
+|P2|P1334|Evaluation of Trade-Offs in Augmented Reality Head-Mounted Displays for Construction Assembly: Task Performance and Cognitive and Physical Ergonomics|PENDING|[来源](https://doi.org/10.1061/JAEIED.AEENG-2120)|
+
+当前累计112项正文资格通过，剩余44项（包含待核协议类资源）。
