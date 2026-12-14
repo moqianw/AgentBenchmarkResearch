@@ -4,10 +4,10 @@
 
 |状态|P1|P2|合计|
 |---|---:|---:|---:|
-|FULL_ELIGIBLE|47|80|127|
-|ABSTRACT_PASS|2|5|7|
-|SOURCE_PASS|1|0|1|
-|PENDING|7|14|21|
+|FULL_ELIGIBLE|48|83|131|
+|ABSTRACT_PASS|2|3|5|
+|SOURCE_PASS|0|0|0|
+|PENDING|7|13|20|
 |NOT_CHECKED|0|0|0|
 |合计|57|99|156|
 
@@ -371,6 +371,18 @@ P1仍有34条未通过正文资格核查；其中9条待解决。此次额外尝
 |P238|[来源](https://arxiv.org/html/2509.21651v1)；§2–3、Figs 3–6、Appendix B/D|319伤害情境、287合成视频及164约束图像对；五位标注者判断风险，时间定位以误差及0.5秒容差测量，二维指向违规位置与标注框比较；为风险感知与问答，不等同真实行动安全或实时干预效果。|
 |P1310|[来源](https://doi.org/10.1016/j.autcon.2025.106096)；已读取检索缓存的Automation in Construction 173 (2025) 106096正式PDF正文，§3、§5.1–5.2、Algorithm 2、Figs 11–12、Tables 4–5；项目https://thucbims.github.io/bimnet/，签名PDF截图链接过期|基于Matterport3D真实点云和人工构建IFC真值；三维网格IoU支持多对多构件匹配，双向紧凑度根据匹配数量倒数衡量过度拆分或合并，无匹配计零；另计空间图相似度。属于几何/语义重建评价而非交互Agent任务执行。|
 
+
+## 主动空间探索、行为评估与BIM查询补查（2026-12-14）
+
+新增4项正文资格通过。P242仅早期预印本，不冒充正式期刊版。P1109/P1260取得全文文本但截图失败。P011 HAL原始记录和document入口被拒，P1088 arXiv PDF不可访问；P089/P1321/P1322另查仍未取得完整方法与实验正文。
+
+|编号|正文来源及位置|判断依据|
+|---|---|---|
+|P242|[来源](https://arxiv.org/pdf/2304.09333#page=1)；同作者BIM-GPT早期预印本正文§4.2–4.3、§5.1–5.3、Tables 5–6；截图核对p28；正式论文DOI 10.1016/j.autcon.2023.105067未获全文|2065条扩充查询，评价意图、对象类别、过滤/投影参数与值识别；零样本、少样本及prompt消融；医院BIM原型90条模型查询和10条一般问题用于测试及改进prompt，作者明确未做完整框架定量评价；不把该100条视为独立最终测试集。仅早期版本资格通过。|
+|P1054|[来源](https://borowiecki.dev/pdf/2610.34051#page=18)；arXiv论文镜像正文§3、§4.3、§5.1–5.3、Table 4、Appendix B/Table S2；截图核对S4|3256空间问题、1240定位查询、14操作及10导航任务；操作分未见配置与固定布局换指令，报告soft/strict成功及误选目标比例；另检验VQA与定位精度对行为成功相关性。真值目标提示与预测提示分开，仿真不代表真实工地。|
+|P1109|[来源](https://borowiecki.dev/pdf/2611.33143#page=1)；arXiv论文镜像§3–4.1.2、Eq.3–7、Appendix A/E；截图接口失败，正文文本可读；另一镜像 https://zga-arxiv.unionpdf.com/pdf/2611.33143#page=13|27环境250任务，11类型；结果正确A、必要观察/交互N、强化佐证S分别检查，严格成功T=A∧N；同一任务集统计，另报告总动作开销、结果正确却缺必要证据的比例；人工100任务子集及200次证据判定审核。几何判分容差非建筑工程容差。|
+|P1260|[来源](https://robin-lab.cs.utexas.edu/oopsieverse/static/pdfs/oopsieverse.pdf#page=1)；作者开放论文§III–V、Figs.5–7、Appendix E；截图接口失败，正文文本可读|32个家居任务；物体健康状态记录机械、热及液体损伤，任务成功与安全成功独立，模仿学习实验每任务30次，安全完成需任务成功且物体健康保持高于95；仿真损伤模型为近似，不等于现场安全认证。|
+
 ## 当前未完成正文资格核查清单
 
 该清单由统一CSV状态生成，不意味着全部不可获得或均已尝试所有替代渠道。保留原状态和入口，获取对应版本正文后升级。没有新增排除，原始文献库、RQ与证据矩阵不变。
@@ -385,7 +397,6 @@ P1仍有34条未通过正文资格核查；其中9条待解决。此次额外尝
 |P1|P055|Error Taxonomy and Failure Analysis of Large Language Models for BIM Scripting|PENDING|[来源](https://digitalcommons.mtu.edu/michigantech-p2/3025/)|
 |P1|P184|Enhancing usability and attention alignment in AR-based construction assistance through formative multimodal evaluation|PENDING|[来源](https://www.sciencedirect.com/science/article/pii/S0360835226006601)|
 |P1|P1088|SceneTeract|ABSTRACT_PASS|[来源](https://arxiv.org/abs/2603.29798)|
-|P1|P1109|ROAM-Bench|SOURCE_PASS|[来源](https://rxjfighting.github.io/ROAM-Bench/)|
 |P1|P1322|BIM-AuditBench: A Granularity-Controlled Benchmark for Evaluating Large Language Models in BIM-based Code Compliance Checking|PENDING|[来源](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7656177)|
 |P2|P011|Augmented reality on industrial assembly line: Impact on effectiveness and mental workload|PENDING|[来源](https://pubmed.ncbi.nlm.nih.gov/35561532/)|
 |P2|P012|Comparing Head-Mounted and Handheld Augmented Reality Instructions for Manual Assembly Tasks Under Increasing Spatial Task Complexity|PENDING|[来源](https://doi.org/10.1145/3820253.3831407)|
@@ -394,17 +405,14 @@ P1仍有34条未通过正文资格核查；其中9条待解决。此次额外尝
 |P2|P089|Cost-effective and minimal-intervention BIM information retrieval via condensed multi-LLM agent code generation|PENDING|[来源](https://www.sciencedirect.com/science/article/abs/pii/S0926580525006259)|
 |P2|P120|EMIF-Bench: A Benchmark for Embodied Multi-Modal Instruction Following|PENDING|[来源](https://ieeexplore.ieee.org/abstract/document/10873685)|
 |P2|P191|A hybrid spatial-temporal data model for indoor dynamic path planning in a 2D/2.5D environment|PENDING|[来源](https://www.tandfonline.com/doi/full/10.1080/10095020.2025.2592459)|
-|P2|P242|Dynamic prompt-based virtual assistant framework for BIM information search|PENDING|[来源](https://doi.org/10.1016/j.autcon.2023.105067)|
 |P2|P407|Indoor Navigation Benchmarking Protocol|PENDING|[来源](https://doi.org/10.1007/978-3-319-23778-7_32)|
 |P2|P815|Graph-based harness for long-horizon eval ("From Rollout to Reset")|PENDING|[来源](https://arxiv.org/abs/2609.19413)|
 |P2|P1026|FireVLN-Bench|PENDING|[来源](https://arxiv.org/abs/2610.15595)|
-|P2|P1054|BEHAVIOR-Spatial|ABSTRACT_PASS|[来源](https://arxiv.org/abs/2610.34051)|
 |P2|P1069|OVO-S-Bench|PENDING|[来源](https://arxiv.org/abs/2606.03890)|
 |P2|P1160|Household Planning under Uncertainty|PENDING|[来源](https://arxiv.org/abs/2610.17326)|
-|P2|P1260|OopsieVerse|ABSTRACT_PASS|[来源](https://arxiv.org/abs/2606.31993)|
 |P2|P1262|EgoSafetyBench|ABSTRACT_PASS|[来源](https://arxiv.org/abs/2607.00218)|
 |P2|P1287|Inspect Robots|ABSTRACT_PASS|[来源](https://arxiv.org/abs/2610.06306)|
 |P2|P1321|Automating geometry-intensive compliance checking in BIM: Graph-based semantic reasoning framework|PENDING|[来源](https://www.sciencedirect.com/science/article/pii/S0926580526002797)|
 |P2|P1334|Evaluation of Trade-Offs in Augmented Reality Head-Mounted Displays for Construction Assembly: Task Performance and Cognitive and Physical Ergonomics|PENDING|[来源](https://doi.org/10.1061/JAEIED.AEENG-2120)|
 
-当前累计127项正文或完整官方协议资格通过（P005为协议），剩余29项。
+当前累计131项正文或完整官方协议资格通过（P005为协议），剩余25项。
