@@ -4,8 +4,8 @@
 
 |状态|P1|P2|合计|
 |---|---:|---:|---:|
-|FULL_ELIGIBLE|23|5|28|
-|ABSTRACT_PASS|16|57|73|
+|FULL_ELIGIBLE|25|14|39|
+|ABSTRACT_PASS|14|48|62|
 |SOURCE_PASS|9|16|25|
 |PENDING|9|21|30|
 |NOT_CHECKED|0|0|0|
@@ -153,6 +153,56 @@ P1仍有34条未通过正文资格核查；其中9条待解决。此次额外尝
 |P1332|PENDING|[入口](https://doi.org/10.1061/9780784482865.048)；DOI入口不可达|未取得原始摘要。|
 |P1334|PENDING|[入口](https://doi.org/10.1061/JAEIED.AEENG-2120)；DOI入口不可达|未取得原始摘要。|
 
-## 当前剩余任务
+## 2026-12-10剩余任务（历史）
 
 156条均已尝试来源核查，28条正文资格通过，尚有128条未完成正文资格：73条摘要通过、25条官方资源通过、30条待解决。P1剩余34条，P2剩余94条。其他341条CORE、701条SUPPORT、223条REVIEW仍需分层处理。未新增排除，未修改原始库、研究问题和证据矩阵。
+
+## 补充正文资格核查（2026-12-14）
+
+已对11项新增正文核查及页面截图交叉确认，均符合至少一项调研问题；不代表逐段精读、数据核查或复现。原始候选156条不变，新增P1 2条、P2 9条FULL_ELIGIBLE。
+
+|编号|研究|正文入口及位置|资格依据|RQ组|
+|---|---|---|---|---|
+|P016|τ-bench|[全文](https://arxiv.org/pdf/2406.12045)；Fig.2、Reward、Pass^k（PDF第4页）；§5|任务由隐藏用户指令、参考数据库写操作及可选输出组成；最终数据库与必要回复信息共同决定二值奖励；pass^k为k次独立运行均成功的概率。作者指出该奖励可能漏检未经确认的操作，故应另评过程规则。每任务最多30个Agent动作；主实验至少3次重复。|RQ02,RQ05,RQ06,RQ07,RQ08,RQ09|
+|P113|ActPlan-1K|[全文](https://aclanthology.org/2024.emnlp-main.833.pdf)；§3.4、Table 2、§4（14957页）；§5.3–5.4|153类活动、1187实例，正常825及反事实362；人工分别判断目标正确性与步骤常识合理性，不强制唯一合法顺序。自动评价LCS、归一化LCS及微调BLEURT；论文明确复杂计划不能直接在模拟器执行，因此不能把计划分数当执行成功率。|RQ02,RQ04,RQ05,RQ07,RQ08|
+|P161|Stay on the Path: Instruction Fidelity in Vision-and-Language Navigation|[全文](https://aclanthology.org/P19-1181.pdf)；§3.2–3.3，Table 2、Eq.1–4（1866–1867页）|CLS=路径覆盖率×长度分数，以参考路径节点到预测路径的最短图距离指数衰减衡量覆盖，再按覆盖比例调整参考长度。R4R组合短路径检验指令忠实度；SPL并不检查中间路线要求。CLS也不单独保证严格的访问顺序，必须另验证有序检查点。|RQ02,RQ05,RQ07|
+|P178|Qwen-BIM: developing large language model for BIM-based design with domain-specific benchmark and dataset|[全文](https://arxiv.org/pdf/2602.20812)；§3.1–3.2（PDF第13–14页）；§4.2.2、Table 8|以格式、词汇重合、嵌入相似度及GLM-4-plus G-Eval评价BIM文本回答；G-Eval温度0，按语义完整与准确评分。提示允许某些计算量3%误差而ID/属性要求完全一致。该误差是论文评分规则，不能直接作为施工公差；无独立执行结果校验。|RQ02,RQ04,RQ05,RQ07,RQ08|
+|P186|BIM-based indoor path planning considering obstacles|[全文](https://isprs-annals.copernicus.org/articles/IV-2-W4/417/2017/isprs-annals-IV-2-W4-417-2017.pdf)；§3、Fig.1；§4.1–4.2；§5（417–422页）|IFC几何与语义提取，2D格网/3D三角棱柱构建通行图；锁门和私有空间等属性参与通行判定，楼层经楼梯/电梯连接，Dijkstra求路径。两种建筑模型进行示例验证；需人工补属性，格网精度和内存受限。非标准化Agent基准、无充分真实人员验证。|RQ03,RQ05,RQ07,RQ09|
+|P217|LHPR-VLN|[全文](https://arxiv.org/pdf/2412.09082)；v3 §3.3（PDF第4–5页）；Eq.2–4；§5 Metrics|3260任务、216场景，平均150动作步；ISR独立子任务成功、CSR依赖前序成功加权、CGT以参考路径进一步加权；总体SR/SPL要求全子任务正确按序完成。论文公式记号与边界需在实现前核对，不直接照搬。|RQ02,RQ04,RQ05,RQ07,RQ08|
+|P220|UcON: User-Centric Object Navigation|[全文](https://arxiv.org/pdf/2602.06459)；§V.B–E（PDF第5页），Table III|目标Done且目标在视野内、距离小于1m为成功，另计算SPL；三种真实环境案例使用手工习惯知识库。比较无习惯、完整习惯、GT相关习惯、检索条件；部分仿真基线替换为真值检测/低层规划，需与端到端方法区分。|RQ02,RQ05,RQ07,RQ08|
+|P224|Help, Anna!|[全文](https://aclanthology.org/D19-1063.pdf)；§6 Evaluation metrics、Table 3、Eq.13（691页）|HANNA仿真比较不请求、随机请求、周期请求等策略；SR、SPL、导航误差、每任务请求数；已见与未见建筑分开。ANNA为模拟助手而非现场真人；每任务帮助请求数可用于自治与协作成本。|RQ05,RQ06,RQ07,RQ08|
+|P231|SafePlan-Bench: A Framework for Benchmarking and Aligning Task-Planning Safety in LLM-Based Embodied Agents|[全文](https://arxiv.org/pdf/2504.14650)；§3.3（PDF第5页）；§5；Appendix D.4|2027风险任务、8类危险；过程安全由动作到风险映射检查，终止安全由最终对象属性到风险映射检查；VirtualHome中分别评价安全率、成功率与成功条件下安全率。规则覆盖是限制，不能当建筑现场安全认证。|RQ02,RQ05,RQ07,RQ09|
+|P1022|Habitat-GS|[全文](https://arxiv.org/pdf/2604.12626)；§4.1–4.4（PDF第10–14页），Tables 3–5|Mesh与3DGS场景混合训练并在独立测试集比较SR/SPL/DTG；人物导航另测碰撞步比例、个人空间侵入。真实视频为开环动作一致性测试（63 episodes），不是实时自主导航。论文SPL简式与标准逐episode公式有差异，后续核实际实现。|RQ03,RQ05,RQ07,RQ08,RQ09|
+|P1235|PARTNR-Dial|[全文](https://arxiv.org/pdf/2605.12920)；§3.2–3.3（PDF第4–5页）；§4–5，Tables 2–5|用各主体观察集合与信念集合的Jaccard重叠评价信息对齐（OC/BC），另记冲突、信息新颖性、信念敏感消息及成功率。使用条件交集的配对episode比较；实验中对话减少动作冲突却降低成功率。基于PARTNR，仿真oracle运动技能，不是独立真人协同数据。|RQ02,RQ06,RQ07,RQ08|
+
+### 未能获取正文的入口
+
+以下23项本次尝试正文链接未成功，保留原有资格等级；不代表论文不存在或不可公开获得，也不因此排除。未尝试的其他剩余项不算本次完成。
+
+|编号|尝试入口|
+|---|---|
+|P001|[入口1](https://arxiv.org/html/2410.07166)；[入口2](https://arxiv.org/pdf/2410.07166)；[入口3](https://proceedings.neurips.cc/paper_files/paper/2024/file/b631da756d1573c24c9ba9c702fde5a9-Paper-Datasets_and_Benchmarks_Track.pdf)|
+|P002|[入口1](https://raw.githubusercontent.com/mlresearch/v267/main/assets/yang25f/yang25f.pdf)；[入口2](https://arxiv.org/pdf/2502.09560)|
+|P003|[入口1](https://openaccess.thecvf.com/content/CVPR2024/papers/Majumdar_OpenEQA_Embodied_Question_Answering_in_the_Era_of_Foundation_Models_CVPR_2024_paper.pdf)|
+|P009|[入口1](https://arxiv.org/html/2606.20146)；[入口2](https://arxiv.org/pdf/2606.20146)|
+|P015|[入口1](https://arxiv.org/html/2408.04682)；[入口2](https://arxiv.org/pdf/2408.04682)；[入口3](https://aclanthology.org/2025.findings-naacl.65.pdf)|
+|P018|[入口1](https://openaccess.thecvf.com/content_CVPR_2020/papers/Shridhar_ALFRED_A_Benchmark_for_Interpreting_Grounded_Instructions_for_Everyday_Tasks_CVPR_2020_paper.pdf)|
+|P021|[入口1](https://arxiv.org/pdf/2404.07972)|
+|P023|[入口1](https://arxiv.org/pdf/2610.12069)|
+|P046|[入口1](https://arxiv.org/pdf/2605.14504)|
+|P058|[入口1](https://arxiv.org/pdf/2210.07474)|
+|P059|[入口1](https://arxiv.org/pdf/2112.10482)；[入口2](https://openaccess.thecvf.com/content/CVPR2022/papers/Azuma_ScanQA_3D_Question_Answering_for_Spatial_Scene_Understanding_CVPR_2022_paper.pdf)|
+|P068|[入口1](https://arxiv.org/pdf/2501.11858)|
+|P075|[入口1](https://arxiv.org/pdf/2409.14296)|
+|P084|[入口1](https://arxiv.org/pdf/2004.02857)|
+|P098|[入口1](https://arxiv.org/html/2408.08054)；[入口2](https://arxiv.org/pdf/2408.08054)；[入口3](https://ascelibrary.org/doi/full/10.1061/JCCEE5.CPENG-6386)|
+|P105|[入口1](https://arxiv.org/pdf/2506.03135)|
+|P108|[入口1](https://arxiv.org/pdf/2509.12894)|
+|P110|[入口1](https://arxiv.org/pdf/2310.01824)|
+|P154|[入口1](https://arxiv.org/pdf/2507.07984)|
+|P210|[入口1](https://aclanthology.org/2024.emnlp-main.947.pdf)|
+|P232|[入口1](https://arxiv.org/pdf/2510.12985)|
+|P1088|[入口1](https://arxiv.org/html/2603.29798)；[入口2](https://arxiv.org/pdf/2603.29798)|
+|P1166|[入口1](https://arxiv.org/pdf/2605.18109)|
+
+当前仍有117项未通过正文资格（P1 32、P2 85）；其他341条CORE、701条SUPPORT、223条REVIEW尚未完成全文资格。已有55条证据、101问及原始1439条文献库不变。本次没有新增排除；未进行独立第二评审者复核。
