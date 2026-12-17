@@ -63,3 +63,7 @@
 ## 建筑巡检科研相关性筛选（2026-12-17）
 
 对97条BI与8条关联P质量预保留记录共105条逐项判定：核心必读34（BI29/P5）、支撑选读59（BI56/P3）、暂缓12。14条补查原始来源或官方资源，其余基于现有元数据，非全文最终纳入。[筛选说明](ScreeningResults/BuildingInspection/Relevance/README.md) · [核心必读](ScreeningResults/BuildingInspection/Relevance/MustRead.md) · [第一批18篇阅读待办](ScreeningResults/BuildingInspection/Relevance/ReadingOrder.md) · [逐项判定](ScreeningResults/BuildingInspection/Relevance/Decisions.csv)。
+
+## 建筑巡检数据集专项（2026-12-17）
+
+以97条专项质量预保留文献为输入（不含8条原P关联），已建97条逐篇数据核查记录。19篇确认具名数据集，共21个去重资源、11个公开数据/项目入口；6篇确认数据存在但名称/版本待核，2篇确认实验输入但具体数据集待核，其余70篇尚待核查。非全文核验完成状态。[数据集目录](ScreeningResults/BuildingInspection/Datasets/DatasetCatalog.md) · [97篇逐篇核查](ScreeningResults/BuildingInspection/Datasets/PaperDatasetAudit.md) · [数据集CSV](ScreeningResults/BuildingInspection/Datasets/DatasetCatalog.csv) · [说明](ScreeningResults/BuildingInspection/Datasets/README.md)。
