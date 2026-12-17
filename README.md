@@ -51,3 +51,7 @@
 ## 研究价值筛选（当前阅读入口）
 
 从87条多标准质量通过记录中按项目研究价值筛选：核心必读30篇、按需选读30篇、暂缓27篇。[阅读筛选及第一批顺序](ScreeningResults/ReadingSelection/README.md) · [必读清单](ScreeningResults/ReadingSelection/MustRead.md)。原质量筛选和资格结果保留。
+
+## 建筑巡检专项补充（2026-12-17）
+
+[建筑巡检专项文献索引](Literature/BuildingInspection.md)：新增43条发现记录（42篇论文/综述与1条数据记录），覆盖自主巡检、AR辅助、视觉语言安全检查、现场数据及BIM记录。与冻结的1439条主索引分开管理，尚未纳入既有筛选统计。
