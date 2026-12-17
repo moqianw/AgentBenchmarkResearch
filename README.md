@@ -59,3 +59,7 @@
 ## 建筑巡检专项筛选（2026-12-17）
 
 187条专项发现记录按2023年起及发表等级初筛：97条预保留（JCR Q1 74，Q2 23），54条年份不符，36条其他未纳入/待核。[保留清单](ScreeningResults/BuildingInspection/Included.md) · [筛选说明](ScreeningResults/BuildingInspection/README.md) · [全部判定](ScreeningResults/BuildingInspection/Decisions.csv)。另有8条原P库已关联文献单独列为预保留，不计入97条；原库与历史筛选结果不变。
+
+## 建筑巡检科研相关性筛选（2026-12-17）
+
+对97条BI与8条关联P质量预保留记录共105条逐项判定：核心必读34（BI29/P5）、支撑选读59（BI56/P3）、暂缓12。14条补查原始来源或官方资源，其余基于现有元数据，非全文最终纳入。[筛选说明](ScreeningResults/BuildingInspection/Relevance/README.md) · [核心必读](ScreeningResults/BuildingInspection/Relevance/MustRead.md) · [第一批18篇阅读待办](ScreeningResults/BuildingInspection/Relevance/ReadingOrder.md) · [逐项判定](ScreeningResults/BuildingInspection/Relevance/Decisions.csv)。
