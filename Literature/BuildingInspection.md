@@ -2,7 +2,7 @@
 
 检索日期：2026-12-17。原始 LiteratureIndex.md 为冻结快照，本补充使用 BI 编号，不修改 P 编号和既有筛选统计。检索目标为建筑室内/施工现场/设施运维巡检，包含与任务定义、导航、交互、数据采集和评估直接相关的支撑工作。
 
-累计 89 条专项发现记录（含数据目录/数据记录，非全部为论文）；按题名规范化及可用链接与原1439条记录比对，仍可能存在简称、DOI/PII不同或版本重复，后续需复核。当前为来源发现阶段，不代表全文资格、期刊分区、最终纳入、数据下载可用或完整 Agent Benchmark。年份以来源所示卷期或在线年为准，部分待核。
+累计 88 条专项发现记录（含数据目录/数据记录，非全部为论文）；按题名规范化及可用链接与原1439条记录比对，仍可能存在简称、DOI/PII不同或版本重复，后续需复核。当前为来源发现阶段，不代表全文资格、期刊分区、最终纳入、数据下载可用或完整 Agent Benchmark。年份以来源所示卷期或在线年为准，部分待核。
 
 ## A · 自主巡检、导航与任务执行
 
@@ -84,9 +84,8 @@
 |BI034|2022|Data in Brief|[Dataset of manually classified images obtained from a construction site](https://doi.org/10.1016/j.dib.2022.108042)|数据论文|固定摄像机视频抽帧及施工对象标注|
 |BI035|2015|Automation in Construction|[Appearance-based material classification for monitoring of operation-level construction progress using 4D BIM and site photologs](https://www.sciencedirect.com/science/article/pii/S0926580515000266)|方法+数据|现场照片重建点云与4D BIM；原始数据入口待核|
 |BI069|2023/2024（卷期待核）|Cambridge repository（论文）|[ConSLAM: Construction Data Set for SLAM](https://www.repository.cam.ac.uk/items/693c260b-e145-4f01-ad88-d2031e4c0590)|数据论文|五段同步图像、LiDAR、IMU和TLS真值；与早期ConSLAM同系列，版本不独立计数|
-|BI070|2026|arXiv / 官方挑战|[Hilti-Trimble-Oxford Dataset: 360 Visual-Inertial Benchmark with Floor Plan Priors for SLAM and Localization](https://arxiv.org/abs/2607.06464)|数据论文/基准|真实施工场地、全景视觉、IMU与平面图先验；数据入口 https://huggingface.co/datasets/Hilti-Research/hilti-trimble-slam-challenge-2026|
-|BI071|2026|Data|[A BIM-Derived Synthetic Point Cloud (SPC) Dataset for Construction Scene Component Segmentation](https://www.mdpi.com/2306-5729/11/1/16)|数据论文|BIM合成点云、构件标签；非真实巡检视频|
-|BI072|2026|OpenConstruction 数据目录|[iVISION-2DCD: A Long-Term Change Detection Dataset for Large-Scale Outdoor Construction Monitoring](https://www.openconstruction.org/datasets/detail.html?id=ivision_2dcd)|数据目录记录（论文状态待核）|长期室外施工变化检测；模态以原始下载为准|
+|BI070|2026|Data|[A BIM-Derived Synthetic Point Cloud (SPC) Dataset for Construction Scene Component Segmentation](https://www.mdpi.com/2306-5729/11/1/16)|数据论文|BIM合成点云、构件标签；非真实巡检视频|
+|BI071|2026|OpenConstruction 数据目录|[iVISION-2DCD: A Long-Term Change Detection Dataset for Large-Scale Outdoor Construction Monitoring](https://www.openconstruction.org/datasets/detail.html?id=ivision_2dcd)|数据目录记录（论文状态待核）|长期室外施工变化检测；模态以原始下载为准|
 
 ## E · BIM记录、进度监测与综述
 
@@ -100,23 +99,23 @@
 |BI041|2025|Computers in Industry|[Interactions between BIM and robotics: Towards intelligent construction engineering and management](https://doi.org/10.1016/j.compind.2025.104299)|综述|BIM与机器人任务规划、巡检互操作|
 |BI042|2023|Automation in Construction|[Human–robot collaboration for on-site construction](https://doi.org/10.1016/j.autcon.2023.104812)|综述|人机角色、协作界面与评价|
 |BI043|2026|Buildings|[Quadruped Robots in Construction Automation: A Comprehensive Review of Applications, Localization, and Site-Level Operations](https://doi.org/10.3390/buildings16050962)|综述|四足机器人定位、巡检和现场工作|
-|BI073|2024|Automation in Construction|[Activity-level construction progress monitoring through semantic segmentation of 3D-informed orthographic images](https://www.sciencedirect.com/science/article/pii/S092658052300417X)|方法/数据|现场影像重建、4D BIM配准与活动级状态|
-|BI074|2026|Buildings|[Visual Evaluation of Construction Schedule Progress by Linking Photographs and 4D Model](https://www.mdpi.com/2075-5309/16/4/733)|方法|日常照片与计划进度关联|
-|BI075|2026|Civil Engineering Science（刊名待核）|[Integrated Information System for Periodic Construction Progress Monitoring: Utilizing UAV, Photogrammetry, and BIM for Enhanced Decision-Making and Optimization](https://doi.org/10.34133/cesci.0022)|方法|现场与4D BIM偏差可视化及周期监测|
-|BI076|2024|Infrastructures|[Developing an Ontology for Concrete Surface Defects to Enhance Inspection, Diagnosis and Repair Information Modeling](https://www.mdpi.com/2412-3811/9/12/220)|本体|缺陷、诊断、维修与记录关联|
-|BI077|2021|ISARC|[An ontology towards BIM-based guidance of building façade maintenance](https://www.iaarc.org/publications/2021_proceedings_of_the_38th_isarc/an_ontology_towards_bim_based_guidance_of_building_faade_maintenance.html)|本体|由BIM生成外立面检查清单及记录分组|
-|BI078|2024|Architecture（刊名待核）|[Mixed Reality in Building Construction Inspection and Monitoring: A Systematic Review](https://www.mdpi.com/2813-2084/3/3/17)|综述|MR巡检、隐蔽构件检查及引用追踪|
-|BI079|2026|Frontiers of Engineering Management（刊名待核）|[Human–robot interaction design with augmented reality in construction: A systematic review of frameworks, applications, and future directions](https://doi.org/10.1007/s42524-026-5039-0)|综述|施工AR人机交互设计及评价|
-|BI080|2026|Automation in Construction|[Localization and navigation of construction robots: A human-centric review](https://www.sciencedirect.com/science/article/pii/S0926580526001949)|综述|施工机器人定位导航及人本评价|
-|BI081|2025|Automation in Construction|[Human-centric human-robot collaboration in on-site construction (2014–2024): Advances, barriers, and future directions](https://doi.org/10.1016/j.autcon.2025.106566)|综述|人员、机器人和交互维度|
-|BI082|2025|Journal of Building Engineering|[Intelligent detection method for construction quality of building structures based on point cloud data and BIM models](https://doi.org/10.1016/j.jobe.2025.113492)|方法|尺寸、表面、平整度、垂直度检查定义|
-|BI083|2026|Measurement|[Comprehensive construction site-level dimensional quality inspection of concrete structures: A Scan-vs-BIM framework](https://doi.org/10.1016/j.measurement.2026.122132)|方法|全场地构件检查区域及合格判定|
-|BI084|2016|Automation in Construction|[Automated dimensional quality assurance of full-scale precast concrete elements using laser scanning and BIM](https://doi.org/10.1016/j.autcon.2016.08.035)|方法|预制构件尺寸检查及数据管理|
-|BI085|2020（卷期待核）|Automation in Construction|[Geometric quality inspection of prefabricated MEP modules with 3D laser scanning](https://www.sciencedirect.com/science/article/pii/S0926580519304595)|方法|机电模块配准、管道和框架尺寸检测|
-|BI086|2024|Automation in Construction|[Automated geometric quality inspection for modular boxes using BIM and LiDAR](https://www.sciencedirect.com/science/article/pii/S0926580524002103)|方法|模块外墙平整度和钢筋外露长度|
-|BI087|2015（卷期待核）|Automation in Construction|[A framework for dimensional and surface quality assessment of precast concrete elements using BIM and 3D laser scanning](https://www.sciencedirect.com/science/article/abs/pii/S0926580514001617)|方法|检查表、检查流程、传感器配置及记录|
-|BI088|2020|ISPRS International Journal of Geo-Information|[Drift Invariant Metric Quality Control of Construction Sites Using BIM and Point Cloud Data](https://www.mdpi.com/2220-9964/9/9/545)|方法|施工现场几何质量与漂移鲁棒性|
-|BI089|2026|Buildings|[Automated BIM-Integrated 3D Laser Scanning Framework for Shape Quality Control of Precast Concrete Members: Production-Scale Validation with IFC-Linked Tolerance Evaluation and Rule Engine Architecture](https://www.mdpi.com/2075-5309/16/12/2383)|方法|IFC容差规则引擎、点到网格距离|
+|BI072|2024|Automation in Construction|[Activity-level construction progress monitoring through semantic segmentation of 3D-informed orthographic images](https://www.sciencedirect.com/science/article/pii/S092658052300417X)|方法/数据|现场影像重建、4D BIM配准与活动级状态|
+|BI073|2026|Buildings|[Visual Evaluation of Construction Schedule Progress by Linking Photographs and 4D Model](https://www.mdpi.com/2075-5309/16/4/733)|方法|日常照片与计划进度关联|
+|BI074|2026|Civil Engineering Science（刊名待核）|[Integrated Information System for Periodic Construction Progress Monitoring: Utilizing UAV, Photogrammetry, and BIM for Enhanced Decision-Making and Optimization](https://doi.org/10.34133/cesci.0022)|方法|现场与4D BIM偏差可视化及周期监测|
+|BI075|2024|Infrastructures|[Developing an Ontology for Concrete Surface Defects to Enhance Inspection, Diagnosis and Repair Information Modeling](https://www.mdpi.com/2412-3811/9/12/220)|本体|缺陷、诊断、维修与记录关联|
+|BI076|2021|ISARC|[An ontology towards BIM-based guidance of building façade maintenance](https://www.iaarc.org/publications/2021_proceedings_of_the_38th_isarc/an_ontology_towards_bim_based_guidance_of_building_faade_maintenance.html)|本体|由BIM生成外立面检查清单及记录分组|
+|BI077|2024|Architecture（刊名待核）|[Mixed Reality in Building Construction Inspection and Monitoring: A Systematic Review](https://www.mdpi.com/2813-2084/3/3/17)|综述|MR巡检、隐蔽构件检查及引用追踪|
+|BI078|2026|Frontiers of Engineering Management（刊名待核）|[Human–robot interaction design with augmented reality in construction: A systematic review of frameworks, applications, and future directions](https://doi.org/10.1007/s42524-026-5039-0)|综述|施工AR人机交互设计及评价|
+|BI079|2026|Automation in Construction|[Localization and navigation of construction robots: A human-centric review](https://www.sciencedirect.com/science/article/pii/S0926580526001949)|综述|施工机器人定位导航及人本评价|
+|BI080|2025|Automation in Construction|[Human-centric human-robot collaboration in on-site construction (2014–2024): Advances, barriers, and future directions](https://doi.org/10.1016/j.autcon.2025.106566)|综述|人员、机器人和交互维度|
+|BI081|2025|Journal of Building Engineering|[Intelligent detection method for construction quality of building structures based on point cloud data and BIM models](https://doi.org/10.1016/j.jobe.2025.113492)|方法|尺寸、表面、平整度、垂直度检查定义|
+|BI082|2026|Measurement|[Comprehensive construction site-level dimensional quality inspection of concrete structures: A Scan-vs-BIM framework](https://doi.org/10.1016/j.measurement.2026.122132)|方法|全场地构件检查区域及合格判定|
+|BI083|2016|Automation in Construction|[Automated dimensional quality assurance of full-scale precast concrete elements using laser scanning and BIM](https://doi.org/10.1016/j.autcon.2016.08.035)|方法|预制构件尺寸检查及数据管理|
+|BI084|2020（卷期待核）|Automation in Construction|[Geometric quality inspection of prefabricated MEP modules with 3D laser scanning](https://www.sciencedirect.com/science/article/pii/S0926580519304595)|方法|机电模块配准、管道和框架尺寸检测|
+|BI085|2024|Automation in Construction|[Automated geometric quality inspection for modular boxes using BIM and LiDAR](https://www.sciencedirect.com/science/article/pii/S0926580524002103)|方法|模块外墙平整度和钢筋外露长度|
+|BI086|2015（卷期待核）|Automation in Construction|[A framework for dimensional and surface quality assessment of precast concrete elements using BIM and 3D laser scanning](https://www.sciencedirect.com/science/article/abs/pii/S0926580514001617)|方法|检查表、检查流程、传感器配置及记录|
+|BI087|2020|ISPRS International Journal of Geo-Information|[Drift Invariant Metric Quality Control of Construction Sites Using BIM and Point Cloud Data](https://www.mdpi.com/2220-9964/9/9/545)|方法|施工现场几何质量与漂移鲁棒性|
+|BI088|2026|Buildings|[Automated BIM-Integrated 3D Laser Scanning Framework for Shape Quality Control of Precast Concrete Members: Production-Scale Validation with IFC-Linked Tolerance Evaluation and Rule Engine Architecture](https://www.mdpi.com/2075-5309/16/12/2383)|方法|IFC容差规则引擎、点到网格距离|
 
 ## 已有相关文献（引用原编号，不重复新增）
 
@@ -143,6 +142,6 @@
 ## 补充检索记录（2026-12-17）
 
 - 检索组合：BIM + indoor robot + coverage path planning；construction quality inspection + AR + MEP/rebar + workflow；robot inspection + human–robot collaboration + mixed reality；construction SLAM + point cloud + dataset + floor plan；construction hazard + vision-language model + dataset；Scan-vs-BIM + dimensional quality + checklist。
-- 本次公开网页搜索以可定位的出版社、会议、机构仓储及数据主页为证据；新增 46 条，继续使用BI编号，按既有五类直接归并，不另拆轮次清单。相邻基础设施场景明确标记；不代表核心纳入。全文、数据许可、版本及卷期待进一步核查。
-- ConSLAM 早期论文与后续数据论文视作同一资源系列；早期记录入口：https://www.repository.cam.ac.uk/items/b7003e4d-1a42-4dae-a18f-7c93ca56c7ea 。Hilti 各年度为不同挑战数据版本，不能视为完全独立的任务基准。
-- 本次去重命中：P1324 · Hilti SLAM Challenge 2023: Benchmarking Single + Multi-session SLAM across Sensor Constellations in Construction；P1323 · The Hilti SLAM Challenge Dataset。
+- 本次公开网页搜索以可定位的出版社、会议、机构仓储及数据主页为证据；新增 45 条，继续使用BI编号，按既有五类直接归并，不另拆轮次清单。相邻基础设施场景明确标记；不代表核心纳入。全文、数据许可、版本及卷期待进一步核查。
+- ConSLAM 早期论文与后续数据论文视作同一资源系列；早期记录入口：https://www.repository.cam.ac.uk/items/b7003e4d-1a42-4dae-a18f-7c93ca56c7ea 。P195 配套论文：https://arxiv.org/abs/2607.06464 ；数据：https://huggingface.co/datasets/Hilti-Research/hilti-trimble-slam-challenge-2026 。Hilti 各年度为不同挑战数据版本，不能视为完全独立的任务基准。
+- 本次去重命中：P195 · Hilti-Trimble-Oxford Dataset（2026挑战的配套论文，arXiv:2607.06464）；P1324 · Hilti SLAM Challenge 2023: Benchmarking Single + Multi-session SLAM across Sensor Constellations in Construction；P1323 · The Hilti SLAM Challenge Dataset。
