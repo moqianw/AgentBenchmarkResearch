@@ -82,3 +82,7 @@
 - BI122：2024在线/2026卷期待核，Engineering, Construction and Architectural Management，[来源](https://www.sciencedirect.com/org/science/article/pii/S0969998824003308)。
 
 限制：部分2026论文的出版时点、DOI与原库标题匹配仍待逐项核对；尚未完成全库去重、正式出版资格核查、文献检索饱和验证。可先使用此清单进入下一阶段，不能将预保留计作最终合格论文。
+
+## 建筑巡检科研相关性筛选（2026-12-17）
+
+对97条BI与8条关联P质量预保留记录共105条逐项判定：核心必读34（BI29/P5）、支撑选读59（BI56/P3）、暂缓12。14条补查原始来源或官方资源，其余基于现有元数据，非全文最终纳入。[筛选说明](Relevance/README.md) · [核心必读](Relevance/MustRead.md) · [第一批18篇阅读待办](Relevance/ReadingOrder.md) · [逐项判定](Relevance/Decisions.csv)。
