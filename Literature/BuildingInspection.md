@@ -2,7 +2,7 @@
 
 检索日期：2026-12-17。原始 LiteratureIndex.md 为冻结快照，本补充使用 BI 编号，不修改 P 编号和既有筛选统计。检索目标为建筑室内/施工现场/设施运维巡检，包含与任务定义、导航、交互、数据采集和评估直接相关的支撑工作。
 
-累计 154 条专项发现记录（含数据目录/数据记录，非全部为论文）；按题名规范化及可用链接与原1439条记录比对，仍可能存在简称、DOI/PII不同或版本重复，后续需复核。当前为来源发现阶段，不代表全文资格、期刊分区、最终纳入、数据下载可用或完整 Agent Benchmark。年份以来源所示卷期或在线年为准，部分待核。
+累计 187 条专项发现记录（含数据目录/数据记录，非全部为论文）；按题名规范化及可用链接与原1439条记录比对，仍可能存在简称、DOI/PII不同或版本重复，后续需复核。当前为来源发现阶段，不代表全文资格、期刊分区、最终纳入、数据下载可用或完整 Agent Benchmark。年份以来源所示卷期或在线年为准，部分待核。
 
 ## A · 自主巡检、导航与任务执行
 
@@ -43,13 +43,26 @@
 |BI098|2021（卷期待核）|Journal of Construction Engineering and Management|[Automation of Inspection Mission Planning Using 4D BIMs and in Support of Unmanned Aerial Vehicle–Based Data Collection](https://doi.org/10.1061/(ASCE)CO.1943-7862.0001995)|方法|IFC支持的室内无人机巡检计划|
 |BI099|2019|Sensors|[A Framework for Automated Acquisition and Processing of As-Built Data with Autonomous Unmanned Aerial Vehicles](https://doi.org/10.3390/s19204513)|方法|BIM目标构件扫描、未知障碍与后续任务更新|
 |BI100|2019|ASCE Computing in Civil Engineering|[Automatic Wall Defect Detection Using an Autonomous Robot: A Focus on Data Collection](https://doi.org/10.1061/9780784482438.040)|方法|自主室内墙面状态采集|
-|BI101|2018|Automation in Construction|[Planning and executing construction inspections with unmanned aerial vehicles](https://www.mdpi.com/2075-5309/14/8/2274)|引文发现|OBRNIT参考文献84；原始链接待核|
-|BI102|2018|Robotics and Computer-Integrated Manufacturing|[Design and development of an Inspection Robotic System for indoor applications](https://www.mdpi.com/2075-5309/14/8/2274)|引文发现|OBRNIT参考文献86；原始链接待核|
+|BI101|2018|Automation in Construction|[Planning and executing construction inspections with unmanned aerial vehicles](https://doi.org/10.1016/j.autcon.2018.10.016)|方法|BIM图搜索、飞行模拟与巡检执行；OBRNIT参考文献84|
+|BI102|2018|Robotics and Computer-Integrated Manufacturing|[Design and development of an Inspection Robotic System for indoor applications](https://doi.org/10.1016/j.rcim.2017.06.005)|方法|室内工业巡检机器人及多传感器采集；OBRNIT参考文献86|
 |BI103|2025（在线）|ASCE（刊期待核）|[RoboAuditor-LLM: A Robotic System for Energy Auditing via a Large Language Model and an Actionable Semantic Feature Map](https://doi.org/10.1061/AOMJAH.AOENG-0087)|方法|自然语言到Python工具执行、可操作语义地图、建筑能耗审计|
 |BI104|2024|Automation in Construction|[Data linking and interaction between BIM and robotic operating system (ROS) for flexible construction planning](https://www.sciencedirect.com/science/article/pii/S0926580524001626)|方法|BIM-ROS任务及动作规划支撑；非专门巡检|
 |BI105|2026|Buildings|[Simultaneous Digital Twin: Chaining Climbing-Robot, Defect Segmentation, and Model Updating for Building Facade Inspection](https://doi.org/10.3390/buildings16030646)|方法|遥操作/自主覆盖、缺陷记录与孪生更新|
 |BI106|2023|Fire|[An Indoor Autonomous Inspection and Firefighting Robot Based on SLAM and Flame Image Recognition](https://www.mdpi.com/2571-6255/6/3/93)|方法|未知室内环境火情检查与消防机器人；邻近任务|
 |BI107|2024|Automation in Construction|[An adaptive crack inspection method for building surface based on BIM, UAV and edge computing](https://www.sciencedirect.com/science/article/abs/pii/S0926580523004211)|方法|边缘识别与自适应路径；外立面|
+|BI155|2021|ISARC|[AutoCIS: An Automated Construction Inspection System for Quality Inspection of Buildings](https://www.iaarc.org/publications/2021_proceedings_of_the_38th_isarc/autocis-an_automated_construction_inspection_system_for_quality_inspection_of_buildings.html)|方法|多机器人室内质量评估|
+|BI156|2019|IEEE Transactions on Automation Science and Engineering|[QuicaBot: Quality Inspection and Assessment Robot](https://doi.org/10.1109/TASE.2018.2829927)|方法|整房间自主扫描、空鼓裂纹与几何质量检查|
+|BI157|2017|IROS|[A novel building post-construction quality assessment robot: Design and prototyping](https://doi.org/10.1109/IROS.2017.8206499)|方法|QuicaBot早期原型，和2019期刊为同系列独立发表|
+|BI158|2023|ISARC|[Mobile-robot and Cloud-based Integrated Defect Inspection System for Indoor Environments](https://www.iaarc.org/publications/2023_proceedings_of_the_40th_isarc_chennai_india/mobile_robot_and_cloud_based_integrated_defect_inspection_system_for_indoor_environments.html)|方法|移动采集、云端融合分析、CONQUAS检查项|
+|BI159|2024|Buildings|[On-Site Measuring Robot Technology for Post-Construction Quality Assessment of Building Projects](https://doi.org/10.3390/buildings14103085)|方法|竣工后测量与质量评估|
+|BI160|2022|ICRA Future of Construction Workshop|[A Computational Framework For Robotic Quality Assessment and Management In Construction](https://www.iaarc.org/publications/icra_2022_future_of_construction_workshop_papers/a_computational_framework_for_robotic_quality_assessment_and_management_in_construction.html)|方法|未知空间探索、缺陷识别和注册|
+|BI161|2023|ASCE Computing in Civil Engineering|[An Intelligent Robotic Sensing System for Indoor Building System Inspection](https://doi.org/10.1061/9780784485224.083)|方法|多模态感知和室内建筑系统故障识别|
+|BI162|2025（卷期待核）|ASCE会议|[Developing BIM-Based Construction Quality Inspection of Indoor Building Structures Using Mobile Ground Robotics and LiDAR](https://doi.org/10.1061/9780784486115.083)|方法|SLAM移动扫描、BIM几何质量检查|
+|BI163|2024|ISARC|[A Framework and Cyber-Physical System Architecture for Cloud-Based Construction Monitoring with Autonomous Quadrupeds](https://www.iaarc.org/publications/2024_proceedings_of_the_41st_isarc_lille_france/a_framework_and_cyber-physical_system_architecture_for_cloud-based_construction_monitoring_with_autonomous_quadrupeds.html)|方法|四足自主采集与云端材料分析|
+|BI164|2026|ISARC|[Human-Centered Design and Development of a UAV-UGV Hybrid Robotic System for Confined Space Inspection in Lean Construction 4.0](https://www.iaarc.org/publications/2026_proceedings_of_the_43rd_isarc_singapore/human_centered_design_and_development_of_a_uav_ugv_hybrid_robotic_system_for_confined_space_inspection_in_lean_construction_4_0.html)|方法|受限空间空地协同|
+|BI165|2026|Automation in Construction|[Integrated on-site inspection and repair wall-climbing robot of concrete cracks](https://doi.org/10.1016/j.autcon.2026.107006)|方法|从缺陷量化到维修动作生成与质量评估|
+|BI166|2026|Engineering Structures（刊名待核）|[Toward next-generation autonomous structural health monitoring and inspection with humanoid robots](https://www.sciencedirect.com/science/article/pii/S1093968726018153)|方法|RoboInspect室内导航、裂纹检测和人形机器人|
+|BI167|2023|Journal of Field Robotics|[Automated wall-climbing robot for concrete construction inspection](https://doi.org/10.1002/rob.22119)|方法/数据|近距离采集、三维缺陷定位与公开图像|
 
 ## B · AR/BIM辅助人工巡检与协同
 
@@ -88,6 +101,14 @@
 |BI120|2026|Buildings|[Investigating the Adoption of Mixed Reality for Collaboration and Inspection in Construction](https://doi.org/10.3390/buildings16030643)|调查|MR巡检和协同的采用与障碍|
 |BI121|2014|Scientific World Journal（刊期待核）|[Developing Mobile BIM/2D Barcode-Based Automated Facility Management System](https://doi.org/10.1155/2014/374735)|方法|移动检查和维修记录追踪|
 |BI122|2026（卷期待核）|Engineering, Construction and Architectural Management（待核）|[An integrated BIM-based augmented reality framework for improving facility maintenance management](https://www.sciencedirect.com/org/science/article/pii/S0969998824003308)|方法|管理者BIM与工人AR通过云数据库协作|
+|BI168|2024|ASCE会议|[Challenges of Human-Robot Partnership in Future Construction Inspection and Monitoring with a Quadruped Assistant Robot](https://doi.org/10.1061/9780784485262.078)|人员研究|现场观察、访谈及焦点小组|
+|BI169|2025（在线）|Advanced Engineering Informatics|[Human trust effect in remote human–robot collaboration construction task for different level of automation](https://www.sciencedirect.com/science/article/abs/pii/S1474034625005403)|人员实验|受限空间检查、自动化程度与信任|
+|BI170|2024|ISARC|[Smart Automatic Mixed Reality-Based Construction Inspection Framework](https://www.iaarc.org/publications/2024_proceedings_of_the_41st_isarc_lille_france/smart_passive_mixed_reality-based_construction_inspection_framework.html)|方法|BIM、MR与视觉检查|
+|BI171|2020|ISARC|[A Framework for Augmented Reality Assisted Structural Embedment Inspection](https://www.iaarc.org/publications/2020_proceedings_of_the_37th_isarc/a_framework_for_augmented_reality_assisted_structural_embedment_inspection.html)|人员实验|预埋件检查、二维图纸与AR对照|
+|BI172|2021|ISARC|[From BIM to Inspection: A Comparative Analysis of Assistive Embedment Inspection](https://www.iaarc.org/publications/2021_proceedings_of_the_38th_isarc/from_bim_to_inspection-a_comparative_analysis_of_assistive_embedment_inspection.html)|人员实验|辅助预埋件检查及生产率|
+|BI173|2020|ISARC|[Inspection of Discrepancies in Construction Temporary Safety Structures through Augmented Reality](https://www.iaarc.org/publications/2020_proceedings_of_the_37th_isarc/inspection_of_discrepancies_in_construction_temporary_safety_structures_through_augmented_reality.html)|方法|临时安全结构差异|
+|BI174|2020|ISARC|[Near Real-Time Monitoring of Construction Progress: Integration of Extended Reality and Kinect V2](https://www.iaarc.org/publications/2020_proceedings_of_the_37th_isarc/near_real_time_monitoring_of_construction_progress-integration_of_extended_reality_and_kinect_v2.html)|方法|现场点云、办公室VR检查与AR反馈闭环|
+|BI175|2019|ISARC|[Applying Augmented Reality Technique to Support On-site Rebar Inspection](https://doi.org/10.22260/ISARC2019/0176)|方法|钢筋现场检查；与后续同主题论文关系待核|
 
 ## C · 视觉语言安全巡检与报告
 
@@ -110,6 +131,7 @@
 |BI124|2013|Automation in Construction|[Ontology-based semantic modeling of regulation constraint for automated construction quality compliance checking](https://www.sciencedirect.com/science/article/pii/S0926580512001185)|方法|规范约束、检查任务推荐及合规判断；年份待核|
 |BI125|2026|Advanced Engineering Informatics|[A BIM-based framework for automated building code extraction and compliance checking](https://www.sciencedirect.com/science/article/pii/S1474034626004271)|方法|法规结构化及SHACL验证；BIM规则支撑非现场评测|
 |BI126|2026|Automation in Construction|[Semi-automated code compliance checking based on semantic reasoning](https://www.sciencedirect.com/science/article/pii/S0926580526005315)|方法|LLM规范转化、语义推理；设计检查支撑|
+|BI176|2026|ISARC|[A Hybrid Retrieval-Augmented Generation Driven Multi-Agent System for Quality Control in Off-Site Construction](https://www.iaarc.org/publications/2026_proceedings_of_the_43rd_isarc_singapore/a_hybrid_retrieval_augmented_generation_driven_multi_agent_system_for_quality_control_in_off_site_construction.html)|方法|QuosRA多Agent质量检查；工厂预制邻近场景|
 
 ## D · 现场数据集与基准资源
 
@@ -135,6 +157,9 @@
 |BI135|2024（年份待核）|官方项目仓库|[BD3: Building Defects Detection Dataset for Benchmarking Computer Vision Techniques for Automated Defect Identification](https://github.com/Praveenkottari/BD3-Dataset)|数据资源/论文线索|建筑缺陷RGB图像；正式发表信息待核|
 |BI136|2026（年份待核）|Hugging Face|[Construction Foundation Egocentric Sample](https://huggingface.co/datasets/Suralto/construction-foundation-egocentric-sample)|数据记录（非论文）|钢筋工人第一视角视频样本；非完整巡检数据|
 |BI137|2026|Automation in Construction|[Unified framework for cross-modal alignment and thermal analysis of UAV-acquired RGB–thermal imagery for building inspection](https://www.sciencedirect.com/science/article/pii/S0926580526004097)|方法/数据|DBSD跨模态热异常与构件识别|
+|BI177|2026|Scientific Data|[Multimodal Benchmark for Safety Assessment in Industrial Inspection Scenarios](https://doi.org/10.1038/s41597-026-07796-x)|数据论文/基准|InspecSafe-V1真实巡检机器人多传感器、安全判断；工业邻近场景|
+|BI178|2026|arXiv|[Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition](https://arxiv.org/abs/2612.24290)|预印本/基准|RoboIAD-40主动视点检查；工业模拟邻近场景|
+|BI179|2026|arXiv|[SafeSceneReason: A Multimodal Reasoning Benchmark Connecting Industrial Hazards with Accident Knowledge](https://arxiv.org/abs/2608.09230)|预印本/基准|事故知识关联、多证据安全推理；工业邻近场景|
 
 ## E · BIM记录、进度监测与综述
 
@@ -182,6 +207,14 @@
 |BI152|2023|Automation in Construction|[Automated UAV image-to-BIM registration for building façade inspection using improved generalised Hough transform](https://www.sciencedirect.com/science/article/pii/S0926580523002170)|方法|外立面影像与BIM配准|
 |BI153|2026|Automation in Construction|[Computer vision framework for UAV-based defect inspection of existing buildings with cement-mortar facades and BIM integration](https://www.sciencedirect.com/science/article/pii/S0926580526005571)|方法|立面缺陷映射到BIM查询|
 |BI154|2026|Journal of Asian Architecture and Building Engineering（刊名待核）|[AI-driven quality inspection and standards compliance for precast concrete: a bibliometric and systematic review](https://doi.org/10.1080/13467581.2026.2721905)|综述|预制构件实物检查及合规规则|
+|BI180|2022|Construction Research Congress|[Identification of Indicators for Effectiveness Evaluation of Four-Legged Robots in Automated Construction Progress Monitoring](https://doi.org/10.1061/9780784483961.064)|指标研究|四足机器人巡检/监测绩效评价指标|
+|BI181|2021|EPiC Series in Built Environment|[Fundamentals and Prospects of Four-Legged Robot Application in Construction Progress Monitoring](https://doi.org/10.29007/cdpd)|实验/流程|360度图像采集及现场自动监测|
+|BI182|2022|ASCE会议|[Accuracy Estimation for Autonomous Navigation of a Quadruped Robot in Construction Progress Monitoring](https://doi.org/10.1061/9780784483893.134)|实验|自主导航误差评估|
+|BI183|2017|Automation in Construction|[Automated computer vision-based detection of components of under-construction indoor partitions](https://doi.org/10.1016/j.autcon.2016.11.009)|方法|隔墙多构件、施工状态及现场视频|
+|BI184|2025|Journal of Construction Engineering and Management|[Legged Robots for Construction Management: Applications and Challenges](https://doi.org/10.1061/JCEMD4.COENG-16185)|综述|巡检、进度、重建与人机协同|
+|BI185|2024|ISARC|[Automated Defect Inspection in Building Construction with Multi-Sensor Fusion and Deep Learning](https://doi.org/10.22260/ISARC2024/0142)|方法|多传感器质量检查|
+|BI186|2017|International Journal of Advanced Robotic Systems|[Transfer learning on convolutional activation feature as applied to a building quality assessment robot](https://doi.org/10.1177/1729881417712620)|方法|A-CONQUARS及BIM缺陷报告|
+|BI187|2026|ISARC|[Drone-Based Façade Defect Detection via Decision-Level Fusion of Thermal Infrared and Visible Images](https://www.iaarc.org/publications/2026_proceedings_of_the_43rd_isarc_singapore/drone_based_faade_defect_detection_via_decision_level_fusion_of_thermal_infrared_and_visible_images.html)|方法|路径规划与双模态缺陷判断；外立面|
 
 ## 已有相关文献（引用原编号，不重复新增）
 
@@ -214,7 +247,7 @@
 
 ## 专项扩展与饱和性核查（2026-12-17）
 
-本次执行了6组、27条公开网页检索式，并追踪 OBRNIT、Mixed Reality in Building Construction Inspection and Monitoring 的参考文献以及 Rohbau3D、OpenConstruction、既有AR缺陷管理论文的相关资料。新增 66 条发现记录；去重命中 1 条。未执行全文或质量筛选。
+本次执行了7组、32条公开网页检索式，并追踪 OBRNIT、Mixed Reality in Building Construction Inspection and Monitoring 的参考文献以及 Rohbau3D、OpenConstruction、既有AR缺陷管理论文的相关资料。新增 66 条发现记录；去重命中 1 条。未执行全文或质量筛选。
 
 |检索主题|检索覆盖|饱和判断|
 |---|---|---|
@@ -228,3 +261,10 @@
 去重命中：P1351 · Smart Facility Management System Based on Open BIM and Augmented Reality Technology。
 
 **尚未饱和。** 建议操作性停止规则（本次自行定义，非已达成）：对每个主题完成至少两次不同检索策略的补充查询和引文追踪，在连续两次补充中均无新的领域相关记录（或新增率低于5%，另列残余新增），才标注局部饱和；检索系统、查询范围、日期和去重分母须固定并记录。当前没有 Scopus/WoS 导出、全量前向/后向引文闭包或跨语言检索，不能宣称全领域饱和。对外立面、规则检查和能源审计标注为邻近/支撑任务，不预设核心纳入。引文发现条目仅链接引文所在来源，非独立原文核实。既有P编号及筛选状态保持不变。
+
+### 补充交叉检索与引文追踪
+
+- 另执行5组22条查询（主动异常检查/安全基准、巡检人机信任、四足巡检绩效指标、ISARC专题、QuicaBot/AutoCIS及OBRNIT引文原始链接），新增 33 条；去重命中：无。同时补全两条早期引文的DOI。
+- 追踪入口：[Robots in Inspection and Monitoring of Buildings and Infrastructure](https://www.mdpi.com/2076-3417/13/4/2304)（该综述报告纳入269篇，含大量非建筑基础设施研究，不视为本库已收录）；[OBRNIT](https://www.mdpi.com/2075-5309/14/8/2274) 表2及引文；[ISARC proceedings](https://www.iaarc.org/publications/)；[OpenConstruction](https://www.openconstruction.org/) 数据目录。
+- 行业标准入口（非论文，不计入BI数量）：[新加坡CONQUAS建筑质量评估体系](https://www1.bca.gov.sg/safety-and-standards/construction-quality/conquas/)，可供后续定义检查项及验收依据，使用时需核实适用版本。
+- 饱和结论：广义检索结果重复明显增多，但室内机器人质量检查、任务绩效评价、AR预埋件检查、工业主动巡检基准仍有新增。未达到停止规则，不宣称饱和。所有新增条目直接归并在A–E，未另建分轮次文献清单。
